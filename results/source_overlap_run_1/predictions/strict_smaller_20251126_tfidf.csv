@@ -1,0 +1,309 @@
+id,gold,prediction,group,answer_length,question_length,prob_Clear Reply,prob_Ambivalent,prob_Clear Non-Reply
+qevasion-test-0000,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-3,52,9,0.363114888345,0.360633944163,0.276251167492
+qevasion-test-0001,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-lee-myung-bak-south-korea,150,14,0.271633396549,0.434916618507,0.293449984944
+qevasion-test-0002,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-chicago,347,21,0.419778975275,0.448611490324,0.131609534401
+qevasion-test-0003,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-secretary-state-condoleezza-rice-crawford-texas,393,6,0.324639406205,0.529869242034,0.145491351761
+qevasion-test-0004,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-3,144,6,0.382426405047,0.386636492592,0.230937102361
+qevasion-test-0005,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-4,318,13,0.386831847709,0.420474890188,0.192693262102
+qevasion-test-0006,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-3,129,18,0.318177079347,0.435690651881,0.246132268772
+qevasion-test-0007,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-secretary-state-condoleezza-rice-crawford-texas,605,11,0.33515232126,0.539708755509,0.125138923231
+qevasion-test-0008,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1133,336,12,0.368224031423,0.496222664253,0.135553304324
+qevasion-test-0009,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-5,412,13,0.361898405121,0.484979214626,0.153122380253
+qevasion-test-0010,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference,307,3,0.410709047674,0.441282869256,0.148008083071
+qevasion-test-0011,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-tony-blair-the-united-kingdom-0,195,5,0.390588594454,0.403671985127,0.205739420419
+qevasion-test-0012,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-4,343,9,0.370696239219,0.493446115737,0.135857645044
+qevasion-test-0013,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-vladimir-v-putin-russia-sochi,341,13,0.425031302318,0.480171600655,0.0947970970278
+qevasion-test-0014,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-3,786,11,0.425636375401,0.494020220205,0.0803434043936
+qevasion-test-0015,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-tony-blair-the-united-kingdom-0,387,8,0.308335025787,0.566067487451,0.125597486762
+qevasion-test-0016,Ambivalent,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-5,85,8,0.298306697829,0.3160911962,0.385602105972
+qevasion-test-0017,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-5,7,9,0.322752461665,0.356249201252,0.320998337083
+qevasion-test-0018,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-4,296,18,0.334312674763,0.504671132336,0.161016192901
+qevasion-test-0019,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-5,80,23,0.429523878405,0.430411888757,0.140064232837
+qevasion-test-0020,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-ehud-olmert-israel-jerusalem,750,26,0.376605880974,0.512180607168,0.111213511858
+qevasion-test-0021,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1131,267,5,0.335346866555,0.565687264996,0.0989658684488
+qevasion-test-0022,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1,120,9,0.332796319638,0.477468222408,0.189735457955
+qevasion-test-0023,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-julia-e-gillard-australia-canberra,625,31,0.274857468812,0.558089533976,0.167052997212
+qevasion-test-0024,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-secretary-state-condoleezza-rice-crawford-texas,57,25,0.352884589293,0.461014733562,0.186100677144
+qevasion-test-0025,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-stephen-harper-canada-and-president,740,15,0.309423870431,0.550725781064,0.139850348505
+qevasion-test-0026,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-tony-blair-the-united-kingdom-0,837,14,0.39755159179,0.531333852895,0.071114555315
+qevasion-test-0027,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-julia-e-gillard-australia-canberra,625,19,0.274523358435,0.559460888701,0.166015752864
+qevasion-test-0028,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-4,222,11,0.324568412372,0.449040079051,0.226391508578
+qevasion-test-0029,Clear Non-Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-chicago,329,41,0.395030390652,0.458694772061,0.146274837287
+qevasion-test-0030,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-lee-myung-bak-south-korea-0,254,7,0.291904811019,0.573714165184,0.134381023796
+qevasion-test-0031,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-4,466,11,0.367158170717,0.548020200525,0.0848216287578
+qevasion-test-0032,Clear Non-Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1129,130,10,0.338587572309,0.431373052246,0.230039375445
+qevasion-test-0033,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-0,382,22,0.364278524568,0.521088305111,0.114633170321
+qevasion-test-0034,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-0,259,21,0.366533917749,0.468612076083,0.164854006168
+qevasion-test-0035,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-5,156,15,0.437569497966,0.396631160224,0.16579934181
+qevasion-test-0036,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-chicago,29,9,0.333891083192,0.345020321209,0.321088595599
+qevasion-test-0037,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-tony-blair-the-united-kingdom-0,628,9,0.35753834354,0.575954878385,0.0665067780753
+qevasion-test-0038,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-lisbon-portugal,848,31,0.362521861546,0.558840983775,0.0786371546793
+qevasion-test-0039,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-john-agyekum-kufuor-ghana-accra,943,21,0.38373031871,0.545262504934,0.0710071763566
+qevasion-test-0040,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1135,119,6,0.334457155168,0.418454082967,0.247088761865
+qevasion-test-0041,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-ehud-olmert-israel-jerusalem,750,33,0.377478378821,0.513440398714,0.109081222465
+qevasion-test-0042,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-tony-blair-the-united-kingdom-0,837,18,0.39946608277,0.532829727369,0.0677041898613
+qevasion-test-0043,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1135,107,16,0.310585337531,0.432432149448,0.256982513021
+qevasion-test-0044,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1113,134,10,0.432087740462,0.381110438202,0.186801821336
+qevasion-test-0045,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-lee-myung-bak-south-korea-seoul,98,12,0.349117211311,0.426931370308,0.223951418381
+qevasion-test-0046,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1131,368,11,0.422371596165,0.464300508039,0.113327895796
+qevasion-test-0047,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-5,107,9,0.376604328778,0.412914930151,0.210480741071
+qevasion-test-0048,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-stephen-harper-canada,748,8,0.402592639207,0.493620764692,0.103786596101
+qevasion-test-0049,Clear Non-Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-junichiro-koizumi-japan,184,4,0.381475912193,0.413698955927,0.20482513188
+qevasion-test-0050,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-junichiro-koizumi-japan,320,20,0.407691997221,0.456689951466,0.135618051313
+qevasion-test-0051,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-5,36,9,0.314294693296,0.393893401653,0.29181190505
+qevasion-test-0052,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1134,105,17,0.371870373249,0.369768366438,0.258361260313
+qevasion-test-0053,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-secretary-state-condoleezza-rice-crawford-texas,57,4,0.407051855242,0.409505803569,0.18344234119
+qevasion-test-0054,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-secretary-state-condoleezza-rice-crawford-texas,165,13,0.265699684466,0.481112244564,0.253188070971
+qevasion-test-0055,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-4,446,10,0.375739368736,0.513408573524,0.11085205774
+qevasion-test-0056,Clear Non-Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-5,20,9,0.373326117051,0.257223816357,0.369450066591
+qevasion-test-0057,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-secretary-state-condoleezza-rice-crawford-texas,165,6,0.244347279736,0.508421534597,0.247231185667
+qevasion-test-0058,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1122,384,9,0.36700582297,0.462779463761,0.170214713269
+qevasion-test-0059,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-5,156,17,0.448431427437,0.381593272601,0.169975299961
+qevasion-test-0060,Clear Reply,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1133,17,9,0.402804637557,0.190998257177,0.406197105266
+qevasion-test-0061,Clear Reply,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-hu-jintao-china,2,8,0.344527356298,0.243407021462,0.41206562224
+qevasion-test-0062,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-hamid-karzai-afghanistan,696,40,0.349975223311,0.519396203297,0.130628573392
+qevasion-test-0063,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-3,116,10,0.485242733465,0.350237474843,0.164519791692
+qevasion-test-0064,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1134,100,25,0.282110404582,0.466247467371,0.251642128047
+qevasion-test-0065,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-stephen-harper-canada,748,10,0.39083457888,0.501791990757,0.107373430363
+qevasion-test-0066,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-vladimir-v-putin-russia-strelna-russia,258,14,0.388484664439,0.440010229008,0.171505106553
+qevasion-test-0067,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-pervez-musharraf-pakistan,139,12,0.346370327853,0.403128430854,0.250501241293
+qevasion-test-0068,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-5,159,5,0.455954044109,0.409783459509,0.134262496382
+qevasion-test-0069,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-4,343,7,0.364397149692,0.500616624704,0.134986225604
+qevasion-test-0070,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-with-chancellor-angela-merkel-germany-meseberg-germany,109,14,0.407979706319,0.325231983308,0.266788310373
+qevasion-test-0071,Clear Non-Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-5,83,9,0.395724676616,0.373364665256,0.230910658128
+qevasion-test-0072,Clear Non-Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-chicago,4,7,0.342465379537,0.341498989072,0.316035631391
+qevasion-test-0073,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-5,36,6,0.324953696357,0.411242992245,0.263803311398
+qevasion-test-0074,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1134,354,9,0.414449239496,0.372705767061,0.212844993443
+qevasion-test-0075,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-4,677,18,0.322396502985,0.505060472964,0.172543024051
+qevasion-test-0076,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-vladimir-v-putin-russia-strelna-russia,258,13,0.39140169271,0.434790934853,0.173807372437
+qevasion-test-0077,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-4,233,9,0.385667532913,0.390450992586,0.223881474501
+qevasion-test-0078,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1124,395,9,0.340497243954,0.507679409925,0.151823346121
+qevasion-test-0079,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-chicago,567,16,0.340669825126,0.559535573185,0.0997946016894
+qevasion-test-0080,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-with-secretary-state-condoleezza-rice-crawford-texas,144,10,0.444963804113,0.39646922899,0.158566966898
+qevasion-test-0081,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1132,522,8,0.320904107702,0.504680771136,0.174415121162
+qevasion-test-0082,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-tony-blair-the-united-kingdom-0,536,23,0.294373513032,0.563776691477,0.141849795492
+qevasion-test-0083,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-0,382,12,0.346877757595,0.528332246601,0.124789995805
+qevasion-test-0084,Clear Non-Reply,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-chicago,120,9,0.315808482829,0.339093643333,0.345097873838
+qevasion-test-0085,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-mahmoud-abbas-the-palestinian-authority-1,338,26,0.392890196535,0.495837318046,0.111272485419
+qevasion-test-0086,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-chancellor-angela-merkel-germany-stralsund,232,8,0.292838166658,0.557615269134,0.149546564208
+qevasion-test-0087,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-hamid-karzai-afghanistan,383,10,0.466447140951,0.472105346276,0.0614475127728
+qevasion-test-0088,Clear Non-Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-pervez-musharraf-pakistan,222,43,0.33936557119,0.408868119424,0.251766309386
+qevasion-test-0089,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1157,603,5,0.3969330563,0.492813027437,0.110253916263
+qevasion-test-0090,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-3,383,14,0.391871979438,0.442324108973,0.165803911589
+qevasion-test-0091,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1132,356,13,0.445256259553,0.438959348472,0.115784391975
+qevasion-test-0092,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-hamid-karzai-afghanistan-camp-david-maryland,184,12,0.394828367362,0.409857680063,0.195313952575
+qevasion-test-0093,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-0,520,23,0.322745996137,0.541955602732,0.135298401131
+qevasion-test-0094,Clear Non-Reply,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1135,33,17,0.200150808056,0.275803797002,0.524045394942
+qevasion-test-0095,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-chicago,329,23,0.414587015084,0.437491931823,0.147921053093
+qevasion-test-0096,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-stephen-harper-canada,439,19,0.465435154777,0.435218735549,0.0993461096741
+qevasion-test-0097,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-vladimir-v-putin-russia-sochi,528,58,0.301526925757,0.527934194376,0.170538879867
+qevasion-test-0098,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-4,677,21,0.33338260215,0.497967765473,0.168649632378
+qevasion-test-0099,Ambivalent,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-toronto,1,25,0.198993194289,0.22907075908,0.57193604663
+qevasion-test-0100,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-secretary-state-condoleezza-rice-crawford-texas,393,12,0.320764292468,0.531957080872,0.14727862666
+qevasion-test-0101,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-5,419,13,0.405385139523,0.491365587411,0.103249273067
+qevasion-test-0102,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1130,273,14,0.4318042232,0.413451888422,0.154743888378
+qevasion-test-0103,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-hamid-karzai-afghanistan-camp-david-maryland,184,14,0.385622447306,0.393290955497,0.221086597197
+qevasion-test-0104,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-tony-blair-the-united-kingdom-0,628,10,0.353827752248,0.579510334532,0.0666619132198
+qevasion-test-0105,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-stephen-harper-canada-and-president,740,24,0.323582809212,0.539725509137,0.136691681651
+qevasion-test-0106,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-4,222,25,0.325267087197,0.454642791747,0.220090121056
+qevasion-test-0107,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1134,354,12,0.405741446373,0.385240421009,0.209018132617
+qevasion-test-0108,Clear Non-Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-secretary-state-condoleezza-rice-crawford-texas,165,5,0.246074673486,0.491735992839,0.262189333675
+qevasion-test-0109,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-4,91,15,0.371531573613,0.487655083547,0.14081334284
+qevasion-test-0110,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-thomas-yayi-boni-benin-cotonou,1012,22,0.381364830119,0.535759919507,0.0828752503743
+qevasion-test-0111,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-3,299,20,0.485135533481,0.336073837935,0.178790628584
+qevasion-test-0112,Ambivalent,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-5,9,4,0.345564084827,0.287193104914,0.367242810259
+qevasion-test-0113,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-hamid-karzai-afghanistan,696,43,0.347469427992,0.523451295999,0.129079276009
+qevasion-test-0114,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-chicago,99,27,0.400699715686,0.374920240446,0.224380043868
+qevasion-test-0115,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-david-cameron-the-united-kingdom-london,1178,13,0.330275614951,0.569335707733,0.100388677316
+qevasion-test-0116,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-0,520,35,0.318892317467,0.551674894924,0.129432787609
+qevasion-test-0117,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-4,343,6,0.364354302337,0.49476644088,0.140879256783
+qevasion-test-0118,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-4,318,23,0.401241357596,0.412389544068,0.186369098335
+qevasion-test-0119,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-with-secretary-state-condoleezza-rice-crawford-texas,16,10,0.48328652506,0.321504502984,0.195208971956
+qevasion-test-0120,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-tony-blair-the-united-kingdom-0,837,14,0.402050602066,0.530992887323,0.0669565106114
+qevasion-test-0121,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-3,144,7,0.375812924517,0.373364255511,0.250822819971
+qevasion-test-0122,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-3,629,12,0.428593507686,0.478609148271,0.0927973440427
+qevasion-test-0123,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-tony-blair-the-united-kingdom-0,195,5,0.390425622959,0.403833118563,0.205741258478
+qevasion-test-0124,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-nuri-al-maliki-iraq,407,19,0.351097387728,0.560936562464,0.0879660498081
+qevasion-test-0125,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-secretary-state-condoleezza-rice-crawford-texas,190,20,0.368738359793,0.455629010601,0.175632629606
+qevasion-test-0126,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-3,129,23,0.316103266416,0.414307233086,0.269589500498
+qevasion-test-0127,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-ehud-olmert-israel-jerusalem,1064,18,0.412005228486,0.506865033145,0.0811297383695
+qevasion-test-0128,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-5,29,10,0.406614585081,0.310349879782,0.283035535138
+qevasion-test-0129,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-gordon-brown-the-united-kingdom-camp,610,24,0.389859722124,0.5340791628,0.0760611150757
+qevasion-test-0130,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-toronto,1,37,0.280210121179,0.37127617654,0.348513702281
+qevasion-test-0131,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-hamid-karzai-afghanistan,531,7,0.334854606428,0.551906441077,0.113238952495
+qevasion-test-0132,Ambivalent,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-3,41,15,0.298139259348,0.296228301508,0.405632439144
+qevasion-test-0133,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-chicago,1330,14,0.400895865316,0.482827640725,0.116276493959
+qevasion-test-0134,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-5,197,17,0.409898540478,0.435806190948,0.154295268574
+qevasion-test-0135,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1135,520,11,0.392900595111,0.514075487801,0.093023917088
+qevasion-test-0136,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-3,188,20,0.342779692059,0.496666008366,0.160554299575
+qevasion-test-0137,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1131,470,19,0.359482299942,0.538066208128,0.10245149193
+qevasion-test-0138,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-3,116,16,0.492544199492,0.349630236721,0.157825563787
+qevasion-test-0139,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1122,384,4,0.36861619162,0.465130367972,0.166253440409
+qevasion-test-0140,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1131,267,14,0.358160902726,0.530599155759,0.111239941515
+qevasion-test-0141,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-vladimir-v-putin-russia-strelna-russia,614,7,0.403678922657,0.468713968776,0.127607108567
+qevasion-test-0142,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-4,328,21,0.361960088235,0.4435985954,0.194441316365
+qevasion-test-0143,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1113,134,9,0.426571056592,0.401115159241,0.172313784167
+qevasion-test-0144,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-lee-myung-bak-south-korea-seoul,278,17,0.340359225252,0.390540349688,0.26910042506
+qevasion-test-0145,Clear Reply,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-chicago,147,5,0.244990116692,0.294622122443,0.460387760866
+qevasion-test-0146,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-vladimir-v-putin-russia-strelna-russia,614,10,0.404228927443,0.470115153929,0.125655918628
+qevasion-test-0147,Clear Reply,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-5,3,6,0.347845676359,0.279853802554,0.372300521087
+qevasion-test-0148,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-julia-e-gillard-australia-canberra,625,15,0.277330896706,0.551278934533,0.171390168761
+qevasion-test-0149,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-stephen-harper-canada,435,10,0.338078314655,0.50584887318,0.156072812165
+qevasion-test-0150,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-kapolei,106,13,0.299370300013,0.449027105965,0.251602594022
+qevasion-test-0151,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-3,497,27,0.473381353731,0.383794919477,0.142823726792
+qevasion-test-0152,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-chicago,399,21,0.382224232519,0.521012433407,0.0967633340739
+qevasion-test-0153,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-chicago,399,18,0.371998128724,0.531296839108,0.0967050321676
+qevasion-test-0154,Clear Reply,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-3,1,9,0.349200771987,0.262401298749,0.388397929265
+qevasion-test-0155,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1133,336,15,0.341223282343,0.521920854861,0.136855862795
+qevasion-test-0156,Ambivalent,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-john-w-howard-australia-sydney,15,15,0.29544427344,0.323892632202,0.380663094358
+qevasion-test-0157,Ambivalent,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-5,85,12,0.335220148283,0.302983750684,0.361796101033
+qevasion-test-0158,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-nuri-al-maliki-iraq,274,37,0.375682510045,0.533463521161,0.0908539687941
+qevasion-test-0159,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-junichiro-koizumi-japan,214,4,0.445923932715,0.400749480755,0.15332658653
+qevasion-test-0160,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-secretary-state-condoleezza-rice-crawford-texas,330,18,0.348434876821,0.504775346507,0.146789776672
+qevasion-test-0161,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-5,80,14,0.414006231563,0.434784074293,0.151209694145
+qevasion-test-0162,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1132,522,9,0.316901167765,0.507341044416,0.175757787819
+qevasion-test-0163,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-cannes,573,39,0.271061417959,0.624237149992,0.104701432048
+qevasion-test-0164,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-hamid-karzai-afghanistan,356,13,0.360400857727,0.472356432406,0.167242709867
+qevasion-test-0165,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-4,276,20,0.275154665709,0.548307642629,0.176537691662
+qevasion-test-0166,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-3,104,25,0.361222463446,0.440457045555,0.198320490998
+qevasion-test-0167,Ambivalent,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-with-chancellor-angela-merkel-germany-stralsund,11,15,0.249943375522,0.307632396005,0.442424228472
+qevasion-test-0168,Ambivalent,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-5,25,6,0.300500804456,0.324512743343,0.374986452201
+qevasion-test-0169,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-vladimir-v-putin-russia-sochi,341,14,0.442219272169,0.464089363978,0.0936913638539
+qevasion-test-0170,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-stephen-harper-canada,439,15,0.487383823144,0.414716180613,0.0978999962434
+qevasion-test-0171,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-4,233,12,0.401532010197,0.382920928577,0.215547061226
+qevasion-test-0172,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-tony-blair-the-united-kingdom-0,195,5,0.393425921745,0.402419194988,0.204154883267
+qevasion-test-0173,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-chicago,347,19,0.42605040348,0.463803367711,0.110146228809
+qevasion-test-0174,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-5,154,38,0.455731478396,0.344437371699,0.199831149905
+qevasion-test-0175,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-vladimir-v-putin-russia-strelna-russia,426,15,0.377629497201,0.493336889847,0.129033612952
+qevasion-test-0176,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1133,176,18,0.451392934061,0.362567290491,0.186039775448
+qevasion-test-0177,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1113,191,12,0.273390000074,0.467332652414,0.259277347513
+qevasion-test-0178,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-hamid-karzai-afghanistan-camp-david-maryland,504,20,0.351033368106,0.511212425193,0.137754206701
+qevasion-test-0179,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1131,228,13,0.403614563227,0.415414205532,0.180971231241
+qevasion-test-0180,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-thomas-yayi-boni-benin-cotonou,1012,11,0.379561644326,0.533780622919,0.0866577327555
+qevasion-test-0181,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-tony-blair-the-united-kingdom-0,195,12,0.385492646421,0.40725382595,0.207253527629
+qevasion-test-0182,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-secretary-state-condoleezza-rice-crawford-texas,298,22,0.36795774331,0.523515091085,0.108527165605
+qevasion-test-0183,Clear Non-Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-pervez-musharraf-pakistan,222,21,0.319132065533,0.406788870822,0.274079063645
+qevasion-test-0184,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-3,3,9,0.60469921037,0.297174970015,0.0981258196155
+qevasion-test-0185,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-pervez-musharraf-pakistan,242,5,0.322297312543,0.463102466318,0.214600221138
+qevasion-test-0186,Clear Non-Reply,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1135,8,4,0.15647748928,0.220762017526,0.622760493193
+qevasion-test-0187,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-cannes,611,16,0.409481987417,0.494513720042,0.0960042925411
+qevasion-test-0188,Clear Non-Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1129,130,9,0.366725159417,0.403268923948,0.230005916635
+qevasion-test-0189,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-3,684,12,0.474117082849,0.443896061541,0.0819868556104
+qevasion-test-0190,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-toomas-ilves-estonia-tallinn,443,14,0.42406405837,0.442845554976,0.133090386655
+qevasion-test-0191,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-stephen-harper-canada-and-president,740,15,0.319500675997,0.544740449991,0.135758874013
+qevasion-test-0192,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-3,129,24,0.314116576583,0.420966391848,0.264917031569
+qevasion-test-0193,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-lee-myung-bak-south-korea-seoul,98,9,0.355390922797,0.420353535783,0.22425554142
+qevasion-test-0194,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1134,77,26,0.315418672569,0.456940532117,0.227640795314
+qevasion-test-0195,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1130,71,14,0.416621162202,0.413935685871,0.169443151927
+qevasion-test-0196,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-5,128,4,0.362605834759,0.431876523911,0.20551764133
+qevasion-test-0197,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-3,735,17,0.43144070605,0.472055341347,0.0965039526033
+qevasion-test-0198,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-5,159,16,0.442403247714,0.431311400542,0.126285351744
+qevasion-test-0199,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-david-cameron-the-united-kingdom-london,1178,16,0.332822958297,0.572801719632,0.0943753220704
+qevasion-test-0200,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-vladimir-v-putin-russia-sochi,341,16,0.435718065367,0.469659934622,0.0946220000111
+qevasion-test-0201,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-with-secretary-state-condoleezza-rice-crawford-texas,144,8,0.435146792744,0.40166297661,0.163190230646
+qevasion-test-0202,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-hamid-karzai-afghanistan-camp-david-maryland,184,38,0.390743067785,0.39819375463,0.211063177585
+qevasion-test-0203,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-chicago,399,10,0.370091071751,0.531912897441,0.097996030808
+qevasion-test-0204,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-4,318,24,0.392144659227,0.423641390498,0.184213950275
+qevasion-test-0205,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1157,603,3,0.399890165531,0.491032194639,0.10907763983
+qevasion-test-0206,Ambivalent,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-5,3,14,0.325960865668,0.291273548541,0.382765585791
+qevasion-test-0207,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1132,227,24,0.409266069942,0.393402601975,0.197331328082
+qevasion-test-0208,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-secretary-state-condoleezza-rice-crawford-texas,605,15,0.323489925274,0.551618910499,0.124891164227
+qevasion-test-0209,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-5,65,20,0.313274546409,0.461124146428,0.225601307163
+qevasion-test-0210,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-junichiro-koizumi-japan,320,28,0.393980572344,0.454270738419,0.151748689237
+qevasion-test-0211,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-stephen-harper-canada,439,12,0.480360158425,0.423121310116,0.0965185314583
+qevasion-test-0212,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-washington-dc,6,7,0.334220717006,0.390951703466,0.274827579527
+qevasion-test-0213,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1108,758,10,0.379895263811,0.488974691127,0.131130045061
+qevasion-test-0214,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-4,313,53,0.355049018877,0.463935604657,0.181015376465
+qevasion-test-0215,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-ehud-olmert-israel-jerusalem,1064,18,0.411838898292,0.500474041522,0.087687060186
+qevasion-test-0216,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-chancellor-angela-merkel-germany-stralsund,232,7,0.304621049862,0.541602744809,0.153776205328
+qevasion-test-0217,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-john-w-howard-australia-sydney,279,33,0.442622205236,0.383978608014,0.173399186749
+qevasion-test-0218,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-3,429,19,0.481724509192,0.41886744725,0.099408043558
+qevasion-test-0219,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference,307,33,0.407979255049,0.446361546587,0.145659198364
+qevasion-test-0220,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-3,172,13,0.450818923119,0.430638416086,0.118542660795
+qevasion-test-0221,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-vladimir-v-putin-russia-sochi,528,23,0.30113078184,0.524143646644,0.174725571515
+qevasion-test-0222,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-vladimir-v-putin-russia-sochi,528,22,0.301996711385,0.523529612641,0.174473675973
+qevasion-test-0223,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-vladimir-v-putin-russia-sochi,341,15,0.441892876106,0.467820400691,0.0902867232036
+qevasion-test-0224,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-washington-dc,22,5,0.439726489439,0.276032218709,0.284241291852
+qevasion-test-0225,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-4,222,15,0.329757530128,0.445935203774,0.224307266099
+qevasion-test-0226,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-stephen-harper-canada,1013,31,0.433815341158,0.466772768141,0.0994118907011
+qevasion-test-0227,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-lee-myung-bak-south-korea-0,254,10,0.285682004016,0.569322518792,0.144995477193
+qevasion-test-0228,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1135,119,10,0.340750572123,0.429102212739,0.230147215138
+qevasion-test-0229,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-stephen-harper-canada,435,15,0.334745348699,0.511516299701,0.1537383516
+qevasion-test-0230,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1130,273,16,0.431177399824,0.40356156937,0.165261030806
+qevasion-test-0231,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference,307,6,0.412567083178,0.436535676586,0.150897240237
+qevasion-test-0232,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-4,296,38,0.335311155068,0.49472505406,0.169963790872
+qevasion-test-0233,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-with-secretary-state-condoleezza-rice-crawford-texas,233,11,0.440796119966,0.402548299601,0.156655580433
+qevasion-test-0234,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-stephen-harper-canada,435,17,0.344598830317,0.501505315389,0.153895854294
+qevasion-test-0235,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-4,446,8,0.373461335541,0.513928902689,0.11260976177
+qevasion-test-0236,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1135,520,22,0.397738599333,0.50874198409,0.0935194165777
+qevasion-test-0237,Clear Non-Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-5,7,11,0.320984954698,0.351059611422,0.327955433879
+qevasion-test-0238,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-hamid-karzai-afghanistan,531,20,0.341146460784,0.538808868658,0.120044670558
+qevasion-test-0239,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-nuri-al-maliki-iraq-1,322,17,0.343323365103,0.569409916231,0.0872667186658
+qevasion-test-0240,Clear Non-Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1135,107,13,0.329162128493,0.406138404695,0.264699466812
+qevasion-test-0241,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-chicago,398,14,0.348204929848,0.492227384092,0.15956768606
+qevasion-test-0242,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-chicago,137,5,0.353334922501,0.487710824443,0.158954253057
+qevasion-test-0243,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-vladimir-v-putin-russia-strelna-russia,426,22,0.361820108817,0.522167144714,0.116012746469
+qevasion-test-0244,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-david-cameron-the-united-kingdom-london,1178,17,0.332928418807,0.567572767325,0.0994988138682
+qevasion-test-0245,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-with-secretary-state-condoleezza-rice-crawford-texas,144,17,0.433161747296,0.40849787672,0.158340375984
+qevasion-test-0246,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-5,29,20,0.424790981964,0.350153234994,0.225055783042
+qevasion-test-0247,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-3,1,9,0.530296584751,0.148804887234,0.320898528016
+qevasion-test-0248,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-4,87,15,0.294844927248,0.437056824527,0.268098248225
+qevasion-test-0249,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-3,35,8,0.389140521461,0.300137880937,0.310721597603
+qevasion-test-0250,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1135,119,5,0.347932846255,0.410052698177,0.242014455568
+qevasion-test-0251,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-vladimir-v-putin-russia-strelna-russia,426,18,0.370926160063,0.513030444002,0.116043395936
+qevasion-test-0252,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-secretary-state-condoleezza-rice-crawford-texas,57,5,0.394171257034,0.412139049916,0.19368969305
+qevasion-test-0253,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-david-cameron-the-united-kingdom-london,936,11,0.265676670708,0.646534170432,0.0877891588595
+qevasion-test-0254,Ambivalent,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-with-chancellor-angela-merkel-germany-stralsund,11,10,0.302047290946,0.273829094338,0.424123614717
+qevasion-test-0255,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-vladimir-v-putin-russia-strelna-russia,490,29,0.326785212534,0.549576146811,0.123638640655
+qevasion-test-0256,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-ehud-olmert-israel-jerusalem,1064,28,0.417604831736,0.505638823648,0.076756344616
+qevasion-test-0257,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-4,296,19,0.461412649321,0.434352196421,0.104235154258
+qevasion-test-0258,Clear Non-Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-junichiro-koizumi-japan,168,23,0.26303141758,0.393422352723,0.343546229697
+qevasion-test-0259,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-4,526,5,0.500440174583,0.365750121486,0.133809703931
+qevasion-test-0260,Clear Reply,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-anders-fogh-rasmussen-denmark-crawford,10,15,0.315334010652,0.289722358593,0.394943630755
+qevasion-test-0261,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-chicago,425,24,0.409173734693,0.436543578154,0.154282687153
+qevasion-test-0262,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-cannes,611,16,0.408041192847,0.4957862163,0.0961725908532
+qevasion-test-0263,Clear Non-Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-chicago,120,24,0.352476459517,0.364725944646,0.282797595837
+qevasion-test-0264,Clear Non-Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-junichiro-koizumi-japan,214,3,0.435313202743,0.41030274338,0.154384053877
+qevasion-test-0265,Clear Non-Reply,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1134,23,26,0.2847931238,0.347032129509,0.368174746691
+qevasion-test-0266,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-3,429,16,0.475910263252,0.427074000632,0.0970157361167
+qevasion-test-0267,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-felipe-de-jesus-calderon-hinojosa-mexico,565,10,0.318354882281,0.553713434439,0.12793168328
+qevasion-test-0268,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-nuri-al-maliki-iraq,362,10,0.482783706497,0.379676326665,0.137539966838
+qevasion-test-0269,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-junichiro-koizumi-japan,320,15,0.387900757532,0.467482556036,0.144616686432
+qevasion-test-0270,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-4,498,17,0.46658856308,0.441523748535,0.0918876883849
+qevasion-test-0271,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-stephen-harper-canada,1013,10,0.432698040492,0.469293224314,0.0980087351942
+qevasion-test-0272,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1115,127,17,0.307642600615,0.514718493863,0.177638905522
+qevasion-test-0273,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1134,591,13,0.474518236166,0.36952250249,0.155959261344
+qevasion-test-0274,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-pervez-musharraf-pakistan,139,22,0.333676627352,0.370207555629,0.29611581702
+qevasion-test-0275,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-jakaya-mrisho-kikwete-tanzania-dar-es-salaam,263,17,0.392015955193,0.391841952472,0.216142092335
+qevasion-test-0276,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-0,382,13,0.354195050372,0.526991473604,0.118813476024
+qevasion-test-0277,Clear Non-Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-gordon-brown-the-united-kingdom-camp,610,15,0.39650359198,0.526644916573,0.0768514914471
+qevasion-test-0278,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1,311,23,0.352029084626,0.532912132565,0.115058782809
+qevasion-test-0279,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-hamid-karzai-afghanistan-camp-david-maryland,504,18,0.343168616162,0.51340586141,0.143425522428
+qevasion-test-0280,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1122,384,13,0.378743944111,0.457099983439,0.16415607245
+qevasion-test-0281,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1132,5,4,0.482454282194,0.282651886824,0.234893830982
+qevasion-test-0282,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1132,23,8,0.435224693877,0.322517536878,0.242257769245
+qevasion-test-0283,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-nuri-al-maliki-iraq,407,18,0.352093331721,0.559208397051,0.0886982712277
+qevasion-test-0284,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-hamid-karzai-afghanistan-camp-david-maryland,504,10,0.348146727266,0.513959849161,0.137893423573
+qevasion-test-0285,Clear Non-Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-chicago,4,10,0.294928073853,0.359469420467,0.345602505681
+qevasion-test-0286,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-tony-blair-the-united-kingdom-0,195,11,0.384191426772,0.411222614586,0.204585958642
+qevasion-test-0287,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1132,226,11,0.341614995435,0.464766242753,0.193618761812
+qevasion-test-0288,Clear Non-Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-jakaya-mrisho-kikwete-tanzania-dar-es-salaam,263,20,0.400003309528,0.383000279126,0.216996411346
+qevasion-test-0289,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-port-spain,576,10,0.360979043208,0.529715286904,0.109305669888
+qevasion-test-0290,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-3,497,9,0.471742674412,0.384801623016,0.143455702572
+qevasion-test-0291,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-5,232,27,0.370213560681,0.424819907255,0.204966532064
+qevasion-test-0292,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-nuri-al-maliki-iraq,274,69,0.346565223044,0.572707876467,0.0807269004891
+qevasion-test-0293,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1108,758,5,0.380409074691,0.482716394039,0.13687453127
+qevasion-test-0294,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1132,226,13,0.356345800701,0.436325306152,0.207328893148
+qevasion-test-0295,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1132,356,9,0.461296620206,0.421330411946,0.117372967848
+qevasion-test-0296,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-pervez-musharraf-pakistan,470,27,0.396623876741,0.480119862112,0.123256261147
+qevasion-test-0297,Ambivalent,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-with-chancellor-angela-merkel-germany-stralsund,11,11,0.263119140519,0.306911081088,0.429969778393
+qevasion-test-0298,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1135,59,4,0.36435013881,0.36372493213,0.27192492906
+qevasion-test-0299,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-with-secretary-state-condoleezza-rice-crawford-texas,16,5,0.516470739603,0.316233990009,0.167295270388
+qevasion-test-0300,Clear Non-Reply,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1134,2,17,0.289992296449,0.311556921017,0.398450782535
+qevasion-test-0301,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1131,593,19,0.421428151299,0.463531979887,0.115039868814
+qevasion-test-0302,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-nuri-al-maliki-iraq,362,20,0.505606512065,0.364660217501,0.129733270434
+qevasion-test-0303,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-3,735,3,0.437928795503,0.466497069966,0.0955741345306
+qevasion-test-0304,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-secretary-state-condoleezza-rice-crawford-texas,538,10,0.415840479771,0.529209403215,0.054950117014
+qevasion-test-0305,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-vladimir-v-putin-russia-strelna-russia,426,25,0.356835036516,0.50766954866,0.135495414825
+qevasion-test-0306,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-5,216,12,0.455748498641,0.419443875208,0.124807626151
+qevasion-test-0307,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-chicago,8,15,0.375324140207,0.315030913125,0.309644946668

@@ -1,0 +1,64 @@
+{
+  "config": "configs/adapter.json",
+  "renamed_real_sample_checks": {
+    "qevasion": {
+      "id": "qevasion-test-0119",
+      "label": "Ambivalent",
+      "group": "presidency.ucsb.edu/documents/the-presidents-news-conference-with-secretary-state-condoleezza-rice-crawford-texas",
+      "original_columns": {
+        "text_a_column": "question",
+        "text_b_column": "interview_answer",
+        "label_column": "clarity_label"
+      },
+      "renamed_columns": {
+        "text_a_column": "custom_question",
+        "text_b_column": "custom_answer",
+        "label_column": "custom_label"
+      },
+      "renamed_label_mapping": {
+        "demo_class_code": "Ambivalent"
+      },
+      "canonical_record_equal": true,
+      "invalid_column_error": "QEvasion: missing required raw columns ['missing_answer_column']; available columns: ['title', 'date', 'president', 'url', 'question_order', 'interview_question', 'gpt3.5_summary', 'gpt3.5_prediction', 'annotator_id', 'annotator1', 'annotator2', 'annotator3', 'inaudible', 'multiple_questions', 'affirmative_questions', 'index', 'evasion_label', 'custom_question', 'custom_answer', 'custom_label']",
+      "unmapped_label_error": "qevasion-test-0119: raw label 'unmapped_demo_code' in 'custom_label' is absent from label_mapping"
+    },
+    "qnli": {
+      "id": "qnli-dev-000743",
+      "label": "entailment",
+      "group": "wiki:Electric_motor",
+      "original_columns": {
+        "text_a_column": "question",
+        "text_b_column": "sentence",
+        "label_column": "label"
+      },
+      "renamed_columns": {
+        "text_a_column": "custom_question",
+        "text_b_column": "custom_answer",
+        "label_column": "custom_label"
+      },
+      "renamed_label_mapping": {
+        "demo_class_code": "entailment"
+      },
+      "canonical_record_equal": true,
+      "invalid_column_error": "QNLI: missing required raw columns ['missing_answer_column']; available columns: ['index', 'custom_question', 'custom_answer', 'custom_label']",
+      "unmapped_label_error": "qnli-dev-000743: raw label 'unmapped_demo_code' in 'custom_label' is absent from label_mapping"
+    }
+  },
+  "rebuilt_partitions": {
+    "qevasion_official.csv": {
+      "rows": 3756,
+      "sha256": "222e47e8da33d0dea1acea688642fc4cdb950ca1dff70b8ef0d62bd304510339",
+      "bytewise_equal_to_study_partition": true
+    },
+    "qevasion_grouped.csv": {
+      "rows": 3166,
+      "sha256": "9811501d43ac8c8a531e151a1c35740cb442afe825632a54b2efef08cf1833a1",
+      "bytewise_equal_to_study_partition": true
+    },
+    "qnli.csv": {
+      "rows": 19462,
+      "sha256": "c5a2f0711c5f7a1000e19006260f4e700fd385151cfacb91b83b61d648803827",
+      "bytewise_equal_to_study_partition": true
+    }
+  }
+}

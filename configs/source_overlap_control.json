@@ -1,0 +1,8 @@
+{
+  "seeds": [20251125, 20251126, 20251127],
+  "length_bin_boundaries": [100, 300],
+  "smaller_strict_train_size": 1748,
+  "strata": ["president", "label", "answer_length_bin"],
+  "tfidf": {"ngram_top": 2, "c": 1.0, "class_weight": "balanced"},
+  "minilm": {"c": 10.0, "class_weight": null, "interactions": false}
+}

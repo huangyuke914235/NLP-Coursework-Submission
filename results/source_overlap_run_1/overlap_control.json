@@ -1,0 +1,1713 @@
+{
+  "protocol": {
+    "test_and_validation_fixed": true,
+    "source_exposure_is_retrospective": true,
+    "full_strict_train_count": 2274,
+    "eligible_exposed_count": 526,
+    "validation_count": 584,
+    "test_count": 308,
+    "candidate_exposed_test_count": 107,
+    "settings_selected_in_grouped_validation_before_diagnostic": true,
+    "config": {
+      "seeds": [
+        20251125,
+        20251126,
+        20251127
+      ],
+      "length_bin_boundaries": [
+        100,
+        300
+      ],
+      "smaller_strict_train_size": 1748,
+      "strata": [
+        "president",
+        "label",
+        "answer_length_bin"
+      ],
+      "tfidf": {
+        "ngram_top": 2,
+        "c": 1.0,
+        "class_weight": "balanced"
+      },
+      "minilm": {
+        "c": 10.0,
+        "class_weight": null,
+        "interactions": false
+      }
+    }
+  },
+  "input_sha256": {
+    "qevasion_grouped.csv": "9811501d43ac8c8a531e151a1c35740cb442afe825632a54b2efef08cf1833a1",
+    "qevasion_official.csv": "222e47e8da33d0dea1acea688642fc4cdb950ca1dff70b8ef0d62bd304510339",
+    "source_overlap_control.json": "a23c8d01723e14f0af52e4481929d1ed830ec8cb457764751532755072260d58",
+    "experiment.json": "3965861edf1f3f7b02cf2e8d755129334df6f321cd951552552bb1dbe3de4607",
+    "run_source_overlap_control.py": "1039ab3cfac2580baa2191ad39340e35bb028c4ea872f7d24c8a208b8d570d5b"
+  },
+  "model_weight_sha256": "53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db",
+  "device": "cuda",
+  "draws": [
+    {
+      "seed": 20251125,
+      "exposed_train_rows": 470,
+      "exposed_interview_groups": 33,
+      "test_rows_from_actually_exposed_groups": 107,
+      "exact_full_vs_overlap_stratum_match": true
+    },
+    {
+      "seed": 20251126,
+      "exposed_train_rows": 470,
+      "exposed_interview_groups": 33,
+      "test_rows_from_actually_exposed_groups": 107,
+      "exact_full_vs_overlap_stratum_match": true
+    },
+    {
+      "seed": 20251127,
+      "exposed_train_rows": 470,
+      "exposed_interview_groups": 33,
+      "test_rows_from_actually_exposed_groups": 107,
+      "exact_full_vs_overlap_stratum_match": true
+    }
+  ],
+  "arms": {
+    "strict_full": {
+      "training_count": 2274,
+      "labels": {
+        "Clear Reply": 707,
+        "Ambivalent": 1349,
+        "Clear Non-Reply": 218
+      },
+      "speakers": {
+        "Joseph R. Biden": 351,
+        "Donald J. Trump": 900,
+        "Barack Obama": 684,
+        "George W. Bush": 339
+      },
+      "scores": {
+        "tfidf": {
+          "test_macro_f1": 0.4241963578780681,
+          "test_accuracy": 0.577922077922078,
+          "validation_macro_f1": 0.5352792004375715,
+          "test_candidate_interviews": {
+            "labels": [
+              "Clear Reply",
+              "Ambivalent",
+              "Clear Non-Reply"
+            ],
+            "count": 107,
+            "accuracy": 0.6635514018691588,
+            "macro_precision": 0.5167384026781444,
+            "macro_recall": 0.5338580338580339,
+            "macro_f1": 0.520254422580004,
+            "per_class": {
+              "Clear Reply": {
+                "precision": 0.29411764705882354,
+                "recall": 0.19230769230769232,
+                "f1": 0.23255813953488372,
+                "support": 26
+              },
+              "Ambivalent": {
+                "precision": 0.7560975609756098,
+                "recall": 0.8378378378378378,
+                "f1": 0.7948717948717948,
+                "support": 74
+              },
+              "Clear Non-Reply": {
+                "precision": 0.5,
+                "recall": 0.5714285714285714,
+                "f1": 0.5333333333333333,
+                "support": 7
+              }
+            },
+            "confusion_matrix": [
+              [
+                5,
+                18,
+                3
+              ],
+              [
+                11,
+                62,
+                1
+              ],
+              [
+                1,
+                2,
+                4
+              ]
+            ]
+          },
+          "test_other_interviews": {
+            "labels": [
+              "Clear Reply",
+              "Ambivalent",
+              "Clear Non-Reply"
+            ],
+            "count": 201,
+            "accuracy": 0.5323383084577115,
+            "macro_precision": 0.3731086976701012,
+            "macro_recall": 0.37080712788259956,
+            "macro_f1": 0.37174709535845135,
+            "per_class": {
+              "Clear Reply": {
+                "precision": 0.3148148148148148,
+                "recall": 0.32075471698113206,
+                "f1": 0.3177570093457944,
+                "support": 53
+              },
+              "Ambivalent": {
+                "precision": 0.6616541353383458,
+                "recall": 0.6666666666666666,
+                "f1": 0.6641509433962264,
+                "support": 132
+              },
+              "Clear Non-Reply": {
+                "precision": 0.14285714285714285,
+                "recall": 0.125,
+                "f1": 0.13333333333333333,
+                "support": 16
+              }
+            },
+            "confusion_matrix": [
+              [
+                17,
+                34,
+                2
+              ],
+              [
+                34,
+                88,
+                10
+              ],
+              [
+                3,
+                11,
+                2
+              ]
+            ]
+          }
+        },
+        "minilm": {
+          "test_macro_f1": 0.3848765432098766,
+          "test_accuracy": 0.5844155844155844,
+          "validation_macro_f1": 0.4408241466201195,
+          "test_candidate_interviews": {
+            "labels": [
+              "Clear Reply",
+              "Ambivalent",
+              "Clear Non-Reply"
+            ],
+            "count": 107,
+            "accuracy": 0.5327102803738317,
+            "macro_precision": 0.34759879496721596,
+            "macro_recall": 0.36793386793386795,
+            "macro_f1": 0.3561111111111111,
+            "per_class": {
+              "Clear Reply": {
+                "precision": 0.13636363636363635,
+                "recall": 0.11538461538461539,
+                "f1": 0.125,
+                "support": 26
+              },
+              "Ambivalent": {
+                "precision": 0.6842105263157895,
+                "recall": 0.7027027027027027,
+                "f1": 0.6933333333333334,
+                "support": 74
+              },
+              "Clear Non-Reply": {
+                "precision": 0.2222222222222222,
+                "recall": 0.2857142857142857,
+                "f1": 0.25,
+                "support": 7
+              }
+            },
+            "confusion_matrix": [
+              [
+                3,
+                21,
+                2
+              ],
+              [
+                17,
+                52,
+                5
+              ],
+              [
+                2,
+                3,
+                2
+              ]
+            ]
+          },
+          "test_other_interviews": {
+            "labels": [
+              "Clear Reply",
+              "Ambivalent",
+              "Clear Non-Reply"
+            ],
+            "count": 201,
+            "accuracy": 0.6119402985074627,
+            "macro_precision": 0.4067829457364341,
+            "macro_recall": 0.3929030874785591,
+            "macro_f1": 0.3940602836879432,
+            "per_class": {
+              "Clear Reply": {
+                "precision": 0.3953488372093023,
+                "recall": 0.32075471698113206,
+                "f1": 0.3541666666666667,
+                "support": 53
+              },
+              "Ambivalent": {
+                "precision": 0.7,
+                "recall": 0.7954545454545454,
+                "f1": 0.7446808510638298,
+                "support": 132
+              },
+              "Clear Non-Reply": {
+                "precision": 0.125,
+                "recall": 0.0625,
+                "f1": 0.08333333333333333,
+                "support": 16
+              }
+            },
+            "confusion_matrix": [
+              [
+                17,
+                35,
+                1
+              ],
+              [
+                21,
+                105,
+                6
+              ],
+              [
+                5,
+                10,
+                1
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "matched_overlap_20251125": {
+      "training_count": 2274,
+      "labels": {
+        "Clear Reply": 707,
+        "Ambivalent": 1349,
+        "Clear Non-Reply": 218
+      },
+      "speakers": {
+        "Joseph R. Biden": 351,
+        "Donald J. Trump": 900,
+        "Barack Obama": 684,
+        "George W. Bush": 339
+      },
+      "scores": {
+        "tfidf": {
+          "test_macro_f1": 0.4217056530214425,
+          "test_accuracy": 0.5422077922077922,
+          "validation_macro_f1": 0.5160820898707762,
+          "test_candidate_interviews": {
+            "labels": [
+              "Clear Reply",
+              "Ambivalent",
+              "Clear Non-Reply"
+            ],
+            "count": 107,
+            "accuracy": 0.5700934579439252,
+            "macro_precision": 0.46950830140485317,
+            "macro_recall": 0.4456984456984457,
+            "macro_f1": 0.45646134687230583,
+            "per_class": {
+              "Clear Reply": {
+                "precision": 0.1724137931034483,
+                "recall": 0.19230769230769232,
+                "f1": 0.18181818181818182,
+                "support": 26
+              },
+              "Ambivalent": {
+                "precision": 0.7361111111111112,
+                "recall": 0.7162162162162162,
+                "f1": 0.726027397260274,
+                "support": 74
+              },
+              "Clear Non-Reply": {
+                "precision": 0.5,
+                "recall": 0.42857142857142855,
+                "f1": 0.46153846153846156,
+                "support": 7
+              }
+            },
+            "confusion_matrix": [
+              [
+                5,
+                18,
+                3
+              ],
+              [
+                21,
+                53,
+                0
+              ],
+              [
+                3,
+                1,
+                3
+              ]
+            ]
+          },
+          "test_other_interviews": {
+            "labels": [
+              "Clear Reply",
+              "Ambivalent",
+              "Clear Non-Reply"
+            ],
+            "count": 201,
+            "accuracy": 0.527363184079602,
+            "macro_precision": 0.40807962529274006,
+            "macro_recall": 0.40866209262435677,
+            "macro_f1": 0.4072540501402842,
+            "per_class": {
+              "Clear Reply": {
+                "precision": 0.2857142857142857,
+                "recall": 0.33962264150943394,
+                "f1": 0.3103448275862069,
+                "support": 53
+              },
+              "Ambivalent": {
+                "precision": 0.6885245901639344,
+                "recall": 0.6363636363636364,
+                "f1": 0.6614173228346457,
+                "support": 132
+              },
+              "Clear Non-Reply": {
+                "precision": 0.25,
+                "recall": 0.25,
+                "f1": 0.25,
+                "support": 16
+              }
+            },
+            "confusion_matrix": [
+              [
+                18,
+                33,
+                2
+              ],
+              [
+                38,
+                84,
+                10
+              ],
+              [
+                7,
+                5,
+                4
+              ]
+            ]
+          }
+        },
+        "minilm": {
+          "test_macro_f1": 0.4478044478044478,
+          "test_accuracy": 0.6331168831168831,
+          "validation_macro_f1": 0.4543625537967088,
+          "test_candidate_interviews": {
+            "labels": [
+              "Clear Reply",
+              "Ambivalent",
+              "Clear Non-Reply"
+            ],
+            "count": 107,
+            "accuracy": 0.616822429906542,
+            "macro_precision": 0.46891933028919325,
+            "macro_recall": 0.49316899316899315,
+            "macro_f1": 0.47900826997465656,
+            "per_class": {
+              "Clear Reply": {
+                "precision": 0.32,
+                "recall": 0.3076923076923077,
+                "f1": 0.3137254901960784,
+                "support": 26
+              },
+              "Ambivalent": {
+                "precision": 0.7534246575342466,
+                "recall": 0.7432432432432432,
+                "f1": 0.7482993197278912,
+                "support": 74
+              },
+              "Clear Non-Reply": {
+                "precision": 0.3333333333333333,
+                "recall": 0.42857142857142855,
+                "f1": 0.375,
+                "support": 7
+              }
+            },
+            "confusion_matrix": [
+              [
+                8,
+                15,
+                3
+              ],
+              [
+                16,
+                55,
+                3
+              ],
+              [
+                1,
+                3,
+                3
+              ]
+            ]
+          },
+          "test_other_interviews": {
+            "labels": [
+              "Clear Reply",
+              "Ambivalent",
+              "Clear Non-Reply"
+            ],
+            "count": 201,
+            "accuracy": 0.6417910447761194,
+            "macro_precision": 0.4391341991341991,
+            "macro_recall": 0.4193467695826187,
+            "macro_f1": 0.42176170085608655,
+            "per_class": {
+              "Clear Reply": {
+                "precision": 0.45454545454545453,
+                "recall": 0.37735849056603776,
+                "f1": 0.41237113402061853,
+                "support": 53
+              },
+              "Ambivalent": {
+                "precision": 0.72,
+                "recall": 0.8181818181818182,
+                "f1": 0.7659574468085106,
+                "support": 132
+              },
+              "Clear Non-Reply": {
+                "precision": 0.14285714285714285,
+                "recall": 0.0625,
+                "f1": 0.08695652173913043,
+                "support": 16
+              }
+            },
+            "confusion_matrix": [
+              [
+                20,
+                32,
+                1
+              ],
+              [
+                19,
+                108,
+                5
+              ],
+              [
+                5,
+                10,
+                1
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "strict_smaller_20251125": {
+      "training_count": 1748,
+      "labels": {
+        "Clear Reply": 542,
+        "Ambivalent": 1038,
+        "Clear Non-Reply": 168
+      },
+      "speakers": {
+        "Joseph R. Biden": 270,
+        "Donald J. Trump": 691,
+        "Barack Obama": 526,
+        "George W. Bush": 261
+      },
+      "scores": {
+        "tfidf": {
+          "test_macro_f1": 0.4306263049683324,
+          "test_accuracy": 0.5909090909090909,
+          "validation_macro_f1": 0.5097296327657679,
+          "test_candidate_interviews": {
+            "labels": [
+              "Clear Reply",
+              "Ambivalent",
+              "Clear Non-Reply"
+            ],
+            "count": 107,
+            "accuracy": 0.6635514018691588,
+            "macro_precision": 0.4916517590936196,
+            "macro_recall": 0.5172260172260172,
+            "macro_f1": 0.49572649572649574,
+            "per_class": {
+              "Clear Reply": {
+                "precision": 0.23076923076923078,
+                "recall": 0.11538461538461539,
+                "f1": 0.15384615384615385,
+                "support": 26
+              },
+              "Ambivalent": {
+                "precision": 0.7441860465116279,
+                "recall": 0.8648648648648649,
+                "f1": 0.8,
+                "support": 74
+              },
+              "Clear Non-Reply": {
+                "precision": 0.5,
+                "recall": 0.5714285714285714,
+                "f1": 0.5333333333333333,
+                "support": 7
+              }
+            },
+            "confusion_matrix": [
+              [
+                3,
+                20,
+                3
+              ],
+              [
+                9,
+                64,
+                1
+              ],
+              [
+                1,
+                2,
+                4
+              ]
+            ]
+          },
+          "test_other_interviews": {
+            "labels": [
+              "Clear Reply",
+              "Ambivalent",
+              "Clear Non-Reply"
+            ],
+            "count": 201,
+            "accuracy": 0.5522388059701493,
+            "macro_precision": 0.39607122812388385,
+            "macro_recall": 0.3916881074899943,
+            "macro_f1": 0.39329841685513633,
+            "per_class": {
+              "Clear Reply": {
+                "precision": 0.3191489361702128,
+                "recall": 0.2830188679245283,
+                "f1": 0.3,
+                "support": 53
+              },
+              "Ambivalent": {
+                "precision": 0.6690647482014388,
+                "recall": 0.7045454545454546,
+                "f1": 0.6863468634686347,
+                "support": 132
+              },
+              "Clear Non-Reply": {
+                "precision": 0.2,
+                "recall": 0.1875,
+                "f1": 0.1935483870967742,
+                "support": 16
+              }
+            },
+            "confusion_matrix": [
+              [
+                15,
+                36,
+                2
+              ],
+              [
+                29,
+                93,
+                10
+              ],
+              [
+                3,
+                10,
+                3
+              ]
+            ]
+          }
+        },
+        "minilm": {
+          "test_macro_f1": 0.4282032230864266,
+          "test_accuracy": 0.6168831168831169,
+          "validation_macro_f1": 0.46056778421472516,
+          "test_candidate_interviews": {
+            "labels": [
+              "Clear Reply",
+              "Ambivalent",
+              "Clear Non-Reply"
+            ],
+            "count": 107,
+            "accuracy": 0.6261682242990654,
+            "macro_precision": 0.47202380952380957,
+            "macro_recall": 0.47272547272547266,
+            "macro_f1": 0.4707321663843403,
+            "per_class": {
+              "Clear Reply": {
+                "precision": 0.25,
+                "recall": 0.19230769230769232,
+                "f1": 0.21739130434782608,
+                "support": 26
+              },
+              "Ambivalent": {
+                "precision": 0.7375,
+                "recall": 0.7972972972972973,
+                "f1": 0.7662337662337663,
+                "support": 74
+              },
+              "Clear Non-Reply": {
+                "precision": 0.42857142857142855,
+                "recall": 0.42857142857142855,
+                "f1": 0.42857142857142855,
+                "support": 7
+              }
+            },
+            "confusion_matrix": [
+              [
+                5,
+                19,
+                2
+              ],
+              [
+                13,
+                59,
+                2
+              ],
+              [
+                2,
+                2,
+                3
+              ]
+            ]
+          },
+          "test_other_interviews": {
+            "labels": [
+              "Clear Reply",
+              "Ambivalent",
+              "Clear Non-Reply"
+            ],
+            "count": 201,
+            "accuracy": 0.6119402985074627,
+            "macro_precision": 0.4122880644619775,
+            "macro_recall": 0.39666714312940726,
+            "macro_f1": 0.3978166760775457,
+            "per_class": {
+              "Clear Reply": {
+                "precision": 0.391304347826087,
+                "recall": 0.33962264150943394,
+                "f1": 0.36363636363636365,
+                "support": 53
+              },
+              "Ambivalent": {
+                "precision": 0.7027027027027027,
+                "recall": 0.7878787878787878,
+                "f1": 0.7428571428571429,
+                "support": 132
+              },
+              "Clear Non-Reply": {
+                "precision": 0.14285714285714285,
+                "recall": 0.0625,
+                "f1": 0.08695652173913043,
+                "support": 16
+              }
+            },
+            "confusion_matrix": [
+              [
+                18,
+                34,
+                1
+              ],
+              [
+                23,
+                104,
+                5
+              ],
+              [
+                5,
+                10,
+                1
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "matched_overlap_20251126": {
+      "training_count": 2274,
+      "labels": {
+        "Clear Reply": 707,
+        "Ambivalent": 1349,
+        "Clear Non-Reply": 218
+      },
+      "speakers": {
+        "Joseph R. Biden": 351,
+        "Donald J. Trump": 900,
+        "Barack Obama": 684,
+        "George W. Bush": 339
+      },
+      "scores": {
+        "tfidf": {
+          "test_macro_f1": 0.41892528034698245,
+          "test_accuracy": 0.5714285714285714,
+          "validation_macro_f1": 0.5436256358709602,
+          "test_candidate_interviews": {
+            "labels": [
+              "Clear Reply",
+              "Ambivalent",
+              "Clear Non-Reply"
+            ],
+            "count": 107,
+            "accuracy": 0.6355140186915887,
+            "macro_precision": 0.46463414634146344,
+            "macro_recall": 0.4341154341154341,
+            "macro_f1": 0.44425863991081377,
+            "per_class": {
+              "Clear Reply": {
+                "precision": 0.25,
+                "recall": 0.19230769230769232,
+                "f1": 0.21739130434782608,
+                "support": 26
+              },
+              "Ambivalent": {
+                "precision": 0.7439024390243902,
+                "recall": 0.8243243243243243,
+                "f1": 0.782051282051282,
+                "support": 74
+              },
+              "Clear Non-Reply": {
+                "precision": 0.4,
+                "recall": 0.2857142857142857,
+                "f1": 0.3333333333333333,
+                "support": 7
+              }
+            },
+            "confusion_matrix": [
+              [
+                5,
+                18,
+                3
+              ],
+              [
+                13,
+                61,
+                0
+              ],
+              [
+                2,
+                3,
+                2
+              ]
+            ]
+          },
+          "test_other_interviews": {
+            "labels": [
+              "Clear Reply",
+              "Ambivalent",
+              "Clear Non-Reply"
+            ],
+            "count": 201,
+            "accuracy": 0.5373134328358209,
+            "macro_precision": 0.4129764971870235,
+            "macro_recall": 0.3986563750714694,
+            "macro_f1": 0.4047888704145481,
+            "per_class": {
+              "Clear Reply": {
+                "precision": 0.2545454545454545,
+                "recall": 0.2641509433962264,
+                "f1": 0.25925925925925924,
+                "support": 53
+              },
+              "Ambivalent": {
+                "precision": 0.6766917293233082,
+                "recall": 0.6818181818181818,
+                "f1": 0.6792452830188679,
+                "support": 132
+              },
+              "Clear Non-Reply": {
+                "precision": 0.3076923076923077,
+                "recall": 0.25,
+                "f1": 0.27586206896551724,
+                "support": 16
+              }
+            },
+            "confusion_matrix": [
+              [
+                14,
+                37,
+                2
+              ],
+              [
+                35,
+                90,
+                7
+              ],
+              [
+                6,
+                6,
+                4
+              ]
+            ]
+          }
+        },
+        "minilm": {
+          "test_macro_f1": 0.4343242855091196,
+          "test_accuracy": 0.6103896103896104,
+          "validation_macro_f1": 0.4827117327117327,
+          "test_candidate_interviews": {
+            "labels": [
+              "Clear Reply",
+              "Ambivalent",
+              "Clear Non-Reply"
+            ],
+            "count": 107,
+            "accuracy": 0.5607476635514018,
+            "macro_precision": 0.3959435626102292,
+            "macro_recall": 0.41471141471141476,
+            "macro_f1": 0.40259279812553955,
+            "per_class": {
+              "Clear Reply": {
+                "precision": 0.25925925925925924,
+                "recall": 0.2692307692307692,
+                "f1": 0.2641509433962264,
+                "support": 26
+              },
+              "Ambivalent": {
+                "precision": 0.7285714285714285,
+                "recall": 0.6891891891891891,
+                "f1": 0.7083333333333334,
+                "support": 74
+              },
+              "Clear Non-Reply": {
+                "precision": 0.2,
+                "recall": 0.2857142857142857,
+                "f1": 0.23529411764705882,
+                "support": 7
+              }
+            },
+            "confusion_matrix": [
+              [
+                7,
+                15,
+                4
+              ],
+              [
+                19,
+                51,
+                4
+              ],
+              [
+                1,
+                4,
+                2
+              ]
+            ]
+          },
+          "test_other_interviews": {
+            "labels": [
+              "Clear Reply",
+              "Ambivalent",
+              "Clear Non-Reply"
+            ],
+            "count": 201,
+            "accuracy": 0.6368159203980099,
+            "macro_precision": 0.4807974559686888,
+            "macro_recall": 0.43889365351629506,
+            "macro_f1": 0.44838343702997135,
+            "per_class": {
+              "Clear Reply": {
+                "precision": 0.4375,
+                "recall": 0.39622641509433965,
+                "f1": 0.4158415841584158,
+                "support": 53
+              },
+              "Ambivalent": {
+                "precision": 0.7191780821917808,
+                "recall": 0.7954545454545454,
+                "f1": 0.7553956834532374,
+                "support": 132
+              },
+              "Clear Non-Reply": {
+                "precision": 0.2857142857142857,
+                "recall": 0.125,
+                "f1": 0.17391304347826086,
+                "support": 16
+              }
+            },
+            "confusion_matrix": [
+              [
+                21,
+                32,
+                0
+              ],
+              [
+                22,
+                105,
+                5
+              ],
+              [
+                5,
+                9,
+                2
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "strict_smaller_20251126": {
+      "training_count": 1748,
+      "labels": {
+        "Clear Reply": 542,
+        "Ambivalent": 1038,
+        "Clear Non-Reply": 168
+      },
+      "speakers": {
+        "Joseph R. Biden": 270,
+        "Donald J. Trump": 691,
+        "Barack Obama": 526,
+        "George W. Bush": 261
+      },
+      "scores": {
+        "tfidf": {
+          "test_macro_f1": 0.4086651053864168,
+          "test_accuracy": 0.5844155844155844,
+          "validation_macro_f1": 0.5346459096459096,
+          "test_candidate_interviews": {
+            "labels": [
+              "Clear Reply",
+              "Ambivalent",
+              "Clear Non-Reply"
+            ],
+            "count": 107,
+            "accuracy": 0.6261682242990654,
+            "macro_precision": 0.4938949938949939,
+            "macro_recall": 0.5158400158400158,
+            "macro_f1": 0.5030857285056612,
+            "per_class": {
+              "Clear Reply": {
+                "precision": 0.23809523809523808,
+                "recall": 0.19230769230769232,
+                "f1": 0.2127659574468085,
+                "support": 26
+              },
+              "Ambivalent": {
+                "precision": 0.7435897435897436,
+                "recall": 0.7837837837837838,
+                "f1": 0.7631578947368421,
+                "support": 74
+              },
+              "Clear Non-Reply": {
+                "precision": 0.5,
+                "recall": 0.5714285714285714,
+                "f1": 0.5333333333333333,
+                "support": 7
+              }
+            },
+            "confusion_matrix": [
+              [
+                5,
+                18,
+                3
+              ],
+              [
+                15,
+                58,
+                1
+              ],
+              [
+                1,
+                2,
+                4
+              ]
+            ]
+          },
+          "test_other_interviews": {
+            "labels": [
+              "Clear Reply",
+              "Ambivalent",
+              "Clear Non-Reply"
+            ],
+            "count": 201,
+            "accuracy": 0.5621890547263682,
+            "macro_precision": 0.36355311355311354,
+            "macro_recall": 0.3601224509243377,
+            "macro_f1": 0.36046652087889197,
+            "per_class": {
+              "Clear Reply": {
+                "precision": 0.3409090909090909,
+                "recall": 0.2830188679245283,
+                "f1": 0.30927835051546393,
+                "support": 53
+              },
+              "Ambivalent": {
+                "precision": 0.6783216783216783,
+                "recall": 0.7348484848484849,
+                "f1": 0.7054545454545454,
+                "support": 132
+              },
+              "Clear Non-Reply": {
+                "precision": 0.07142857142857142,
+                "recall": 0.0625,
+                "f1": 0.06666666666666667,
+                "support": 16
+              }
+            },
+            "confusion_matrix": [
+              [
+                15,
+                35,
+                3
+              ],
+              [
+                25,
+                97,
+                10
+              ],
+              [
+                4,
+                11,
+                1
+              ]
+            ]
+          }
+        },
+        "minilm": {
+          "test_macro_f1": 0.41480360593222504,
+          "test_accuracy": 0.6071428571428571,
+          "validation_macro_f1": 0.42415840653287035,
+          "test_candidate_interviews": {
+            "labels": [
+              "Clear Reply",
+              "Ambivalent",
+              "Clear Non-Reply"
+            ],
+            "count": 107,
+            "accuracy": 0.6074766355140186,
+            "macro_precision": 0.45138154027042915,
+            "macro_recall": 0.42060192060192064,
+            "macro_f1": 0.43149546251811177,
+            "per_class": {
+              "Clear Reply": {
+                "precision": 0.23809523809523808,
+                "recall": 0.19230769230769232,
+                "f1": 0.2127659574468085,
+                "support": 26
+              },
+              "Ambivalent": {
+                "precision": 0.7160493827160493,
+                "recall": 0.7837837837837838,
+                "f1": 0.7483870967741936,
+                "support": 74
+              },
+              "Clear Non-Reply": {
+                "precision": 0.4,
+                "recall": 0.2857142857142857,
+                "f1": 0.3333333333333333,
+                "support": 7
+              }
+            },
+            "confusion_matrix": [
+              [
+                5,
+                20,
+                1
+              ],
+              [
+                14,
+                58,
+                2
+              ],
+              [
+                2,
+                3,
+                2
+              ]
+            ]
+          },
+          "test_other_interviews": {
+            "labels": [
+              "Clear Reply",
+              "Ambivalent",
+              "Clear Non-Reply"
+            ],
+            "count": 201,
+            "accuracy": 0.6069651741293532,
+            "macro_precision": 0.4403930521980482,
+            "macro_recall": 0.3979059462550028,
+            "macro_f1": 0.3997325216749677,
+            "per_class": {
+              "Clear Reply": {
+                "precision": 0.37254901960784315,
+                "recall": 0.3584905660377358,
+                "f1": 0.36538461538461536,
+                "support": 53
+              },
+              "Ambivalent": {
+                "precision": 0.6986301369863014,
+                "recall": 0.7727272727272727,
+                "f1": 0.7338129496402878,
+                "support": 132
+              },
+              "Clear Non-Reply": {
+                "precision": 0.25,
+                "recall": 0.0625,
+                "f1": 0.1,
+                "support": 16
+              }
+            },
+            "confusion_matrix": [
+              [
+                19,
+                33,
+                1
+              ],
+              [
+                28,
+                102,
+                2
+              ],
+              [
+                4,
+                11,
+                1
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "matched_overlap_20251127": {
+      "training_count": 2274,
+      "labels": {
+        "Clear Reply": 707,
+        "Ambivalent": 1349,
+        "Clear Non-Reply": 218
+      },
+      "speakers": {
+        "Joseph R. Biden": 351,
+        "Donald J. Trump": 900,
+        "Barack Obama": 684,
+        "George W. Bush": 339
+      },
+      "scores": {
+        "tfidf": {
+          "test_macro_f1": 0.3951664386684906,
+          "test_accuracy": 0.5422077922077922,
+          "validation_macro_f1": 0.5242361560008618,
+          "test_candidate_interviews": {
+            "labels": [
+              "Clear Reply",
+              "Ambivalent",
+              "Clear Non-Reply"
+            ],
+            "count": 107,
+            "accuracy": 0.5700934579439252,
+            "macro_precision": 0.4373824373824374,
+            "macro_recall": 0.4373824373824374,
+            "macro_f1": 0.4373824373824374,
+            "per_class": {
+              "Clear Reply": {
+                "precision": 0.15384615384615385,
+                "recall": 0.15384615384615385,
+                "f1": 0.15384615384615385,
+                "support": 26
+              },
+              "Ambivalent": {
+                "precision": 0.7297297297297297,
+                "recall": 0.7297297297297297,
+                "f1": 0.7297297297297297,
+                "support": 74
+              },
+              "Clear Non-Reply": {
+                "precision": 0.42857142857142855,
+                "recall": 0.42857142857142855,
+                "f1": 0.42857142857142855,
+                "support": 7
+              }
+            },
+            "confusion_matrix": [
+              [
+                4,
+                18,
+                4
+              ],
+              [
+                20,
+                54,
+                0
+              ],
+              [
+                2,
+                2,
+                3
+              ]
+            ]
+          },
+          "test_other_interviews": {
+            "labels": [
+              "Clear Reply",
+              "Ambivalent",
+              "Clear Non-Reply"
+            ],
+            "count": 201,
+            "accuracy": 0.527363184079602,
+            "macro_precision": 0.37524038461538467,
+            "macro_recall": 0.37204593100819516,
+            "macro_f1": 0.3726845222725601,
+            "per_class": {
+              "Clear Reply": {
+                "precision": 0.3,
+                "recall": 0.33962264150943394,
+                "f1": 0.3185840707964602,
+                "support": 53
+              },
+              "Ambivalent": {
+                "precision": 0.671875,
+                "recall": 0.6515151515151515,
+                "f1": 0.6615384615384615,
+                "support": 132
+              },
+              "Clear Non-Reply": {
+                "precision": 0.15384615384615385,
+                "recall": 0.125,
+                "f1": 0.13793103448275862,
+                "support": 16
+              }
+            },
+            "confusion_matrix": [
+              [
+                18,
+                33,
+                2
+              ],
+              [
+                37,
+                86,
+                9
+              ],
+              [
+                5,
+                9,
+                2
+              ]
+            ]
+          }
+        },
+        "minilm": {
+          "test_macro_f1": 0.42714653546896214,
+          "test_accuracy": 0.5876623376623377,
+          "validation_macro_f1": 0.5013840300068525,
+          "test_candidate_interviews": {
+            "labels": [
+              "Clear Reply",
+              "Ambivalent",
+              "Clear Non-Reply"
+            ],
+            "count": 107,
+            "accuracy": 0.5046728971962616,
+            "macro_precision": 0.3762626262626263,
+            "macro_recall": 0.3793683793683793,
+            "macro_f1": 0.37573311810599946,
+            "per_class": {
+              "Clear Reply": {
+                "precision": 0.18181818181818182,
+                "recall": 0.23076923076923078,
+                "f1": 0.2033898305084746,
+                "support": 26
+              },
+              "Ambivalent": {
+                "precision": 0.696969696969697,
+                "recall": 0.6216216216216216,
+                "f1": 0.6571428571428571,
+                "support": 74
+              },
+              "Clear Non-Reply": {
+                "precision": 0.25,
+                "recall": 0.2857142857142857,
+                "f1": 0.26666666666666666,
+                "support": 7
+              }
+            },
+            "confusion_matrix": [
+              [
+                6,
+                16,
+                4
+              ],
+              [
+                26,
+                46,
+                2
+              ],
+              [
+                1,
+                4,
+                2
+              ]
+            ]
+          },
+          "test_other_interviews": {
+            "labels": [
+              "Clear Reply",
+              "Ambivalent",
+              "Clear Non-Reply"
+            ],
+            "count": 201,
+            "accuracy": 0.6318407960199005,
+            "macro_precision": 0.47629115070975536,
+            "macro_recall": 0.44714837049742706,
+            "macro_f1": 0.4569145758661888,
+            "per_class": {
+              "Clear Reply": {
+                "precision": 0.4418604651162791,
+                "recall": 0.3584905660377358,
+                "f1": 0.3958333333333333,
+                "support": 53
+              },
+              "Ambivalent": {
+                "precision": 0.7142857142857143,
+                "recall": 0.7954545454545454,
+                "f1": 0.7526881720430108,
+                "support": 132
+              },
+              "Clear Non-Reply": {
+                "precision": 0.2727272727272727,
+                "recall": 0.1875,
+                "f1": 0.2222222222222222,
+                "support": 16
+              }
+            },
+            "confusion_matrix": [
+              [
+                19,
+                34,
+                0
+              ],
+              [
+                19,
+                105,
+                8
+              ],
+              [
+                5,
+                8,
+                3
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "strict_smaller_20251127": {
+      "training_count": 1748,
+      "labels": {
+        "Clear Reply": 542,
+        "Ambivalent": 1038,
+        "Clear Non-Reply": 168
+      },
+      "speakers": {
+        "Joseph R. Biden": 270,
+        "Donald J. Trump": 691,
+        "Barack Obama": 526,
+        "George W. Bush": 261
+      },
+      "scores": {
+        "tfidf": {
+          "test_macro_f1": 0.426486089276787,
+          "test_accuracy": 0.5876623376623377,
+          "validation_macro_f1": 0.5211493835911217,
+          "test_candidate_interviews": {
+            "labels": [
+              "Clear Reply",
+              "Ambivalent",
+              "Clear Non-Reply"
+            ],
+            "count": 107,
+            "accuracy": 0.6728971962616822,
+            "macro_precision": 0.5337763012181617,
+            "macro_recall": 0.53004653004653,
+            "macro_f1": 0.5238095238095238,
+            "per_class": {
+              "Clear Reply": {
+                "precision": 0.2857142857142857,
+                "recall": 0.15384615384615385,
+                "f1": 0.2,
+                "support": 26
+              },
+              "Ambivalent": {
+                "precision": 0.7441860465116279,
+                "recall": 0.8648648648648649,
+                "f1": 0.8,
+                "support": 74
+              },
+              "Clear Non-Reply": {
+                "precision": 0.5714285714285714,
+                "recall": 0.5714285714285714,
+                "f1": 0.5714285714285714,
+                "support": 7
+              }
+            },
+            "confusion_matrix": [
+              [
+                4,
+                20,
+                2
+              ],
+              [
+                9,
+                64,
+                1
+              ],
+              [
+                1,
+                2,
+                4
+              ]
+            ]
+          },
+          "test_other_interviews": {
+            "labels": [
+              "Clear Reply",
+              "Ambivalent",
+              "Clear Non-Reply"
+            ],
+            "count": 201,
+            "accuracy": 0.5422885572139303,
+            "macro_precision": 0.37726840689485597,
+            "macro_recall": 0.3720935772822565,
+            "macro_f1": 0.37406775594187464,
+            "per_class": {
+              "Clear Reply": {
+                "precision": 0.3137254901960784,
+                "recall": 0.3018867924528302,
+                "f1": 0.3076923076923077,
+                "support": 53
+              },
+              "Ambivalent": {
+                "precision": 0.6642335766423357,
+                "recall": 0.6893939393939394,
+                "f1": 0.6765799256505576,
+                "support": 132
+              },
+              "Clear Non-Reply": {
+                "precision": 0.15384615384615385,
+                "recall": 0.125,
+                "f1": 0.13793103448275862,
+                "support": 16
+              }
+            },
+            "confusion_matrix": [
+              [
+                16,
+                35,
+                2
+              ],
+              [
+                32,
+                91,
+                9
+              ],
+              [
+                3,
+                11,
+                2
+              ]
+            ]
+          }
+        },
+        "minilm": {
+          "test_macro_f1": 0.36181960116386347,
+          "test_accuracy": 0.577922077922078,
+          "validation_macro_f1": 0.4349387020298458,
+          "test_candidate_interviews": {
+            "labels": [
+              "Clear Reply",
+              "Ambivalent",
+              "Clear Non-Reply"
+            ],
+            "count": 107,
+            "accuracy": 0.5700934579439252,
+            "macro_precision": 0.2951993805652342,
+            "macro_recall": 0.30803880803880807,
+            "macro_f1": 0.30032733224222585,
+            "per_class": {
+              "Clear Reply": {
+                "precision": 0.19047619047619047,
+                "recall": 0.15384615384615385,
+                "f1": 0.1702127659574468,
+                "support": 26
+              },
+              "Ambivalent": {
+                "precision": 0.6951219512195121,
+                "recall": 0.7702702702702703,
+                "f1": 0.7307692307692307,
+                "support": 74
+              },
+              "Clear Non-Reply": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1": 0.0,
+                "support": 7
+              }
+            },
+            "confusion_matrix": [
+              [
+                4,
+                20,
+                2
+              ],
+              [
+                15,
+                57,
+                2
+              ],
+              [
+                2,
+                5,
+                0
+              ]
+            ]
+          },
+          "test_other_interviews": {
+            "labels": [
+              "Clear Reply",
+              "Ambivalent",
+              "Clear Non-Reply"
+            ],
+            "count": 201,
+            "accuracy": 0.582089552238806,
+            "macro_precision": 0.395339284128253,
+            "macro_recall": 0.3890437392795884,
+            "macro_f1": 0.38855073130170553,
+            "per_class": {
+              "Clear Reply": {
+                "precision": 0.37037037037037035,
+                "recall": 0.37735849056603776,
+                "f1": 0.37383177570093457,
+                "support": 53
+              },
+              "Ambivalent": {
+                "precision": 0.6906474820143885,
+                "recall": 0.7272727272727273,
+                "f1": 0.7084870848708487,
+                "support": 132
+              },
+              "Clear Non-Reply": {
+                "precision": 0.125,
+                "recall": 0.0625,
+                "f1": 0.08333333333333333,
+                "support": 16
+              }
+            },
+            "confusion_matrix": [
+              [
+                20,
+                33,
+                0
+              ],
+              [
+                29,
+                96,
+                7
+              ],
+              [
+                5,
+                10,
+                1
+              ]
+            ]
+          }
+        }
+      }
+    }
+  },
+  "paired_effects": {
+    "tfidf": {
+      "test_macro_f1": {
+        "matched_overlap_minus_strict_full": {
+          "mean": -0.012263900532429576,
+          "sample_sd": 0.01458619740590656,
+          "per_seed": [
+            -0.002490704856625614,
+            -0.005271077531085633,
+            -0.02902991920957748
+          ]
+        },
+        "strict_full_minus_strict_smaller": {
+          "mean": 0.002270524667556025,
+          "sample_sd": 0.0116692126260378,
+          "per_seed": [
+            -0.0064299470902642875,
+            0.01553125249165127,
+            -0.0022897313987189083
+          ]
+        }
+      },
+      "test_accuracy": {
+        "matched_overlap_minus_strict_full": {
+          "mean": -0.025974025974025983,
+          "sample_sd": 0.016870624749047464,
+          "per_seed": [
+            -0.0357142857142857,
+            -0.006493506493506551,
+            -0.0357142857142857
+          ]
+        },
+        "strict_full_minus_strict_smaller": {
+          "mean": -0.009740259740259716,
+          "sample_sd": 0.0032467532467532756,
+          "per_seed": [
+            -0.012987012987012991,
+            -0.00649350649350644,
+            -0.009740259740259716
+          ]
+        }
+      }
+    },
+    "minilm": {
+      "test_macro_f1": {
+        "matched_overlap_minus_strict_full": {
+          "mean": 0.05154854638429993,
+          "sample_sd": 0.010487963046654782,
+          "per_seed": [
+            0.0629279045945712,
+            0.049447742299243036,
+            0.042269992259085565
+          ]
+        },
+        "strict_full_minus_strict_smaller": {
+          "mean": -0.016732266850961797,
+          "sample_sd": 0.03510375041865361,
+          "per_seed": [
+            -0.043326679876550034,
+            -0.029927062722348463,
+            0.023056942046013107
+          ]
+        }
+      },
+      "test_accuracy": {
+        "matched_overlap_minus_strict_full": {
+          "mean": 0.025974025974025983,
+          "sample_sd": 0.022727272727272707,
+          "per_seed": [
+            0.04870129870129869,
+            0.025974025974025983,
+            0.0032467532467532756
+          ]
+        },
+        "strict_full_minus_strict_smaller": {
+          "mean": -0.016233766233766267,
+          "sample_sd": 0.02027596752726752,
+          "per_seed": [
+            -0.032467532467532534,
+            -0.022727272727272707,
+            0.00649350649350644
+          ]
+        }
+      }
+    }
+  }
+}

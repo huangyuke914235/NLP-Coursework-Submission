@@ -1,0 +1,11 @@
+{
+  "validation": {
+    "short_answers": 192,
+    "previous_unique_distinct": 175,
+    "clarification_with_previous": 10
+  },
+  "test": {
+    "short_answers": 57,
+    "previous_unique_distinct": 49
+  }
+}

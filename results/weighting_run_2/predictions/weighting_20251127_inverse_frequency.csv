@@ -1,0 +1,585 @@
+id,gold,prediction,group,answer_length,question_length,prob_Clear Reply,prob_Ambivalent,prob_Clear Non-Reply
+qevasion-train-0012,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-yoon-suk-yeol-south-korea-and-prime-minister,808,19,0.451111465693,0.493517428637,0.0553711205721
+qevasion-train-0013,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-yoon-suk-yeol-south-korea-and-prime-minister,808,19,0.450135976076,0.496312588453,0.0535514838994
+qevasion-train-0014,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-yoon-suk-yeol-south-korea-and-prime-minister,808,32,0.449036598206,0.49898353219,0.0519797578454
+qevasion-train-0015,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-yoon-suk-yeol-south-korea-and-prime-minister,5,8,0.486709237099,0.45189422369,0.0613965988159
+qevasion-train-0102,Clear Reply,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1270,545,32,0.25233104825,0.285370588303,0.46229839325
+qevasion-train-0103,Clear Non-Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1270,150,5,0.472244650126,0.489142268896,0.0386130698025
+qevasion-train-0104,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1270,150,9,0.469988316298,0.486805200577,0.0432064160705
+qevasion-train-0117,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1270,85,14,0.479989796877,0.479989796877,0.0400204211473
+qevasion-train-0118,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1270,32,6,0.413991212845,0.341205656528,0.244803085923
+qevasion-train-0119,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1270,32,4,0.41530880332,0.346664786339,0.238026425242
+qevasion-train-0120,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1270,32,4,0.388570725918,0.313064992428,0.298364251852
+qevasion-train-0121,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1270,173,10,0.473534494638,0.484764039516,0.041701503098
+qevasion-train-0122,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1270,136,11,0.461893081665,0.493606984615,0.0445000194013
+qevasion-train-0123,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1270,557,8,0.46797722578,0.496217012405,0.0358057022095
+qevasion-train-0124,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1270,557,12,0.467004805803,0.497124016285,0.0358711518347
+qevasion-train-0125,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1270,40,9,0.483411341906,0.441873729229,0.0747149661183
+qevasion-train-0126,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1270,40,3,0.46010389924,0.411629736423,0.128266304731
+qevasion-train-0127,Clear Non-Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1270,58,10,0.366161286831,0.313959926367,0.319878786802
+qevasion-train-0128,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1270,58,6,0.452902525663,0.396574735641,0.150522768497
+qevasion-train-0129,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1270,597,7,0.466420888901,0.498445719481,0.0351333543658
+qevasion-train-0130,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1270,597,17,0.464540958405,0.500330328941,0.0351287014782
+qevasion-train-0131,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1270,597,27,0.465320438147,0.4992159307,0.0354636237025
+qevasion-train-0132,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1270,695,19,0.457976490259,0.489421486855,0.0526020601392
+qevasion-train-0133,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1270,245,15,0.461113005877,0.490852236748,0.0480347312987
+qevasion-train-0134,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1270,245,16,0.463348209858,0.491308659315,0.0453431941569
+qevasion-train-0135,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1270,245,9,0.465235948563,0.493310332298,0.0414536520839
+qevasion-train-0136,Ambivalent,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1270,45,13,0.128439724445,0.117862910032,0.753697395325
+qevasion-train-0137,Ambivalent,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1270,45,23,0.128458127379,0.120675243437,0.75086659193
+qevasion-train-0138,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1270,225,6,0.470296770334,0.492866754532,0.0368364863098
+qevasion-train-0139,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1270,2,20,0.448806494474,0.464865475893,0.086328022182
+qevasion-train-0140,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1270,2,20,0.462319612503,0.465945661068,0.0717347487807
+qevasion-train-0141,Clear Reply,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1270,2,6,0.183753296733,0.153232038021,0.663014650345
+qevasion-train-0142,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1270,17,15,0.440962135792,0.401500612497,0.157537281513
+qevasion-train-0143,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1270,17,7,0.401953071356,0.342050492764,0.255996406078
+qevasion-train-0144,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1270,35,14,0.491578727961,0.461795479059,0.0466257669032
+qevasion-train-0145,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1270,35,8,0.493626743555,0.454750269651,0.0516229905188
+qevasion-train-0146,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1270,145,16,0.475191444159,0.47149348259,0.0533150024712
+qevasion-train-0147,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1270,145,40,0.463799923658,0.460190564394,0.076009593904
+qevasion-train-0343,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-yoon-suk-yeol-south-korea-and-prime-minister,1057,7,0.431618958712,0.483390271664,0.0849908143282
+qevasion-train-0344,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-yoon-suk-yeol-south-korea-and-prime-minister,1057,14,0.439157515764,0.49375808239,0.0670844241977
+qevasion-train-0345,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-yoon-suk-yeol-south-korea-and-prime-minister,1057,19,0.430660873652,0.484205037355,0.0851340666413
+qevasion-train-0346,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-yoon-suk-yeol-south-korea-and-prime-minister,1057,16,0.43819513917,0.477517992258,0.0842869281769
+qevasion-train-0347,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-yoon-suk-yeol-south-korea-and-prime-minister,1057,20,0.414336293936,0.462225556374,0.123438172042
+qevasion-train-0348,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-yoon-suk-yeol-south-korea-and-prime-minister,1057,12,0.392923951149,0.442639946938,0.164436146617
+qevasion-train-0349,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1270,158,18,0.465093165636,0.497026830912,0.0378800742328
+qevasion-train-0350,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1270,190,18,0.474892020226,0.488056510687,0.0370514020324
+qevasion-train-0351,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1270,190,9,0.474393010139,0.489451885223,0.0361550748348
+qevasion-train-0352,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1270,190,8,0.475797355175,0.487080574036,0.0371220372617
+qevasion-train-0482,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1259,149,8,0.473352015018,0.490289270878,0.0363586843014
+qevasion-train-0483,Clear Non-Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1259,163,33,0.468423247337,0.49282464385,0.0387520864606
+qevasion-train-0484,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1259,158,9,0.477779239416,0.487202554941,0.035018183291
+qevasion-train-0485,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1259,158,4,0.47875392437,0.486293196678,0.0349528230727
+qevasion-train-0486,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1259,30,7,0.488029718399,0.465681225061,0.0462891459465
+qevasion-train-0487,Clear Reply,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1259,101,11,0.154283970594,0.13509555161,0.710620522499
+qevasion-train-0488,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1259,17,6,0.464593946934,0.430519193411,0.104886896908
+qevasion-train-0489,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1259,141,17,0.479332268238,0.484982460737,0.0356852635741
+qevasion-train-0490,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1259,141,9,0.481988281012,0.481988281012,0.0360234379768
+qevasion-train-0491,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1259,25,8,0.498602956533,0.45933458209,0.0420623868704
+qevasion-train-0492,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1259,15,6,0.466593056917,0.462962001562,0.0704450160265
+qevasion-train-0493,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1259,15,21,0.468703866005,0.463243335485,0.0680527836084
+qevasion-train-0494,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1259,410,9,0.47982403636,0.481701999903,0.0384739674628
+qevasion-train-0495,Ambivalent,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1259,157,7,0.123782366514,0.120914950967,0.755302727222
+qevasion-train-0549,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1259,411,10,0.468418508768,0.494748532772,0.036832973361
+qevasion-train-0550,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1259,411,9,0.469187915325,0.493629187346,0.0371828302741
+qevasion-train-0551,Clear Non-Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1259,411,15,0.469187915325,0.493629187346,0.0371828302741
+qevasion-train-0552,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1259,149,4,0.424449592829,0.43282109499,0.142729267478
+qevasion-train-0571,Clear Non-Reply,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1255,88,10,0.123668715358,0.127594381571,0.748736858368
+qevasion-train-0572,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1255,98,12,0.471065759659,0.491748034954,0.0371861048043
+qevasion-train-0573,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1255,98,11,0.472175598145,0.490984916687,0.0368394628167
+qevasion-train-0574,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1255,5,14,0.488599598408,0.43287524581,0.0785251036286
+qevasion-train-0575,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1255,276,8,0.474684715271,0.487843483686,0.0374717898667
+qevasion-train-0581,Clear Non-Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1255,8,14,0.407421022654,0.33587256074,0.256706386805
+qevasion-train-0582,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1255,49,17,0.481977701187,0.468977183104,0.0490451641381
+qevasion-train-0583,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1255,192,10,0.469051122665,0.493485271931,0.0374635346234
+qevasion-train-0584,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1255,169,6,0.46703723073,0.495220303535,0.0377423912287
+qevasion-train-0585,Clear Non-Reply,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1255,2,20,0.144304588437,0.142623379827,0.713072061539
+qevasion-train-0586,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1255,246,15,0.471763432026,0.490556359291,0.0376801677048
+qevasion-train-0587,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1255,246,8,0.468494027853,0.492899149656,0.0386068448424
+qevasion-train-0588,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1255,45,10,0.474211841822,0.481679588556,0.0441085733473
+qevasion-train-0589,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1255,72,16,0.466855913401,0.476063817739,0.0570802465081
+qevasion-train-0590,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1255,72,11,0.479467600584,0.470193892717,0.0503384917974
+qevasion-train-0591,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1255,74,11,0.467803418636,0.45875531435,0.0734412446618
+qevasion-train-0592,Clear Non-Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1255,3,16,0.460514098406,0.429246336222,0.110239572823
+qevasion-train-0593,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1255,101,11,0.441833049059,0.487157911062,0.0710090398788
+qevasion-train-0594,Clear Non-Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1255,3,7,0.3900436759,0.353408962488,0.256547391415
+qevasion-train-0595,Clear Reply,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1255,3,7,0.123406767845,0.102708227932,0.773885071278
+qevasion-train-0596,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1255,126,26,0.47996249795,0.463382005692,0.0566555075347
+qevasion-train-0597,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1255,41,9,0.493223786354,0.463340878487,0.0434354320168
+qevasion-train-0598,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1255,142,10,0.482151120901,0.476533919573,0.0413150265813
+qevasion-train-0599,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1255,289,19,0.456776410341,0.495826095343,0.0473974756896
+qevasion-train-0600,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1255,289,9,0.410276472569,0.45859131217,0.131132230163
+qevasion-train-0674,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-bedminster-new-jersey,4,9,0.499797970057,0.442796468735,0.0574055761099
+qevasion-train-0675,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-bedminster-new-jersey,36,5,0.482893407345,0.479135483503,0.0379711687565
+qevasion-train-0676,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-bedminster-new-jersey,36,8,0.483580231667,0.477946341038,0.0384734049439
+qevasion-train-0677,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-bedminster-new-jersey,50,9,0.456120550632,0.42764955759,0.116229847074
+qevasion-train-0678,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-bedminster-new-jersey,182,21,0.472908377647,0.491746902466,0.035344813019
+qevasion-train-0679,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-bedminster-new-jersey,119,6,0.473392605782,0.486515551805,0.0400919318199
+qevasion-train-0680,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-bedminster-new-jersey,119,10,0.473012834787,0.489937961102,0.0370492264628
+qevasion-train-0681,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-bedminster-new-jersey,10,13,0.477510720491,0.483139425516,0.0393498763442
+qevasion-train-0682,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-bedminster-new-jersey,10,7,0.486951261759,0.471969336271,0.0410794429481
+qevasion-train-0683,Clear Non-Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-bedminster-new-jersey,16,9,0.438747674227,0.381190598011,0.180061683059
+qevasion-train-0684,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-bedminster-new-jersey,15,13,0.47287017107,0.478444188833,0.0486855991185
+qevasion-train-0705,Clear Non-Reply,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1248,18,9,0.292057961226,0.233190253377,0.474751800299
+qevasion-train-0706,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1248,5,15,0.485945045948,0.432208478451,0.0818464979529
+qevasion-train-0707,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1248,50,7,0.491035789251,0.461285442114,0.0476787500083
+qevasion-train-0708,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1248,50,24,0.486120551825,0.451347619295,0.0625318065286
+qevasion-train-0709,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1248,278,15,0.364401131868,0.38133007288,0.254268795252
+qevasion-train-0710,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1248,278,21,0.326829582453,0.347356617451,0.325813829899
+qevasion-train-0711,Ambivalent,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1248,3,10,0.348618894815,0.290288090706,0.361093014479
+qevasion-train-0712,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1248,94,22,0.465904384851,0.475093483925,0.059002161026
+qevasion-train-0713,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1248,260,18,0.469119697809,0.493557393551,0.0373229272664
+qevasion-train-0714,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1248,928,14,0.462211936712,0.49394774437,0.0438403524458
+qevasion-train-0715,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1248,928,11,0.466120809317,0.494248569012,0.0396305769682
+qevasion-train-0716,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1248,125,3,0.457864761353,0.485494345427,0.056640829891
+qevasion-train-0717,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1248,125,8,0.454290837049,0.489290505648,0.056418672204
+qevasion-train-0724,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1246,41,14,0.488537281752,0.441356658936,0.0701060816646
+qevasion-train-0725,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1246,41,8,0.503544926643,0.420727521181,0.0757275223732
+qevasion-train-0726,Clear Non-Reply,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1246,10,6,0.0986192077398,0.0820781886578,0.819302678108
+qevasion-train-0727,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1246,127,12,0.469458550215,0.493913888931,0.0366274788976
+qevasion-train-0728,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1246,127,9,0.470297962427,0.490946531296,0.0387554988265
+qevasion-train-0729,Ambivalent,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1246,397,9,0.178232461214,0.176155999303,0.645611584187
+qevasion-train-0730,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1246,214,22,0.467393189669,0.497537463903,0.0350693389773
+qevasion-train-0731,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1246,29,10,0.468893229961,0.49139586091,0.0397108756006
+qevasion-train-0749,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1244,181,6,0.46784889698,0.490301400423,0.0418496243656
+qevasion-train-0750,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1244,273,15,0.477181315422,0.48659285903,0.0362257994711
+qevasion-train-0751,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1244,273,16,0.475299954414,0.488475769758,0.0362241975963
+qevasion-train-0752,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1244,104,16,0.485041707754,0.455654501915,0.0593037381768
+qevasion-train-0753,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1244,104,4,0.487352401018,0.448970079422,0.0636775046587
+qevasion-train-0754,Clear Non-Reply,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1244,20,12,0.0761195719242,0.0729180723429,0.850962340832
+qevasion-train-0755,Clear Non-Reply,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1244,20,7,0.0850651934743,0.0789803639054,0.835954546928
+qevasion-train-0756,Clear Non-Reply,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1244,20,12,0.0761195719242,0.0729180723429,0.850962340832
+qevasion-train-0757,Clear Non-Reply,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1244,20,7,0.0850651934743,0.0789803639054,0.835954546928
+qevasion-train-0758,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1244,119,23,0.461549937725,0.49905449152,0.039395544678
+qevasion-train-0759,Clear Reply,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1244,61,9,0.309709995985,0.314971476793,0.375318497419
+qevasion-train-0760,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1244,110,7,0.476445257664,0.447578907013,0.0759758427739
+qevasion-train-0761,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1244,110,19,0.452447772026,0.408752501011,0.13879968226
+qevasion-train-0776,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1242,543,10,0.47556707263,0.488750308752,0.0356826372445
+qevasion-train-0777,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1242,543,8,0.477582126856,0.487001568079,0.0354163497686
+qevasion-train-0778,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1242,266,4,0.474806576967,0.486066311598,0.0391270406544
+qevasion-train-0779,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1242,19,11,0.504521429539,0.419900000095,0.0755785778165
+qevasion-train-0780,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1242,19,11,0.491164594889,0.400094687939,0.108740769327
+qevasion-train-0781,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1242,3,3,0.4399959445,0.348065465689,0.211938634515
+qevasion-train-0782,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1242,3,4,0.450201302767,0.355790913105,0.194007724524
+qevasion-train-0783,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1242,3,5,0.473912239075,0.377835810184,0.148251891136
+qevasion-train-0784,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1242,3,4,0.437438338995,0.353902578354,0.208659008145
+qevasion-train-0785,Clear Non-Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1242,29,10,0.493692994118,0.453038156033,0.0532688312232
+qevasion-train-0786,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1242,116,9,0.464784920216,0.49476096034,0.0404541194439
+qevasion-train-0787,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1242,116,18,0.461398750544,0.49500861764,0.0435926131904
+qevasion-train-0788,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1242,41,4,0.485891699791,0.47649371624,0.0376145914197
+qevasion-train-0789,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1242,501,8,0.39882799983,0.468102157116,0.133069843054
+qevasion-train-0830,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1240,258,16,0.470053374767,0.494539707899,0.0354069694877
+qevasion-train-0831,Clear Non-Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1240,185,8,0.436711490154,0.462161034346,0.101127505302
+qevasion-train-0832,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1240,87,6,0.471405982971,0.471405982971,0.0571880340576
+qevasion-train-0833,Clear Non-Reply,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1240,126,11,0.0780041515827,0.0767948105931,0.845201075077
+qevasion-train-0834,Ambivalent,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1240,126,12,0.0813599675894,0.0807268097997,0.83791321516
+qevasion-train-0835,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1240,164,8,0.473038464785,0.491882175207,0.0350794047117
+qevasion-train-0836,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1240,164,6,0.47206479311,0.492790967226,0.0351442173123
+qevasion-train-0837,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1240,1,3,0.427621781826,0.332504123449,0.239874079823
+qevasion-train-0838,Clear Reply,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1240,2,7,0.117313824594,0.0995629429817,0.783123254776
+qevasion-train-0839,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1240,5,16,0.481259554625,0.429716408253,0.089024066925
+qevasion-train-0840,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1240,37,5,0.483726561069,0.461575120687,0.0546982847154
+qevasion-train-0841,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1240,219,5,0.475191444159,0.47149348259,0.0533150024712
+qevasion-train-0842,Clear Non-Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1240,349,17,0.471666544676,0.488543480635,0.0397900119424
+qevasion-train-0843,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1240,200,21,0.472711414099,0.491542071104,0.0357465520501
+qevasion-train-0844,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1240,200,12,0.47206479311,0.492790967226,0.0351442173123
+qevasion-train-0845,Ambivalent,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1240,101,8,0.130250602961,0.137572050095,0.732177376747
+qevasion-train-0846,Ambivalent,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1240,101,15,0.113789506257,0.120656073093,0.765554428101
+qevasion-train-0847,Ambivalent,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1240,73,11,0.0836735293269,0.0810991674662,0.835227310658
+qevasion-train-0974,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-davos-switzerland,17,20,0.504068255424,0.444838672876,0.0510930866003
+qevasion-train-0975,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-davos-switzerland,198,7,0.473103165627,0.491949468851,0.0349474214017
+qevasion-train-0976,Clear Non-Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-davos-switzerland,326,7,0.474275738001,0.48362994194,0.0420943573117
+qevasion-train-0977,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-davos-switzerland,248,10,0.469015300274,0.495378851891,0.0356058627367
+qevasion-train-0978,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-davos-switzerland,46,20,0.443836212158,0.4403822124,0.115781597793
+qevasion-train-0979,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-davos-switzerland,140,4,0.482536703348,0.476914972067,0.040548324585
+qevasion-train-0980,Ambivalent,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-davos-switzerland,29,5,0.345435410738,0.271267771721,0.383296787739
+qevasion-train-0981,Ambivalent,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-davos-switzerland,29,13,0.285391747952,0.243156835437,0.471451371908
+qevasion-train-0982,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-davos-switzerland,29,18,0.466206938028,0.437960892916,0.0958321690559
+qevasion-train-0983,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-davos-switzerland,102,9,0.453154861927,0.435794770718,0.111050382257
+qevasion-train-0984,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-davos-switzerland,156,8,0.461538165808,0.487481445074,0.050980322063
+qevasion-train-0985,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-davos-switzerland,10,5,0.495891809464,0.446254342794,0.0578538626432
+qevasion-train-0986,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-davos-switzerland,10,4,0.488954663277,0.455755859613,0.0552894622087
+qevasion-train-0987,Clear Non-Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-davos-switzerland,13,10,0.360629498959,0.299264460802,0.340106010437
+qevasion-train-0988,Clear Non-Reply,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-davos-switzerland,7,8,0.0910779088736,0.0779030546546,0.831019043922
+qevasion-train-0989,Clear Non-Reply,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-davos-switzerland,7,11,0.0767336264253,0.0687835812569,0.854482710361
+qevasion-train-0990,Clear Non-Reply,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-davos-switzerland,7,19,0.0702996477485,0.066558368504,0.86314201355
+qevasion-train-0991,Clear Non-Reply,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-davos-switzerland,7,7,0.0742652565241,0.0657953619957,0.859939396381
+qevasion-train-0992,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-davos-switzerland,206,8,0.478995144367,0.484641373158,0.0363634936512
+qevasion-train-0993,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-davos-switzerland,12,15,0.489065498114,0.428240090609,0.0826944708824
+qevasion-train-0994,Clear Non-Reply,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-davos-switzerland,24,4,0.0818220451474,0.0722077041864,0.845970273018
+qevasion-train-0995,Clear Non-Reply,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-davos-switzerland,16,5,0.072971008718,0.0654107928276,0.861618220806
+qevasion-train-0996,Clear Reply,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-davos-switzerland,7,10,0.326265454292,0.272372156382,0.401362359524
+qevasion-train-1002,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-sergio-mattarella-italy,7,22,0.483150959015,0.420589506626,0.0962595194578
+qevasion-train-1003,Clear Non-Reply,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-sergio-mattarella-italy,53,22,0.0887633040547,0.085362829268,0.825873851776
+qevasion-train-1004,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-sergio-mattarella-italy,760,23,0.457682341337,0.47964695096,0.0626707077026
+qevasion-train-1005,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-sergio-mattarella-italy,760,28,0.449851959944,0.476998001337,0.0731500163674
+qevasion-train-1067,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1255,227,15,0.424680441618,0.462790489197,0.112529106438
+qevasion-train-1068,Clear Non-Reply,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1255,63,16,0.111050724983,0.105965338647,0.782983839512
+qevasion-train-1080,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1248,20,8,0.486285686493,0.473168939352,0.0405453592539
+qevasion-train-1097,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-davos-switzerland,171,19,0.478483051062,0.480355739594,0.0411611832678
+qevasion-train-1143,Clear Reply,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-andrzej-duda-poland-0,210,21,0.314339697361,0.31905606389,0.366604208946
+qevasion-train-1144,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-andrzej-duda-poland-0,55,8,0.457742273808,0.402381271124,0.139876440167
+qevasion-train-1145,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-andrzej-duda-poland-0,55,14,0.472753703594,0.418836593628,0.108409784734
+qevasion-train-1146,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-andrzej-duda-poland-0,463,10,0.466207921505,0.492413699627,0.0413783043623
+qevasion-train-1147,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-andrzej-duda-poland-0,463,10,0.466655284166,0.492886215448,0.0404585637152
+qevasion-train-1148,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-andrzej-duda-poland-0,351,22,0.473168939352,0.486285686493,0.0405453592539
+qevasion-train-1149,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-andrzej-duda-poland-0,351,5,0.470023483038,0.466365724802,0.0636107623577
+qevasion-train-1150,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-andrzej-duda-poland-0,351,3,0.472901582718,0.471057921648,0.0560405030847
+qevasion-train-1151,Clear Non-Reply,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-andrzej-duda-poland-0,5,10,0.100657969713,0.0888303518295,0.810511767864
+qevasion-train-1152,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-andrzej-duda-poland-0,730,21,0.463490903378,0.499199360609,0.0373097807169
+qevasion-train-1153,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-andrzej-duda-poland-0,16,5,0.490907013416,0.454014748335,0.0550782345235
+qevasion-train-1154,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-andrzej-duda-poland-0,710,7,0.454239577055,0.496939599514,0.0488207787275
+qevasion-train-1155,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-andrzej-duda-poland-0,710,13,0.454287707806,0.493124634027,0.0525876171887
+qevasion-train-1156,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-andrzej-duda-poland-0,51,9,0.47534057498,0.484715789557,0.0399436242878
+qevasion-train-1157,Ambivalent,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-andrzej-duda-poland-0,16,21,0.0998415648937,0.0867438614368,0.813414573669
+qevasion-train-1158,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-andrzej-duda-poland-0,186,14,0.449529975653,0.489869982004,0.060600079596
+qevasion-train-1258,Clear Reply,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-andrzej-duda-poland-0,34,7,0.164572268724,0.13301461935,0.702413082123
+qevasion-train-1438,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-giuseppe-conte-italy,390,42,0.453063011169,0.503457784653,0.0434791371226
+qevasion-train-1439,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-giuseppe-conte-italy,390,9,0.462089955807,0.497690498829,0.0402195602655
+qevasion-train-1440,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-giuseppe-conte-italy,15,9,0.478539168835,0.465631395578,0.0558293946087
+qevasion-train-1441,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-giuseppe-conte-italy,276,8,0.476140469313,0.48553147912,0.0383280329406
+qevasion-train-1442,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-giuseppe-conte-italy,276,11,0.478512793779,0.484153330326,0.037333894521
+qevasion-train-1443,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-giuseppe-conte-italy,276,12,0.470546096563,0.489290505648,0.0401634126902
+qevasion-train-1444,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-giuseppe-conte-italy,276,3,0.477327644825,0.484844446182,0.0378278978169
+qevasion-train-1445,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-giuseppe-conte-italy,41,4,0.492599606514,0.468209326267,0.0391909852624
+qevasion-train-1506,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-sentosa-island-singapore,186,34,0.447054088116,0.492914557457,0.0600313581526
+qevasion-train-1507,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-sentosa-island-singapore,1,6,0.464331120253,0.383443266153,0.152225598693
+qevasion-train-1508,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-sentosa-island-singapore,1,11,0.388890266418,0.302720189095,0.308389514685
+qevasion-train-1509,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-sentosa-island-singapore,82,11,0.477823913097,0.475961089134,0.0462150163949
+qevasion-train-1510,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-sentosa-island-singapore,8,6,0.397351056337,0.331149250269,0.271499633789
+qevasion-train-1511,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-sentosa-island-singapore,79,9,0.470632076263,0.493218153715,0.0361497625709
+qevasion-train-1512,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-sentosa-island-singapore,208,59,0.412979841232,0.430270642042,0.156749472022
+qevasion-train-1513,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-sentosa-island-singapore,208,59,0.412979841232,0.430270642042,0.156749472022
+qevasion-train-1514,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-sentosa-island-singapore,111,6,0.489866882563,0.472944229841,0.0371888391674
+qevasion-train-1515,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-sentosa-island-singapore,1,13,0.464323610067,0.369468718767,0.166207671165
+qevasion-train-1516,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-sentosa-island-singapore,225,7,0.474325925112,0.489382654428,0.0362914539874
+qevasion-train-1517,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-sentosa-island-singapore,187,18,0.474526584148,0.489589691162,0.0358838178217
+qevasion-train-1518,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-sentosa-island-singapore,1,6,0.48730224371,0.373627603054,0.139070123434
+qevasion-train-1519,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-sentosa-island-singapore,1,5,0.453168481588,0.355695992708,0.191135525703
+qevasion-train-1520,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-sentosa-island-singapore,1,8,0.41536295414,0.31382676959,0.270810246468
+qevasion-train-1521,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-sentosa-island-singapore,97,15,0.463480353355,0.485723227262,0.0507964491844
+qevasion-train-1522,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-sentosa-island-singapore,97,9,0.47606742382,0.481679141521,0.0422533862293
+qevasion-train-1523,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-sentosa-island-singapore,97,15,0.463480353355,0.485723227262,0.0507964491844
+qevasion-train-1524,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-sentosa-island-singapore,97,9,0.47606742382,0.481679141521,0.0422533862293
+qevasion-train-1525,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-sentosa-island-singapore,98,8,0.45720872283,0.46988299489,0.0729082971811
+qevasion-train-1526,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-sentosa-island-singapore,98,10,0.452994763851,0.469203621149,0.0778015851974
+qevasion-train-1527,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-sentosa-island-singapore,89,9,0.469066858292,0.48206987977,0.048863299191
+qevasion-train-1528,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-sentosa-island-singapore,289,7,0.47284296155,0.491678863764,0.0354782417417
+qevasion-train-1529,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-sentosa-island-singapore,214,13,0.473103165627,0.491949468851,0.0349474214017
+qevasion-train-1530,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-sentosa-island-singapore,795,8,0.470297962427,0.490946531296,0.0387554988265
+qevasion-train-1531,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-sentosa-island-singapore,177,12,0.476682454348,0.484189093113,0.0391284786165
+qevasion-train-1532,Clear Non-Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-sentosa-island-singapore,173,13,0.483066260815,0.473722934723,0.04321083799
+qevasion-train-1533,Clear Non-Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-sentosa-island-singapore,173,4,0.475992053747,0.45242407918,0.0715838819742
+qevasion-train-1534,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-sentosa-island-singapore,41,13,0.486053407192,0.472942918539,0.0410036966205
+qevasion-train-1535,Clear Reply,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-sentosa-island-singapore,1,10,0.260019123554,0.196464508772,0.543516397476
+qevasion-train-1536,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-sentosa-island-singapore,197,7,0.490343302488,0.469720095396,0.0399366021156
+qevasion-train-1537,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-sentosa-island-singapore,197,5,0.490571498871,0.469938695431,0.039489697665
+qevasion-train-1538,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-sentosa-island-singapore,661,18,0.462920486927,0.500536382198,0.0365431159735
+qevasion-train-1539,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-sentosa-island-singapore,661,19,0.460578083992,0.501909554005,0.0375123396516
+qevasion-train-1540,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-sentosa-island-singapore,661,19,0.460442632437,0.5017619133,0.0377954319119
+qevasion-train-1541,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-sentosa-island-singapore,289,6,0.48087695241,0.482759028673,0.036364030093
+qevasion-train-1542,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-sentosa-island-singapore,289,12,0.478582441807,0.484223812819,0.0371937602758
+qevasion-train-1543,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-sentosa-island-singapore,42,6,0.477042704821,0.471484988928,0.0514722876251
+qevasion-train-1544,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-sentosa-island-singapore,285,16,0.477449476719,0.486866295338,0.035684209317
+qevasion-train-1545,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-sentosa-island-singapore,285,27,0.478995144367,0.484641373158,0.0363634936512
+qevasion-train-1546,Clear Non-Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-sentosa-island-singapore,202,15,0.471221894026,0.488082915545,0.0406952090561
+qevasion-train-1547,Clear Non-Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-sentosa-island-singapore,202,11,0.470546096563,0.489290505648,0.0401634126902
+qevasion-train-1548,Clear Reply,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-sentosa-island-singapore,134,44,0.227015182376,0.223059549928,0.549925267696
+qevasion-train-1549,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-sentosa-island-singapore,78,15,0.479870855808,0.468754649162,0.05137450248
+qevasion-train-1550,Clear Non-Reply,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-sentosa-island-singapore,12,14,0.105276152492,0.0889983698726,0.805725514889
+qevasion-train-1551,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-sentosa-island-singapore,353,16,0.471869319677,0.492586880922,0.0355437621474
+qevasion-train-1552,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-sentosa-island-singapore,353,19,0.471999883652,0.492723166943,0.0352769158781
+qevasion-train-1553,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-sentosa-island-singapore,291,7,0.477582126856,0.487001568079,0.0354163497686
+qevasion-train-1554,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-sentosa-island-singapore,291,18,0.475830286741,0.48902079463,0.0351488701999
+qevasion-train-1555,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-sentosa-island-singapore,302,16,0.484262943268,0.476755172014,0.0389818735421
+qevasion-train-1556,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-sentosa-island-singapore,302,7,0.482060700655,0.480181336403,0.0377579107881
+qevasion-train-1557,Clear Non-Reply,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-sentosa-island-singapore,3,10,0.298604696989,0.239584386349,0.461810976267
+qevasion-train-1558,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-sentosa-island-singapore,226,20,0.455830276012,0.452282965183,0.0918868556619
+qevasion-train-1559,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-sentosa-island-singapore,20,5,0.493691295385,0.444274097681,0.0620345659554
+qevasion-train-1560,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-sentosa-island-singapore,171,8,0.485819429159,0.4458129704,0.0683676302433
+qevasion-train-1561,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-sentosa-island-singapore,171,7,0.490330636501,0.449952691793,0.05971666798
+qevasion-train-1562,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-sentosa-island-singapore,3,12,0.50422257185,0.41965124011,0.0761262178421
+qevasion-train-1563,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-sentosa-island-singapore,3,13,0.50051009655,0.410103261471,0.0893866717815
+qevasion-train-1564,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-sentosa-island-singapore,146,18,0.465283989906,0.491437852383,0.0432781539857
+qevasion-train-1565,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-sentosa-island-singapore,78,3,0.481898963451,0.42860981822,0.0894912332296
+qevasion-train-1566,Clear Reply,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-sentosa-island-singapore,7,15,0.199543565512,0.170013234019,0.630443274975
+qevasion-train-1567,Ambivalent,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-sentosa-island-singapore,7,22,0.142082095146,0.127860039473,0.730057775974
+qevasion-train-1568,Clear Non-Reply,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-sentosa-island-singapore,1,7,0.104794308543,0.0868775323033,0.808328211308
+qevasion-train-1569,Clear Non-Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-sentosa-island-singapore,21,10,0.470440924168,0.424178689718,0.105380393565
+qevasion-train-1570,Clear Non-Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-sentosa-island-singapore,26,3,0.424835294485,0.338708221912,0.236456438899
+qevasion-train-1571,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-sentosa-island-singapore,30,7,0.497329026461,0.437180280685,0.0654907003045
+qevasion-train-1572,Clear Non-Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-sentosa-island-singapore,242,12,0.450774550438,0.472407668829,0.0768177732825
+qevasion-train-1573,Clear Non-Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-sentosa-island-singapore,242,6,0.462709993124,0.473682850599,0.0636071264744
+qevasion-train-1574,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-sentosa-island-singapore,7,5,0.438245952129,0.410890698433,0.150863289833
+qevasion-train-1575,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-charlevoix-canada,224,6,0.473618984222,0.490565776825,0.0358151830733
+qevasion-train-1576,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-charlevoix-canada,224,8,0.473816692829,0.490770578384,0.0354127027094
+qevasion-train-1577,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-charlevoix-canada,150,12,0.481085509062,0.481085509062,0.0378290079534
+qevasion-train-1578,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-charlevoix-canada,150,8,0.48087105155,0.48087105155,0.0382578670979
+qevasion-train-1579,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-charlevoix-canada,150,10,0.481297641993,0.481297641993,0.0374047718942
+qevasion-train-1580,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-charlevoix-canada,589,5,0.465703010559,0.499626368284,0.0346705913544
+qevasion-train-1581,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-charlevoix-canada,42,10,0.487927168608,0.471071541309,0.0410012975335
+qevasion-train-1582,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-charlevoix-canada,129,13,0.457803487778,0.483536839485,0.0586596764624
+qevasion-train-1583,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-charlevoix-canada,182,27,0.465255856514,0.499146670103,0.0355974845588
+qevasion-train-1584,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-charlevoix-canada,26,8,0.483965903521,0.476462721825,0.0395714603364
+qevasion-train-1585,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-charlevoix-canada,214,8,0.403020113707,0.417440801859,0.179539054632
+qevasion-train-1586,Ambivalent,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-charlevoix-canada,17,21,0.0889681503177,0.0832520052791,0.827779829502
+qevasion-train-1587,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-charlevoix-canada,261,11,0.474076986313,0.491040170193,0.034882824868
+qevasion-train-1617,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-emmanuel-macron-france,863,11,0.431904554367,0.483710169792,0.084385201335
+qevasion-train-1618,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-emmanuel-macron-france,863,9,0.434812694788,0.485068619251,0.0801186934114
+qevasion-train-1619,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-emmanuel-macron-france,1093,7,0.468352198601,0.492749899626,0.0388978607953
+qevasion-train-1620,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-emmanuel-macron-france,1093,8,0.470369040966,0.491020739079,0.0386102423072
+qevasion-train-1621,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-emmanuel-macron-france,1093,7,0.466948151588,0.493195533752,0.0398563109338
+qevasion-train-1622,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-emmanuel-macron-france,1093,13,0.47065076232,0.491314828396,0.0380344130099
+qevasion-train-1623,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-emmanuel-macron-france,361,11,0.411468088627,0.463530451059,0.125001430511
+qevasion-train-1624,Clear Non-Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-emmanuel-macron-france,361,14,0.402008324862,0.438083827496,0.159907862544
+qevasion-train-1625,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-emmanuel-macron-france,547,15,0.365800052881,0.409276723862,0.224923148751
+qevasion-train-1626,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-emmanuel-macron-france,547,11,0.328806489706,0.36517944932,0.306014060974
+qevasion-train-1627,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-emmanuel-macron-france,547,14,0.375284194946,0.419478267431,0.205237522721
+qevasion-train-1628,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-emmanuel-macron-france,547,15,0.361195504665,0.404914975166,0.233889549971
+qevasion-train-1629,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-emmanuel-macron-france,547,10,0.332358121872,0.36841493845,0.299226880074
+qevasion-train-1630,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-emmanuel-macron-france,547,13,0.350901305676,0.393374741077,0.255723983049
+qevasion-train-1639,Clear Non-Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-kersti-kaljulaid-estonia-president-raimonds,2,6,0.468596637249,0.391527146101,0.139876231551
+qevasion-train-1640,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-kersti-kaljulaid-estonia-president-raimonds,187,8,0.474986314774,0.490064024925,0.0349497385323
+qevasion-train-1641,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-kersti-kaljulaid-estonia-president-raimonds,81,7,0.479534715414,0.479534715414,0.0409306325018
+qevasion-train-1642,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-kersti-kaljulaid-estonia-president-raimonds,81,7,0.481253534555,0.477508366108,0.0412381142378
+qevasion-train-1643,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-malcolm-b-turnbull-australia,488,17,0.455380827188,0.496245890856,0.0483732298017
+qevasion-train-1644,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-malcolm-b-turnbull-australia,388,14,0.471605360508,0.49231132865,0.0360832959414
+qevasion-train-1645,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-malcolm-b-turnbull-australia,313,10,0.464468985796,0.492497056723,0.0430339127779
+qevasion-train-1646,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-malcolm-b-turnbull-australia,313,15,0.469955325127,0.492508918047,0.0375357493758
+qevasion-train-1647,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-malcolm-b-turnbull-australia,313,23,0.471065759659,0.491748034954,0.0371861048043
+qevasion-train-1648,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-malcolm-b-turnbull-australia,548,10,0.472645252943,0.491473317146,0.0358814410865
+qevasion-train-1665,Clear Non-Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-moon-jae-south-korea-seoul-south-korea,209,12,0.479626715183,0.483388513327,0.0369848422706
+qevasion-train-1666,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-moon-jae-south-korea-seoul-south-korea,209,12,0.480392694473,0.482272863388,0.037334445864
+qevasion-train-1667,Clear Non-Reply,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-moon-jae-south-korea-seoul-south-korea,6,10,0.079704105854,0.0700644105673,0.850231468678
+qevasion-train-1668,Ambivalent,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-moon-jae-south-korea-seoul-south-korea,197,13,0.30403932929,0.335433512926,0.360527157784
+qevasion-train-1669,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-moon-jae-south-korea-seoul-south-korea,197,10,0.347168028355,0.390903681517,0.261928260326
+qevasion-train-1670,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-moon-jae-south-korea-seoul-south-korea,615,24,0.45991641283,0.487669795752,0.0524137914181
+qevasion-train-1671,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-moon-jae-south-korea-seoul-south-korea,615,22,0.451402634382,0.493835985661,0.0547613464296
+qevasion-train-1672,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-moon-jae-south-korea-seoul-south-korea,274,26,0.444993525743,0.466349184513,0.0886573046446
+qevasion-train-1673,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-moon-jae-south-korea-seoul-south-korea,274,41,0.417667776346,0.436858028173,0.145474210382
+qevasion-train-1674,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-shinzo-abe-japan-tokyo-japan-0,250,19,0.338658422232,0.360940337181,0.300401210785
+qevasion-train-1675,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-shinzo-abe-japan-tokyo-japan-0,250,12,0.420832902193,0.446227818727,0.132939219475
+qevasion-train-1676,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-shinzo-abe-japan-tokyo-japan-0,250,27,0.364040285349,0.405125975609,0.230833813548
+qevasion-train-1677,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-shinzo-abe-japan-tokyo-japan-0,900,21,0.466990858316,0.48940217495,0.0436069220304
+qevasion-train-1678,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-shinzo-abe-japan-tokyo-japan-0,900,24,0.459962069988,0.489627063274,0.0504108518362
+qevasion-train-1679,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-shinzo-abe-japan-tokyo-japan-0,900,24,0.462046474218,0.491845905781,0.046107608825
+qevasion-train-1680,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-alexios-tsipras-greece,12,6,0.500835239887,0.447195529938,0.0519692525268
+qevasion-train-1681,Ambivalent,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-alexios-tsipras-greece,25,22,0.148131072521,0.131236851215,0.720632076263
+qevasion-train-1682,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-alexios-tsipras-greece,5,10,0.450737655163,0.356911182404,0.192351222038
+qevasion-train-1683,Clear Reply,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-alexios-tsipras-greece,2,18,0.17280125618,0.142420336604,0.684778392315
+qevasion-train-1684,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-alexios-tsipras-greece,233,9,0.46428412199,0.500053703785,0.0356621704996
+qevasion-train-1685,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-alexios-tsipras-greece,233,5,0.464797198772,0.498654603958,0.0365482196212
+qevasion-train-1712,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1084,579,15,0.46807718277,0.490540653467,0.0413822457194
+qevasion-train-1713,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1084,579,16,0.46709305048,0.493348568678,0.0395584143698
+qevasion-train-1714,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1084,579,12,0.470397919416,0.489136457443,0.0404656715691
+qevasion-train-1715,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1084,579,13,0.469110280275,0.491623312235,0.0392663925886
+qevasion-train-1716,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1084,579,15,0.47129663825,0.488160341978,0.0405429825187
+qevasion-train-1717,Clear Non-Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1084,579,16,0.468209385872,0.492599666119,0.0391909889877
+qevasion-train-1718,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1084,579,12,0.47129663825,0.488160341978,0.0405429825187
+qevasion-train-1719,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1084,579,13,0.469866096973,0.490495711565,0.0396381355822
+qevasion-train-1720,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1084,698,18,0.461691498756,0.499207556248,0.039100959897
+qevasion-train-1721,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1084,698,18,0.456627160311,0.499551653862,0.0438211783767
+qevasion-train-1722,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1084,698,14,0.462110072374,0.499660134315,0.0382298119366
+qevasion-train-1723,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1084,698,6,0.463625490665,0.499344319105,0.0370301865041
+qevasion-train-1724,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1084,698,8,0.464249163866,0.496124863625,0.0396259352565
+qevasion-train-1725,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1084,698,14,0.462110072374,0.499660134315,0.0382298119366
+qevasion-train-1726,Ambivalent,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1084,497,19,0.123671852052,0.124641813338,0.751686394215
+qevasion-train-1727,Ambivalent,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1084,497,15,0.185966789722,0.192245125771,0.621788084507
+qevasion-train-1728,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1084,497,52,0.454746574163,0.471018105745,0.0742353349924
+qevasion-train-1729,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1084,452,14,0.460697829723,0.486593872309,0.0527083352208
+qevasion-train-1730,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1084,452,16,0.458982408047,0.482892006636,0.0581255629659
+qevasion-train-1731,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1084,452,14,0.460697829723,0.486593872309,0.0527083352208
+qevasion-train-1732,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1084,452,16,0.458982408047,0.482892006636,0.0581255629659
+qevasion-train-1733,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1084,591,13,0.454818844795,0.472936749458,0.0722444504499
+qevasion-train-1734,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1084,591,10,0.469252884388,0.47850805521,0.0522390007973
+qevasion-train-1735,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1084,591,14,0.446136444807,0.458503812551,0.0953597128391
+qevasion-train-1889,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1142,613,12,0.453812688589,0.470050781965,0.0761365368962
+qevasion-train-1890,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1142,613,30,0.451858460903,0.462573975325,0.0855675861239
+qevasion-train-1891,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1142,613,25,0.437472999096,0.454899936914,0.107626974583
+qevasion-train-1892,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1142,256,10,0.459685653448,0.493170708418,0.0471436418593
+qevasion-train-1893,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1142,292,12,0.470364302397,0.492937535048,0.0366981476545
+qevasion-train-1894,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-issy-les-moulineaux-france,734,9,0.453650146723,0.500187277794,0.0461626052856
+qevasion-train-1895,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-issy-les-moulineaux-france,734,15,0.452986359596,0.499455392361,0.0475582778454
+qevasion-train-1896,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-issy-les-moulineaux-france,734,26,0.455501288176,0.500270307064,0.0442284084857
+qevasion-train-1897,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-issy-les-moulineaux-france,734,13,0.455257415771,0.498053103685,0.0466894954443
+qevasion-train-1898,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-issy-les-moulineaux-france,292,9,0.467174470425,0.495365828276,0.0374596826732
+qevasion-train-1917,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-park-geun-hye-south-korea,611,10,0.468470960855,0.479580432177,0.0519486293197
+qevasion-train-1918,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-park-geun-hye-south-korea,611,11,0.464171886444,0.47517940402,0.0606487318873
+qevasion-train-1919,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-park-geun-hye-south-korea,611,7,0.462082058191,0.474891453981,0.0630264878273
+qevasion-train-1935,Ambivalent,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-xi-jinping-china,1393,18,0.122046120465,0.127404600382,0.750549316406
+qevasion-train-1988,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-chancellor-angela-merkel-germany-3,1019,19,0.46298828721,0.496713906527,0.040297742933
+qevasion-train-1989,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-chancellor-angela-merkel-germany-3,1019,28,0.462471723557,0.496159702539,0.0413686335087
+qevasion-train-1990,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-chancellor-angela-merkel-germany-3,1019,10,0.463665932417,0.495501577854,0.0408324413002
+qevasion-train-2008,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-brisbane-australia,350,11,0.46529263258,0.495301425457,0.0394059382379
+qevasion-train-2009,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-brisbane-australia,350,7,0.465076625347,0.495071470737,0.0398519337177
+qevasion-train-2010,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-brisbane-australia,350,9,0.465076625347,0.495071470737,0.0398519337177
+qevasion-train-2011,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-brisbane-australia,350,8,0.463442891836,0.49526321888,0.0412938855588
+qevasion-train-2012,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-brisbane-australia,350,20,0.461047619581,0.496567845345,0.0423844978213
+qevasion-train-2013,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-brisbane-australia,131,10,0.443108201027,0.464373379946,0.0925184115767
+qevasion-train-2014,Clear Reply,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-brisbane-australia,10,10,0.341763675213,0.261783540249,0.396452784538
+qevasion-train-2015,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-brisbane-australia,367,53,0.461477190256,0.495092749596,0.0434300415218
+qevasion-train-2016,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-brisbane-australia,421,13,0.46197155118,0.499510347843,0.0385181047022
+qevasion-train-2017,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-brisbane-australia,421,10,0.462247610092,0.499808847904,0.037943597883
+qevasion-train-2018,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-brisbane-australia,421,25,0.461070150137,0.500486910343,0.0384429432452
+qevasion-train-2019,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-brisbane-australia,96,10,0.472553133965,0.476259440184,0.0511874295771
+qevasion-train-2020,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-brisbane-australia,347,5,0.460365146399,0.499721616507,0.0399132147431
+qevasion-train-2021,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-brisbane-australia,347,13,0.460148632526,0.499486625195,0.0403647087514
+qevasion-train-2022,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-brisbane-australia,1,4,0.43890491128,0.35857373476,0.20252135396
+qevasion-train-2023,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-brisbane-australia,75,8,0.384878903627,0.320168286562,0.294952839613
+qevasion-train-2078,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-bronislaw-komorowski-poland-warsaw-poland,449,36,0.464797198772,0.498654603958,0.0365482196212
+qevasion-train-2079,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-bronislaw-komorowski-poland-warsaw-poland,449,25,0.467070132494,0.497193574905,0.0357362963259
+qevasion-train-2080,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-bronislaw-komorowski-poland-warsaw-poland,449,17,0.468172520399,0.496424078941,0.0354033187032
+qevasion-train-2081,Clear Non-Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-bronislaw-komorowski-poland-warsaw-poland,449,11,0.470764547586,0.493356972933,0.0358785353601
+qevasion-train-2082,Ambivalent,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-bronislaw-komorowski-poland-warsaw-poland,275,11,0.0824854075909,0.0844414979219,0.833073079586
+qevasion-train-2083,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-bronislaw-komorowski-poland-warsaw-poland,1035,17,0.432046771049,0.483869433403,0.084083892405
+qevasion-train-2084,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-bronislaw-komorowski-poland-warsaw-poland,1035,19,0.437968969345,0.481014817953,0.0810161158442
+qevasion-train-2085,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-bronislaw-komorowski-poland-warsaw-poland,448,9,0.465708464384,0.486155539751,0.0481359176338
+qevasion-train-2086,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-bronislaw-komorowski-poland-warsaw-poland,448,5,0.471719503403,0.481023311615,0.0472571142018
+qevasion-train-2093,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-najib-razak-malaysia-kuala-lumpur,4,5,0.429543882608,0.354889303446,0.215566799045
+qevasion-train-2094,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-najib-razak-malaysia-kuala-lumpur,1052,8,0.463054925203,0.489083468914,0.0478616394103
+qevasion-train-2095,Clear Reply,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-park-geun-hye-south-korea-seoul-south-korea,283,13,0.134814828634,0.13066701591,0.734518170357
+qevasion-train-2096,Ambivalent,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-park-geun-hye-south-korea-seoul-south-korea,283,16,0.209712147713,0.210122123361,0.580165803432
+qevasion-train-2097,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-park-geun-hye-south-korea-seoul-south-korea,735,18,0.471719503403,0.481023311615,0.0472571142018
+qevasion-train-2098,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-park-geun-hye-south-korea-seoul-south-korea,735,14,0.464024543762,0.473176598549,0.0627988949418
+qevasion-train-2099,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-park-geun-hye-south-korea-seoul-south-korea,735,10,0.468272536993,0.483137100935,0.0485903769732
+qevasion-train-2100,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-park-geun-hye-south-korea-seoul-south-korea,735,7,0.471445411444,0.488314419985,0.0402401722968
+qevasion-train-2101,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-park-geun-hye-south-korea-seoul-south-korea,823,13,0.424499988556,0.458993941545,0.116506040096
+qevasion-train-2106,Ambivalent,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1149,24,3,0.0915634259582,0.0827206745744,0.825715899467
+qevasion-train-2107,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1149,717,42,0.448386877775,0.494384080172,0.0572291091084
+qevasion-train-2108,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1149,456,17,0.459258615971,0.492712587118,0.0480288080871
+qevasion-train-2109,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1149,456,20,0.45100864768,0.495336085558,0.0536553002894
+qevasion-train-2110,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1149,198,14,0.44063398242,0.497357100248,0.0620088465512
+qevasion-train-2111,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1149,198,5,0.458439975977,0.499579548836,0.0419804640114
+qevasion-train-2119,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-herman-van-rompuy-the-european-council-and,550,6,0.463419348001,0.493307322264,0.0432734191418
+qevasion-train-2120,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-herman-van-rompuy-the-european-council-and,155,12,0.432946711779,0.477359980345,0.0896932855248
+qevasion-train-2126,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-enrique-pena-nieto-mexico-and-prime-minister,1319,13,0.448318690062,0.504058241844,0.0476230494678
+qevasion-train-2127,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-enrique-pena-nieto-mexico-and-prime-minister,1319,14,0.4525180161,0.500891804695,0.0465901903808
+qevasion-train-2240,Clear Non-Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-hamid-karzai-afghanistan-3,90,4,0.461367636919,0.479746431112,0.0588858798146
+qevasion-train-2241,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-hamid-karzai-afghanistan-3,634,54,0.464797198772,0.498654603958,0.0365482196212
+qevasion-train-2242,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-hamid-karzai-afghanistan-3,634,38,0.456474155188,0.4974373281,0.0460884943604
+qevasion-train-2243,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-new-conference,956,2,0.469857245684,0.494333386421,0.0358093902469
+qevasion-train-2244,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-new-conference,956,35,0.468949943781,0.495309829712,0.0357402414083
+qevasion-train-2245,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-new-conference,956,6,0.472711414099,0.491542071104,0.0357465520501
+qevasion-train-2246,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-new-conference,333,9,0.465577036142,0.495604157448,0.0388187170029
+qevasion-train-2247,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-new-conference,333,3,0.466336101294,0.494476854801,0.0391869619489
+qevasion-train-2248,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-new-conference,384,12,0.468893229961,0.49139586091,0.0397108756006
+qevasion-train-2249,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-new-conference,384,23,0.470160901546,0.492724388838,0.0371146760881
+qevasion-train-2250,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-new-conference,329,15,0.466356784105,0.498377174139,0.0352660119534
+qevasion-train-2251,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-new-conference,307,33,0.457078278065,0.469748973846,0.0731727778912
+qevasion-train-2252,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-new-conference,247,4,0.405402302742,0.432392179966,0.162205532193
+qevasion-train-2253,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-new-conference,202,4,0.45838162303,0.491771697998,0.0498466901481
+qevasion-train-2254,Ambivalent,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1156,236,26,0.127480432391,0.138920307159,0.733599305153
+qevasion-train-2255,Ambivalent,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1156,236,27,0.184790074825,0.205745980144,0.60946393013
+qevasion-train-2256,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1156,127,5,0.433752208948,0.467169523239,0.0990783497691
+qevasion-train-2257,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1156,127,3,0.431241989136,0.471780151129,0.0969777777791
+qevasion-train-2258,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1156,411,16,0.461435139179,0.502843499184,0.0357213206589
+qevasion-train-2259,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1156,458,12,0.464931309223,0.494916796684,0.0401519462466
+qevasion-train-2260,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1156,120,15,0.364157617092,0.389921784401,0.245920568705
+qevasion-train-2261,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1156,412,7,0.468365758657,0.49662899971,0.0350053049624
+qevasion-train-2262,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1156,86,5,0.464178144932,0.437761694193,0.098060131073
+qevasion-train-2263,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1156,86,10,0.474024027586,0.474024027586,0.0519520156085
+qevasion-train-2264,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1156,86,3,0.482336699963,0.454886853695,0.0627764463425
+qevasion-train-2265,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1156,305,11,0.467242747545,0.495438188314,0.0373190939426
+qevasion-train-2266,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1156,588,6,0.397043406963,0.433519244194,0.16943731904
+qevasion-train-2267,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1156,601,20,0.463349461555,0.497101396322,0.0395491458476
+qevasion-train-2268,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1156,601,5,0.465161859989,0.497100234032,0.0377379693091
+qevasion-train-2269,Clear Non-Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1156,51,6,0.381304860115,0.407087832689,0.211607292295
+qevasion-train-2270,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1156,486,18,0.462512791157,0.490422844887,0.0470644533634
+qevasion-train-2271,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1156,486,22,0.464233487844,0.492247372866,0.0435191094875
+qevasion-train-2272,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1156,421,14,0.458289086819,0.499415129423,0.042295794934
+qevasion-train-2273,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1156,421,18,0.457093477249,0.502018988132,0.040887542069
+qevasion-train-2274,Clear Non-Reply,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1156,30,4,0.0792640447617,0.0718893706799,0.848846554756
+qevasion-train-2310,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-sentosa-island-singapore,9,27,0.395306915045,0.389558494091,0.215134620667
+qevasion-train-2311,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-emmanuel-macron-france,53,6,0.485366135836,0.459535419941,0.0550984852016
+qevasion-train-2312,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-malcolm-b-turnbull-australia,751,11,0.468227922916,0.490698635578,0.0410734303296
+qevasion-train-2313,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-malcolm-b-turnbull-australia,751,8,0.447467654943,0.474469810724,0.078062556684
+qevasion-train-2314,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-malcolm-b-turnbull-australia,751,9,0.469094574451,0.48778116703,0.0431242547929
+qevasion-train-2317,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1142,824,28,0.467385083437,0.489815354347,0.0427995882928
+qevasion-train-2318,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1142,824,16,0.466589599848,0.488981693983,0.0444287844002
+qevasion-train-2346,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1156,352,11,0.415951669216,0.482512384653,0.10153593123
+qevasion-train-2347,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1156,352,32,0.301101118326,0.354610621929,0.344288259745
+qevasion-train-2371,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-stephen-j-harper-canada,503,35,0.307825028896,0.360059678555,0.332115292549
+qevasion-train-2372,Ambivalent,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-stephen-j-harper-canada,503,18,0.166945308447,0.188068598509,0.64498603344
+qevasion-train-2373,Clear Non-Reply,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-stephen-j-harper-canada,503,28,0.238756343722,0.265572726727,0.495670944452
+qevasion-train-2374,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-prime-minister-stephen-j-harper-canada,92,20,0.326327741146,0.347543686628,0.326128602028
+qevasion-train-2416,Ambivalent,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1110,135,10,0.091893710196,0.0890664458275,0.81903976202
+qevasion-train-2417,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1110,325,28,0.464540958405,0.500330328941,0.0351287014782
+qevasion-train-2418,Clear Non-Reply,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1110,8,11,0.0873383805156,0.0807748064399,0.831886768341
+qevasion-train-2419,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1110,16,20,0.478992044926,0.469727545977,0.0512804202735
+qevasion-train-2420,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1110,16,30,0.468223392963,0.466398000717,0.0653786361217
+qevasion-train-2421,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1110,16,13,0.469173431396,0.447688430548,0.083138152957
+qevasion-train-2422,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1110,196,16,0.443589389324,0.463065326214,0.0933453068137
+qevasion-train-2423,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1110,196,13,0.425046145916,0.430056452751,0.144897401333
+qevasion-train-2424,Ambivalent,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1110,250,23,0.128162503242,0.134313166142,0.737524390221
+qevasion-train-2458,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-chancellor-angela-merkel-germany-1,599,29,0.463287115097,0.498979866505,0.0377329774201
+qevasion-train-2459,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-chancellor-angela-merkel-germany-1,599,31,0.461139261723,0.500561952591,0.0382988080382
+qevasion-train-2462,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-sebastian-pinera-echenique-chile-santiago,294,21,0.455516934395,0.504211246967,0.0402718037367
+qevasion-train-2463,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-sebastian-pinera-echenique-chile-santiago,294,24,0.455606937408,0.502344787121,0.0420482568443
+qevasion-train-2464,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-sebastian-pinera-echenique-chile-santiago,38,28,0.444826573133,0.437075674534,0.118097744882
+qevasion-train-2465,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-sebastian-pinera-echenique-chile-santiago,38,17,0.401405155659,0.375615119934,0.222979679704
+qevasion-train-2466,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-sebastian-pinera-echenique-chile-santiago,38,15,0.415264248848,0.389343500137,0.195392206311
+qevasion-train-2467,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-sebastian-pinera-echenique-chile-santiago,38,12,0.452891170979,0.432151794434,0.114956982434
+qevasion-train-2468,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-sebastian-pinera-echenique-chile-santiago,450,7,0.468042552471,0.496286273003,0.0356710851192
+qevasion-train-2469,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-sebastian-pinera-echenique-chile-santiago,1447,7,0.460894405842,0.496402829885,0.0427027232945
+qevasion-train-2470,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-sebastian-pinera-echenique-chile-santiago,1447,16,0.460894405842,0.496402829885,0.0427027232945
+qevasion-train-2471,Clear Non-Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-sebastian-pinera-echenique-chile-santiago,1447,11,0.463517546654,0.495342999697,0.0411395207047
+qevasion-train-2472,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-sebastian-pinera-echenique-chile-santiago,1447,14,0.461788117886,0.49542632699,0.0427855290473
+qevasion-train-2595,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-dmitry-medvedev-russia,280,11,0.337630778551,0.372448027134,0.289921224117
+qevasion-train-2596,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1118,6,4,0.471164226532,0.386812895536,0.14202286303
+qevasion-train-2597,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1118,208,6,0.463704138994,0.497481942177,0.0388138853014
+qevasion-train-2598,Clear Non-Reply,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1118,531,11,0.0724439248443,0.0721614956856,0.855394542217
+qevasion-train-2622,Clear Non-Reply,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-felipe-de-jesus-calderon-hinojosa-mexico-and,23,6,0.0746087059379,0.0681978836656,0.857193350792
+qevasion-train-2623,Clear Non-Reply,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-felipe-de-jesus-calderon-hinojosa-mexico-and,23,9,0.101546101272,0.090316966176,0.808136940002
+qevasion-train-2624,Clear Non-Reply,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-felipe-de-jesus-calderon-hinojosa-mexico-and,23,9,0.0925129503012,0.0829280763865,0.824558973312
+qevasion-train-2625,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1121,479,4,0.397462248802,0.436526894569,0.166010841727
+qevasion-train-2626,Clear Reply,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1121,479,9,0.210885703564,0.221438392997,0.567675888538
+qevasion-train-2627,Clear Reply,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1121,479,9,0.284317076206,0.305624037981,0.410058945417
+qevasion-train-2628,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1121,2,13,0.49212539196,0.419296056032,0.0885785520077
+qevasion-train-2629,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1121,2,17,0.420851647854,0.362088918686,0.217059403658
+qevasion-train-2630,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1121,351,20,0.45454826951,0.505108296871,0.0403434485197
+qevasion-train-2631,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1121,351,22,0.450083762407,0.506042778492,0.0438734218478
+qevasion-train-2632,Ambivalent,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1121,212,11,0.0989377424121,0.101283974946,0.799778282642
+qevasion-train-2633,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1121,94,6,0.446613281965,0.477278083563,0.0761086419225
+qevasion-train-2634,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1121,94,8,0.453925549984,0.464690089226,0.0813843756914
+qevasion-train-2635,Clear Reply,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1121,134,12,0.280394345522,0.294137865305,0.425467759371
+qevasion-train-2636,Ambivalent,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1121,134,13,0.210999682546,0.214322447777,0.574677884579
+qevasion-train-2691,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-london,247,20,0.471803665161,0.492518335581,0.0356779098511
+qevasion-train-2692,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-london,247,16,0.470895975828,0.493494719267,0.0356092713773
+qevasion-train-2693,Ambivalent,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-london,11,12,0.439869463444,0.385162591934,0.174967989326
+qevasion-train-2694,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-london,11,13,0.46219560504,0.475008159876,0.0627961903811
+qevasion-train-2697,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1123,49,12,0.441270023584,0.478994071484,0.0797358676791
+qevasion-train-2698,Ambivalent,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1123,93,14,0.178033396602,0.166920557618,0.65504604578
+qevasion-train-2699,Clear Non-Reply,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1123,4,23,0.138261944056,0.125888928771,0.73584908247
+qevasion-train-2700,Clear Reply,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1123,26,19,0.068210683763,0.0643288046122,0.867460548878
+qevasion-train-2701,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1123,431,11,0.474076986313,0.491040170193,0.034882824868
+qevasion-train-2702,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1123,431,11,0.474986314774,0.490064024925,0.0349497385323
+qevasion-train-2703,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1123,95,15,0.480027377605,0.470742821693,0.049229811877
+qevasion-train-2704,Clear Reply,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1123,2,7,0.147202908993,0.129652649164,0.723144412041
+qevasion-train-2705,Clear Reply,Clear Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1123,118,17,0.468077808619,0.468077808619,0.0638442859054
+qevasion-train-2706,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1123,675,43,0.433649271727,0.493312239647,0.0730384588242
+qevasion-train-2851,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-european-union-leaders-kranj-slovenia,449,36,0.41224578023,0.460792511702,0.126961693168
+qevasion-train-2852,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-european-union-leaders-kranj-slovenia,449,36,0.386872082949,0.428228348494,0.184899568558
+qevasion-train-2853,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-european-union-leaders-kranj-slovenia,371,29,0.462721168995,0.500320851803,0.0369579531252
+qevasion-train-2854,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-european-union-leaders-kranj-slovenia,371,15,0.465298503637,0.497246265411,0.0374552868307
+qevasion-train-2855,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-european-union-leaders-kranj-slovenia,371,18,0.466270446777,0.496342301369,0.0373871996999
+qevasion-train-2915,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-traian-basescu-romania-neptun-romania,442,5,0.462732851505,0.498382925987,0.0388841815293
+qevasion-train-2916,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-traian-basescu-romania-neptun-romania,442,4,0.462520897388,0.498154610395,0.0393245108426
+qevasion-train-2917,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-traian-basescu-romania-neptun-romania,442,3,0.463844269514,0.497632265091,0.0385234691203
+qevasion-train-2918,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-traian-basescu-romania-neptun-romania,442,3,0.463633775711,0.497406423092,0.0389598831534
+qevasion-train-2919,Ambivalent,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-traian-basescu-romania-neptun-romania,1,16,0.135531023145,0.111484773457,0.75298422575
+qevasion-train-2920,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-traian-basescu-romania-neptun-romania,878,13,0.462546288967,0.496239721775,0.0412139929831
+qevasion-train-2921,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-traian-basescu-romania-neptun-romania,878,5,0.461865156889,0.49550896883,0.0426258295774
+qevasion-train-2922,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-traian-basescu-romania-neptun-romania,442,14,0.438280463219,0.487030982971,0.0746886208653
+qevasion-train-2923,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-traian-basescu-romania-neptun-romania,442,14,0.438948810101,0.491599351168,0.0694517865777
+qevasion-train-2924,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-viktor-yushchenko-ukraine-kiev-ukraine,715,22,0.407829135656,0.447038710117,0.145132213831
+qevasion-train-2925,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-viktor-yushchenko-ukraine-kiev-ukraine,715,7,0.423158675432,0.459334373474,0.117506928742
+qevasion-train-2926,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-viktor-yushchenko-ukraine-kiev-ukraine,307,13,0.461074620485,0.486991852522,0.0519336089492
+qevasion-train-2927,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-viktor-yushchenko-ukraine-kiev-ukraine,307,8,0.458733081818,0.484518706799,0.0567482486367
+qevasion-train-2928,Clear Reply,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-viktor-yushchenko-ukraine-kiev-ukraine,209,39,0.218294888735,0.216596096754,0.565109014511
+qevasion-train-2929,Ambivalent,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-viktor-yushchenko-ukraine-kiev-ukraine,209,20,0.226999640465,0.233748406172,0.539251923561
+qevasion-train-2930,Clear Non-Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-viktor-yushchenko-ukraine-kiev-ukraine,327,13,0.383323997259,0.419357717037,0.197318285704
+qevasion-train-2931,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-with-president-viktor-yushchenko-ukraine-kiev-ukraine,514,23,0.433167338371,0.485124379396,0.0817082822323
+qevasion-train-3151,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1136,232,17,0.451456516981,0.476833105087,0.071710370481
+qevasion-train-3152,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1136,232,25,0.413158297539,0.441526055336,0.145315736532
+qevasion-train-3153,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1136,575,19,0.459107011557,0.498355925083,0.0425371155143
+qevasion-train-3154,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1136,575,15,0.4597697258,0.497129619122,0.0431006588042
+qevasion-train-3155,Clear Non-Reply,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1136,47,24,0.0693746656179,0.0654265359044,0.865198731422
+qevasion-train-3156,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1136,141,11,0.468673855066,0.491165965796,0.0401601716876
+qevasion-train-3157,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1136,135,21,0.461822777987,0.489691197872,0.048485994339
+qevasion-train-3158,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1136,135,14,0.465617448092,0.489872723818,0.0445097461343
+qevasion-train-3159,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1136,404,23,0.401523977518,0.441849946976,0.156626030803
+qevasion-train-3160,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1136,365,10,0.47153878212,0.492241829634,0.0362194105983
+qevasion-train-3161,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1136,87,37,0.448334723711,0.484765440226,0.0668998211622
+qevasion-train-3162,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1136,87,20,0.462874293327,0.486986637115,0.050139002502
+qevasion-train-3163,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1136,156,6,0.466120809317,0.494248569012,0.0396305769682
+qevasion-train-3164,Ambivalent,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1136,150,15,0.303617805243,0.324563473463,0.371818721294
+qevasion-train-3165,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1136,150,10,0.371791124344,0.405550867319,0.222657993436
+qevasion-train-3166,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1136,699,15,0.451250761747,0.480353921652,0.0683953166008
+qevasion-train-3167,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1136,240,25,0.369901895523,0.407051980495,0.223046094179
+qevasion-train-3168,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1136,713,5,0.465506345034,0.495528936386,0.0389647334814
+qevasion-train-3169,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1136,713,7,0.460153311491,0.497544378042,0.0423022806644
+qevasion-train-3170,Clear Reply,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1136,199,5,0.101931922138,0.0931733325124,0.80489474535
+qevasion-train-3171,Clear Reply,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1136,704,8,0.461202919483,0.489033907652,0.0497631914914
+qevasion-train-3172,Ambivalent,Ambivalent,presidency.ucsb.edu/documents/the-presidents-news-conference-1136,704,10,0.459780305624,0.489433586597,0.0507861599326
+qevasion-train-3173,Clear Non-Reply,Clear Non-Reply,presidency.ucsb.edu/documents/the-presidents-news-conference-1136,3,9,0.0873107761145,0.0810653194785,0.831623852253

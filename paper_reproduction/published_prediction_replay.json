@@ -1,0 +1,1597 @@
+{
+  "upstream_commit": "ff78482fe3ee63b76ce427ea4b8ee2b690fe8896",
+  "released_prediction_file": "results/llama-2-7b_qaevasion_clarity_test_set.pickle",
+  "author_test_rows": 317,
+  "released_prediction_ids": 317,
+  "scored_rows": 302,
+  "excluded_indices": {
+    "unmapped_annotator_label": [
+      31,
+      37,
+      59,
+      82,
+      112,
+      143,
+      158,
+      166,
+      170,
+      183,
+      189,
+      265
+    ],
+    "no_strict_majority": [
+      12,
+      152
+    ],
+    "missing_prediction": [],
+    "unmapped_prediction": [
+      155
+    ]
+  },
+  "label_order": [
+    "Direct Reply",
+    "Indirect",
+    "Direct Non-Reply"
+  ],
+  "confusion_matrix": [
+    [
+      46,
+      29,
+      6
+    ],
+    [
+      83,
+      90,
+      26
+    ],
+    [
+      0,
+      8,
+      14
+    ]
+  ],
+  "per_label": {
+    "Direct Reply": {
+      "support": 81,
+      "predicted": 129,
+      "precision": 0.35658914728682173,
+      "recall": 0.5679012345679012,
+      "f1": 0.4380952380952381
+    },
+    "Indirect": {
+      "support": 199,
+      "predicted": 127,
+      "precision": 0.7086614173228346,
+      "recall": 0.45226130653266333,
+      "f1": 0.5521472392638037
+    },
+    "Direct Non-Reply": {
+      "support": 22,
+      "predicted": 46,
+      "precision": 0.30434782608695654,
+      "recall": 0.6363636363636364,
+      "f1": 0.4117647058823529
+    }
+  },
+  "accuracy": 0.4966887417218543,
+  "macro_precision": 0.456532796898871,
+  "macro_recall": 0.5521753924880669,
+  "macro_f1": 0.46733572774713156,
+  "input_sha256": {
+    "scripts/results.py": "fdede244078a35db5af91a4ef6b3d36e67c580f306bcc7ab13975e98039f64ff",
+    "dataset/Inter-Annotator/test_set.csv": "67876435ff69a1d1f965253338d9a7c6c50e80927c16d8184a1a208f4e429d77",
+    "results/llama-2-7b_qaevasion_clarity_test_set.pickle": "4b7f73c9d580913c02837a5bd0509b70bed9ae44535f39f1b561f8396dc5962b"
+  },
+  "rows": [
+    {
+      "author_row_index": 0,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 1,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 2,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 3,
+      "gold": "Indirect",
+      "prediction": "Direct Non-Reply"
+    },
+    {
+      "author_row_index": 4,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 5,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 6,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 7,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 8,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 9,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 10,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 11,
+      "gold": "Direct Reply",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 13,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 14,
+      "gold": "Direct Reply",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 15,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 16,
+      "gold": "Direct Reply",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 17,
+      "gold": "Indirect",
+      "prediction": "Direct Non-Reply"
+    },
+    {
+      "author_row_index": 18,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 19,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 20,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 21,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 22,
+      "gold": "Direct Reply",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 23,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 24,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 25,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 26,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 27,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 28,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 29,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 30,
+      "gold": "Direct Non-Reply",
+      "prediction": "Direct Non-Reply"
+    },
+    {
+      "author_row_index": 32,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 33,
+      "gold": "Direct Non-Reply",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 34,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 35,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 36,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 38,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 39,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 40,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 41,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 42,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 43,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 44,
+      "gold": "Indirect",
+      "prediction": "Direct Non-Reply"
+    },
+    {
+      "author_row_index": 45,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 46,
+      "gold": "Direct Reply",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 47,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 48,
+      "gold": "Direct Reply",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 49,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 50,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 51,
+      "gold": "Direct Non-Reply",
+      "prediction": "Direct Non-Reply"
+    },
+    {
+      "author_row_index": 52,
+      "gold": "Indirect",
+      "prediction": "Direct Non-Reply"
+    },
+    {
+      "author_row_index": 53,
+      "gold": "Direct Reply",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 54,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 55,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 56,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 57,
+      "gold": "Direct Reply",
+      "prediction": "Direct Non-Reply"
+    },
+    {
+      "author_row_index": 58,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 60,
+      "gold": "Indirect",
+      "prediction": "Direct Non-Reply"
+    },
+    {
+      "author_row_index": 61,
+      "gold": "Direct Reply",
+      "prediction": "Direct Non-Reply"
+    },
+    {
+      "author_row_index": 62,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 63,
+      "gold": "Direct Reply",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 64,
+      "gold": "Direct Reply",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 65,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 66,
+      "gold": "Direct Reply",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 67,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 68,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 69,
+      "gold": "Direct Reply",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 70,
+      "gold": "Direct Reply",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 71,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 72,
+      "gold": "Direct Reply",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 73,
+      "gold": "Direct Reply",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 74,
+      "gold": "Direct Non-Reply",
+      "prediction": "Direct Non-Reply"
+    },
+    {
+      "author_row_index": 75,
+      "gold": "Direct Non-Reply",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 76,
+      "gold": "Direct Reply",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 77,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 78,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 79,
+      "gold": "Direct Reply",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 80,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 81,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 83,
+      "gold": "Direct Reply",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 84,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 85,
+      "gold": "Direct Reply",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 86,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 87,
+      "gold": "Indirect",
+      "prediction": "Direct Non-Reply"
+    },
+    {
+      "author_row_index": 88,
+      "gold": "Direct Non-Reply",
+      "prediction": "Direct Non-Reply"
+    },
+    {
+      "author_row_index": 89,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 90,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 91,
+      "gold": "Direct Reply",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 92,
+      "gold": "Direct Non-Reply",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 93,
+      "gold": "Direct Reply",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 94,
+      "gold": "Direct Reply",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 95,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 96,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 97,
+      "gold": "Direct Reply",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 98,
+      "gold": "Direct Non-Reply",
+      "prediction": "Direct Non-Reply"
+    },
+    {
+      "author_row_index": 99,
+      "gold": "Indirect",
+      "prediction": "Direct Non-Reply"
+    },
+    {
+      "author_row_index": 100,
+      "gold": "Direct Reply",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 101,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 102,
+      "gold": "Direct Reply",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 103,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 104,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 105,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 106,
+      "gold": "Indirect",
+      "prediction": "Direct Non-Reply"
+    },
+    {
+      "author_row_index": 107,
+      "gold": "Direct Reply",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 108,
+      "gold": "Direct Reply",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 109,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 110,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 111,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 113,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 114,
+      "gold": "Direct Non-Reply",
+      "prediction": "Direct Non-Reply"
+    },
+    {
+      "author_row_index": 115,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 116,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 117,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 118,
+      "gold": "Indirect",
+      "prediction": "Direct Non-Reply"
+    },
+    {
+      "author_row_index": 119,
+      "gold": "Direct Reply",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 120,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 121,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 122,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 123,
+      "gold": "Direct Reply",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 124,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 125,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 126,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 127,
+      "gold": "Direct Reply",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 128,
+      "gold": "Direct Reply",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 129,
+      "gold": "Indirect",
+      "prediction": "Direct Non-Reply"
+    },
+    {
+      "author_row_index": 130,
+      "gold": "Direct Reply",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 131,
+      "gold": "Direct Reply",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 132,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 133,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 134,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 135,
+      "gold": "Indirect",
+      "prediction": "Direct Non-Reply"
+    },
+    {
+      "author_row_index": 136,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 137,
+      "gold": "Indirect",
+      "prediction": "Direct Non-Reply"
+    },
+    {
+      "author_row_index": 138,
+      "gold": "Direct Reply",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 139,
+      "gold": "Indirect",
+      "prediction": "Direct Non-Reply"
+    },
+    {
+      "author_row_index": 140,
+      "gold": "Direct Reply",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 141,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 142,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 144,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 145,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 146,
+      "gold": "Direct Reply",
+      "prediction": "Direct Non-Reply"
+    },
+    {
+      "author_row_index": 147,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 148,
+      "gold": "Direct Reply",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 149,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 150,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 151,
+      "gold": "Direct Reply",
+      "prediction": "Direct Non-Reply"
+    },
+    {
+      "author_row_index": 153,
+      "gold": "Direct Reply",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 154,
+      "gold": "Direct Reply",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 156,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 157,
+      "gold": "Direct Reply",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 159,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 160,
+      "gold": "Indirect",
+      "prediction": "Direct Non-Reply"
+    },
+    {
+      "author_row_index": 161,
+      "gold": "Direct Reply",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 162,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 163,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 164,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 165,
+      "gold": "Direct Reply",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 167,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 168,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 169,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 171,
+      "gold": "Direct Reply",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 172,
+      "gold": "Direct Reply",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 173,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 174,
+      "gold": "Indirect",
+      "prediction": "Direct Non-Reply"
+    },
+    {
+      "author_row_index": 175,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 176,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 177,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 178,
+      "gold": "Direct Reply",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 179,
+      "gold": "Indirect",
+      "prediction": "Direct Non-Reply"
+    },
+    {
+      "author_row_index": 180,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 181,
+      "gold": "Direct Reply",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 182,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 184,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 185,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 186,
+      "gold": "Indirect",
+      "prediction": "Direct Non-Reply"
+    },
+    {
+      "author_row_index": 187,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 188,
+      "gold": "Indirect",
+      "prediction": "Direct Non-Reply"
+    },
+    {
+      "author_row_index": 190,
+      "gold": "Direct Non-Reply",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 191,
+      "gold": "Direct Reply",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 192,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 193,
+      "gold": "Direct Non-Reply",
+      "prediction": "Direct Non-Reply"
+    },
+    {
+      "author_row_index": 194,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 195,
+      "gold": "Direct Non-Reply",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 196,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 197,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 198,
+      "gold": "Direct Reply",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 199,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 200,
+      "gold": "Direct Reply",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 201,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 202,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 203,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 204,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 205,
+      "gold": "Direct Reply",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 206,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 207,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 208,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 209,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 210,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 211,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 212,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 213,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 214,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 215,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 216,
+      "gold": "Direct Reply",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 217,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 218,
+      "gold": "Indirect",
+      "prediction": "Direct Non-Reply"
+    },
+    {
+      "author_row_index": 219,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 220,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 221,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 222,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 223,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 224,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 225,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 226,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 227,
+      "gold": "Direct Reply",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 228,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 229,
+      "gold": "Direct Reply",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 230,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 231,
+      "gold": "Direct Reply",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 232,
+      "gold": "Direct Reply",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 233,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 234,
+      "gold": "Indirect",
+      "prediction": "Direct Non-Reply"
+    },
+    {
+      "author_row_index": 235,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 236,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 237,
+      "gold": "Direct Reply",
+      "prediction": "Direct Non-Reply"
+    },
+    {
+      "author_row_index": 238,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 239,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 240,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 241,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 242,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 243,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 244,
+      "gold": "Direct Reply",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 245,
+      "gold": "Direct Non-Reply",
+      "prediction": "Direct Non-Reply"
+    },
+    {
+      "author_row_index": 246,
+      "gold": "Indirect",
+      "prediction": "Direct Non-Reply"
+    },
+    {
+      "author_row_index": 247,
+      "gold": "Direct Reply",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 248,
+      "gold": "Direct Non-Reply",
+      "prediction": "Direct Non-Reply"
+    },
+    {
+      "author_row_index": 249,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 250,
+      "gold": "Direct Reply",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 251,
+      "gold": "Direct Reply",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 252,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 253,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 254,
+      "gold": "Indirect",
+      "prediction": "Direct Non-Reply"
+    },
+    {
+      "author_row_index": 255,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 256,
+      "gold": "Direct Reply",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 257,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 258,
+      "gold": "Direct Reply",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 259,
+      "gold": "Direct Reply",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 260,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 261,
+      "gold": "Direct Reply",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 262,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 263,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 264,
+      "gold": "Direct Reply",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 266,
+      "gold": "Direct Reply",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 267,
+      "gold": "Direct Non-Reply",
+      "prediction": "Direct Non-Reply"
+    },
+    {
+      "author_row_index": 268,
+      "gold": "Direct Reply",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 269,
+      "gold": "Direct Reply",
+      "prediction": "Direct Non-Reply"
+    },
+    {
+      "author_row_index": 270,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 271,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 272,
+      "gold": "Direct Non-Reply",
+      "prediction": "Direct Non-Reply"
+    },
+    {
+      "author_row_index": 273,
+      "gold": "Direct Non-Reply",
+      "prediction": "Direct Non-Reply"
+    },
+    {
+      "author_row_index": 274,
+      "gold": "Direct Non-Reply",
+      "prediction": "Direct Non-Reply"
+    },
+    {
+      "author_row_index": 275,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 276,
+      "gold": "Direct Reply",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 277,
+      "gold": "Direct Reply",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 278,
+      "gold": "Indirect",
+      "prediction": "Direct Non-Reply"
+    },
+    {
+      "author_row_index": 279,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 280,
+      "gold": "Indirect",
+      "prediction": "Direct Non-Reply"
+    },
+    {
+      "author_row_index": 281,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 282,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 283,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 284,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 285,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 286,
+      "gold": "Direct Non-Reply",
+      "prediction": "Direct Non-Reply"
+    },
+    {
+      "author_row_index": 287,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 288,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 289,
+      "gold": "Indirect",
+      "prediction": "Direct Non-Reply"
+    },
+    {
+      "author_row_index": 290,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 291,
+      "gold": "Direct Reply",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 292,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 293,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 294,
+      "gold": "Direct Non-Reply",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 295,
+      "gold": "Indirect",
+      "prediction": "Direct Non-Reply"
+    },
+    {
+      "author_row_index": 296,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 297,
+      "gold": "Direct Non-Reply",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 298,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 299,
+      "gold": "Direct Reply",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 300,
+      "gold": "Direct Reply",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 301,
+      "gold": "Direct Reply",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 302,
+      "gold": "Direct Reply",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 303,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 304,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 305,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 306,
+      "gold": "Indirect",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 307,
+      "gold": "Direct Reply",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 308,
+      "gold": "Direct Reply",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 309,
+      "gold": "Direct Non-Reply",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 310,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 311,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 312,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 313,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 314,
+      "gold": "Direct Reply",
+      "prediction": "Indirect"
+    },
+    {
+      "author_row_index": 315,
+      "gold": "Indirect",
+      "prediction": "Direct Reply"
+    },
+    {
+      "author_row_index": 316,
+      "gold": "Direct Reply",
+      "prediction": "Indirect"
+    }
+  ]
+}

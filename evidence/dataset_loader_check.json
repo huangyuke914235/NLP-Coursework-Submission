@@ -1,0 +1,40 @@
+{
+  "dataset": "ailsntua/QEvasion",
+  "revision": "3afc18f0b582b3cfdb927822cff57ddc6e871f9c",
+  "checked_at_utc": "2026-12-01T08:58:05+00:00",
+  "versions": {
+    "datasets": "3.6.0",
+    "pyarrow": "19.0.1"
+  },
+  "training_loader": "pyarrow.parquet.read_table on SHA-256 verified raw files",
+  "hub_loader": {
+    "call": "load_dataset(\"ailsntua/QEvasion\", revision=\"3afc18f0b582b3cfdb927822cff57ddc6e871f9c\")",
+    "splits": {
+      "train": {
+        "rows": 3448,
+        "sha256": "eca7855ada118a526cc0361d745b0a55534ca35b8b604d2f9cec4257c5f9fcb3",
+        "rowwise_equal_to_pyarrow": true
+      },
+      "test": {
+        "rows": 308,
+        "sha256": "d1de67bd7b7ea68b7f49fcd1f468fd434bc2de3d84146c9217d36713c0546298",
+        "rowwise_equal_to_pyarrow": true
+      }
+    }
+  },
+  "local_datasets_loader": {
+    "call": "load_dataset(\"parquet\", data_files=verified QEvasion revision files)",
+    "splits": {
+      "train": {
+        "rows": 3448,
+        "sha256": "eca7855ada118a526cc0361d745b0a55534ca35b8b604d2f9cec4257c5f9fcb3",
+        "rowwise_equal_to_pyarrow": true
+      },
+      "test": {
+        "rows": 308,
+        "sha256": "d1de67bd7b7ea68b7f49fcd1f468fd434bc2de3d84146c9217d36713c0546298",
+        "rowwise_equal_to_pyarrow": true
+      }
+    }
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "release_repository": "https://github.com/huangyuke914235/NLP-Coursework-Submission",
+  "verified_checkout_tree_sha1": "120f8813929f6b98eb7dae6cef9a21963e85437d",
+  "release_relationship": "The release retains the tested code, configuration, and result files. This reproduction record was added after the verification run.",
+  "date": "2026-12-01",
+  "environment": {
+    "installation": "new isolated Python environment, pinned packages from local wheelhouse and uv cache",
+    "torch_installation": "local verified installation of the same torch 2.14.1+cu130 build",
+    "environment_record": {
+      "python": "3.12.13 (main, Aug  7 2026, 02:26:41) [MSC v.1944 64 bit (AMD64)]",
+      "platform": "Windows-11-10.0.26300-SP0",
+      "device": "cuda"
+    }
+  },
+  "raw_inputs": [
+    {
+      "file": "qevasion-train.parquet",
+      "sha256": "eca7855ada118a526cc0361d745b0a55534ca35b8b604d2f9cec4257c5f9fcb3",
+      "materialization": "local source snapshot verified against release hash"
+    },
+    {
+      "file": "qevasion-test.parquet",
+      "sha256": "d1de67bd7b7ea68b7f49fcd1f468fd434bc2de3d84146c9217d36713c0546298",
+      "materialization": "local source snapshot verified against release hash"
+    },
+    {
+      "file": "QNLI.zip",
+      "sha256": "e634e78627a29adaecd4f955359b22bf5e70f2cbd93b493f2d624138a0c0e5f5",
+      "materialization": "local source snapshot verified against release hash"
+    },
+    {
+      "file": "squad-train-v1.1.json",
+      "sha256": "3527663986b8295af4f7fcdff1ba1ff3f72d07d61a20f487cb238a6ef92fd955",
+      "materialization": "local source snapshot verified against release hash"
+    },
+    {
+      "file": "squad-dev-v1.1.json",
+      "sha256": "95aa6a52d5d6a735563366753ca50492a658031da74f301ac5238b03966972c9",
+      "materialization": "local source snapshot verified against release hash"
+    }
+  ],
+  "prepared_partition_results": {
+    "qevasion_official.csv": {
+      "rows": 3756,
+      "sha256": "222e47e8da33d0dea1acea688642fc4cdb950ca1dff70b8ef0d62bd304510339",
+      "bytewise_equal_to_study_partition": true
+    },
+    "qevasion_grouped.csv": {
+      "rows": 3166,
+      "sha256": "9811501d43ac8c8a531e151a1c35740cb442afe825632a54b2efef08cf1833a1",
+      "bytewise_equal_to_study_partition": true
+    },
+    "qnli.csv": {
+      "rows": 19462,
+      "sha256": "c5a2f0711c5f7a1000e19006260f4e700fd385151cfacb91b83b61d648803827",
+      "bytewise_equal_to_study_partition": true
+    }
+  },
+  "classification": [
+    {
+      "reproduced_output": "results/reproduced_main",
+      "submitted_output": "results/review_run_1",
+      "groups": 33,
+      "sample_ids_gold_label_order_match": true,
+      "hard_label_changes": 0,
+      "max_macro_f1_absolute_delta": 0.0,
+      "max_probability_absolute_delta": 0.0,
+      "audit_sha256": "432a01ab21af0446979ed87878c351f741d79b5de4d86605d4732079ee97caf4"
+    },
+    {
+      "reproduced_output": "results/reproduced_joint",
+      "submitted_output": "results/pair_run_1",
+      "groups": 2,
+      "sample_ids_gold_label_order_match": true,
+      "hard_label_changes": 0,
+      "max_macro_f1_absolute_delta": 0.0,
+      "max_probability_absolute_delta": 0.0,
+      "audit_sha256": "6e42cc8ca73406c8279d2ad4c661e005e90c4bde9b998b8145f417d942c88eb0"
+    },
+    {
+      "reproduced_output": "results/reproduced_truncation",
+      "submitted_output": "results/truncation_run_1",
+      "groups": 3,
+      "sample_ids_gold_label_order_match": true,
+      "hard_label_changes": 0,
+      "max_macro_f1_absolute_delta": 0.0,
+      "max_probability_absolute_delta": 0.0,
+      "audit_sha256": "7a82be992b4d18190cbddbfa5f4bf5bb602f4845867ec347e629039e383a0cf9"
+    },
+    {
+      "reproduced_output": "results/reproduced_overlap",
+      "submitted_output": "results/source_overlap_run_1",
+      "groups": 14,
+      "sample_ids_gold_label_order_match": true,
+      "hard_label_changes": 0,
+      "max_macro_f1_absolute_delta": 0.0,
+      "max_probability_absolute_delta": 0.0,
+      "audit_sha256": "2b90ba6329957dd892b140d2319307b9ca83703659532f4a8a8f291011b05752"
+    },
+    {
+      "reproduced_output": "results/reproduced_weighting_seed3",
+      "submitted_output": "results/weighting_run_2",
+      "groups": 2,
+      "sample_ids_gold_label_order_match": true,
+      "hard_label_changes": 0,
+      "max_macro_f1_absolute_delta": 0.0,
+      "max_probability_absolute_delta": 0.0,
+      "audit_sha256": "2474868b9357df7d9be07a572900c68d4e6c076693d1416df2e2aa961e825bf4"
+    }
+  ],
+  "counterfactual": {
+    "cases_verified": 19,
+    "models_verified": 4,
+    "prediction_slots_per_run": 228,
+    "total_changed_hard_predictions": 0,
+    "max_probability_abs_delta": 0.0,
+    "model_summaries_identical": true
+  },
+  "evidence": {
+    "paired_group_bootstrap.json": {
+      "same_parsed_json": true,
+      "reproduced_sha256": "980c8b482bba43db0b3ed811537e78c5e9f1f48ca27f053c555fe0e44a140034",
+      "submitted_sha256": "980c8b482bba43db0b3ed811537e78c5e9f1f48ca27f053c555fe0e44a140034",
+      "fixed_model_pairs": 10,
+      "budget_comparisons": 5
+    },
+    "tfidf_error_contributions.json": {
+      "same_parsed_json": true,
+      "reproduced_sha256": "b64167383cccae00b2c3e34fc5c211ce966353f9c3676b198e807d9ac6a010ca",
+      "submitted_sha256": "b64167383cccae00b2c3e34fc5c211ce966353f9c3676b198e807d9ac6a010ca",
+      "fixed_test_n": 308,
+      "identical_hard_predictions": true,
+      "max_probability_absolute_delta": 4.990452495690079e-13
+    },
+    "field_adapter_check.json": {
+      "same_parsed_json": true,
+      "reproduced_sha256": "af653703a030cdb92f43dd2801d6fba1730450cc824769167a7ab02bce991a68",
+      "submitted_sha256": "af653703a030cdb92f43dd2801d6fba1730450cc824769167a7ab02bce991a68"
+    },
+    "published_prediction_replay.json": {
+      "scored_rows": 302,
+      "same_sha256": "25fb9cfd15f0ef661cb195b9a61f97d5ec92b9863077d270e0f13a68a3d89f01"
+    }
+  }
+}

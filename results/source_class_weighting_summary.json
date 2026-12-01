@@ -1,0 +1,271 @@
+{
+  "selection_rule": "Within each seed and weighting, select the earliest epoch attaining maximum validation Macro-F1. Compare paired seeds by validation Macro-F1, and read Clear Reply precision and Ambivalent recall alongside the primary metric. No test labels are used.",
+  "validation_support": {
+    "Clear Reply": 185,
+    "Ambivalent": 337,
+    "Clear Non-Reply": 62
+  },
+  "truncated_validation_count": 320,
+  "seeds": [
+    20251125,
+    20251126,
+    20251127
+  ],
+  "results": [
+    {
+      "seed": 20251125,
+      "weighting": "inverse_square_root",
+      "selected_epoch": 5,
+      "macro_f1": 0.4563093880492373,
+      "accuracy": 0.6095890410958904,
+      "clear_reply_precision": 0.6923076923076923,
+      "clear_reply_recall": 0.04864864864864865,
+      "clear_reply": {
+        "support": 185,
+        "true_positive": 9,
+        "predicted": 13,
+        "false_positive": 4,
+        "precision": 0.6923076923076923,
+        "recall": 0.04864864864864865
+      },
+      "ambivalent_recall": 0.9287833827893175,
+      "truncated_clear_reply": {
+        "support": 92,
+        "true_positive": 0,
+        "predicted": 0,
+        "false_positive": 0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "prediction_sha256": "9ddb85d58a3498783ac0dd773c143df65bde56250bf0f671ae54452f0c69f5c0"
+    },
+    {
+      "seed": 20251125,
+      "weighting": "inverse_frequency",
+      "selected_epoch": 5,
+      "macro_f1": 0.5049203470593185,
+      "accuracy": 0.5085616438356164,
+      "clear_reply_precision": 0.4074074074074074,
+      "clear_reply_recall": 0.772972972972973,
+      "clear_reply": {
+        "support": 185,
+        "true_positive": 143,
+        "predicted": 351,
+        "false_positive": 208,
+        "precision": 0.4074074074074074,
+        "recall": 0.772972972972973
+      },
+      "ambivalent_recall": 0.35311572700296734,
+      "truncated_clear_reply": {
+        "support": 92,
+        "true_positive": 66,
+        "predicted": 179,
+        "false_positive": 113,
+        "precision": 0.3687150837988827,
+        "recall": 0.717391304347826
+      },
+      "prediction_sha256": "fa8223613016c9841f617fefac26baf44adf8442649d0abca6482289900faa8f"
+    },
+    {
+      "seed": 20251126,
+      "weighting": "inverse_square_root",
+      "selected_epoch": 4,
+      "macro_f1": 0.4559451985922574,
+      "accuracy": 0.6061643835616438,
+      "clear_reply_precision": 0.6842105263157895,
+      "clear_reply_recall": 0.07027027027027027,
+      "clear_reply": {
+        "support": 185,
+        "true_positive": 13,
+        "predicted": 19,
+        "false_positive": 6,
+        "precision": 0.6842105263157895,
+        "recall": 0.07027027027027027
+      },
+      "ambivalent_recall": 0.913946587537092,
+      "truncated_clear_reply": {
+        "support": 92,
+        "true_positive": 0,
+        "predicted": 0,
+        "false_positive": 0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "prediction_sha256": "72bec73c58ff5be7e686b6e5de93ba48bf06498a9384d011b2f32fd28f849428"
+    },
+    {
+      "seed": 20251126,
+      "weighting": "inverse_frequency",
+      "selected_epoch": 3,
+      "macro_f1": 0.461448754789272,
+      "accuracy": 0.4914383561643836,
+      "clear_reply_precision": 0.36683417085427134,
+      "clear_reply_recall": 0.3945945945945946,
+      "clear_reply": {
+        "support": 185,
+        "true_positive": 73,
+        "predicted": 199,
+        "false_positive": 126,
+        "precision": 0.36683417085427134,
+        "recall": 0.3945945945945946
+      },
+      "ambivalent_recall": 0.5252225519287834,
+      "truncated_clear_reply": {
+        "support": 92,
+        "true_positive": 26,
+        "predicted": 85,
+        "false_positive": 59,
+        "precision": 0.3058823529411765,
+        "recall": 0.2826086956521739
+      },
+      "prediction_sha256": "fb89e3f0425ef1af78cd0449ca94270a98a4403923d23452fbad23d5ddbec87d"
+    },
+    {
+      "seed": 20251127,
+      "weighting": "inverse_square_root",
+      "selected_epoch": 5,
+      "macro_f1": 0.44139748103688653,
+      "accuracy": 0.5976027397260274,
+      "clear_reply_precision": 0.5294117647058824,
+      "clear_reply_recall": 0.04864864864864865,
+      "clear_reply": {
+        "support": 185,
+        "true_positive": 9,
+        "predicted": 17,
+        "false_positive": 8,
+        "precision": 0.5294117647058824,
+        "recall": 0.04864864864864865
+      },
+      "ambivalent_recall": 0.913946587537092,
+      "truncated_clear_reply": {
+        "support": 92,
+        "true_positive": 0,
+        "predicted": 0,
+        "false_positive": 0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "prediction_sha256": "0397a0d2b62a4dd058c3c29173aa7e804de882e035784a837e4541b434607c08"
+    },
+    {
+      "seed": 20251127,
+      "weighting": "inverse_frequency",
+      "selected_epoch": 5,
+      "macro_f1": 0.48994534578547766,
+      "accuracy": 0.559931506849315,
+      "clear_reply_precision": 0.4233576642335766,
+      "clear_reply_recall": 0.31351351351351353,
+      "clear_reply": {
+        "support": 185,
+        "true_positive": 58,
+        "predicted": 137,
+        "false_positive": 79,
+        "precision": 0.4233576642335766,
+        "recall": 0.31351351351351353
+      },
+      "ambivalent_recall": 0.7032640949554896,
+      "truncated_clear_reply": {
+        "support": 92,
+        "true_positive": 1,
+        "predicted": 6,
+        "false_positive": 5,
+        "precision": 0.16666666666666666,
+        "recall": 0.010869565217391304
+      },
+      "prediction_sha256": "0c3143e6f31f5d97535d0047db7bdcdc66ae225753c2833ba2611cd90fca4ad6"
+    }
+  ],
+  "by_weight": {
+    "inverse_square_root": {
+      "macro_f1": {
+        "mean": 0.45121735589279377,
+        "sample_sd": 0.008506210385912342
+      },
+      "accuracy": {
+        "mean": 0.6044520547945206,
+        "sample_sd": 0.006173889170315044
+      },
+      "clear_reply_precision": {
+        "mean": 0.6353099944431214,
+        "sample_sd": 0.09179987647260697
+      },
+      "clear_reply_recall": {
+        "mean": 0.05585585585585586,
+        "sample_sd": 0.012483249063559477
+      },
+      "ambivalent_recall": {
+        "mean": 0.9188921859545005,
+        "sample_sd": 0.00856602773278374
+      }
+    },
+    "inverse_frequency": {
+      "macro_f1": {
+        "mean": 0.4854381492113561,
+        "sample_sd": 0.022083499481323668
+      },
+      "accuracy": {
+        "mean": 0.5199771689497716,
+        "sample_sd": 0.035644965744283066
+      },
+      "clear_reply_precision": {
+        "mean": 0.39919974749841847,
+        "sample_sd": 0.029141904310396573
+      },
+      "clear_reply_recall": {
+        "mean": 0.4936936936936937,
+        "sample_sd": 0.24523707367236394
+      },
+      "ambivalent_recall": {
+        "mean": 0.5272007912957468,
+        "sample_sd": 0.17508256614580014
+      }
+    }
+  },
+  "inverse_frequency_minus_inverse_square_root": {
+    "macro_f1": {
+      "per_seed": {
+        "20251125": 0.04861095901008122,
+        "20251126": 0.005503556197014592,
+        "20251127": 0.04854786474859113
+      },
+      "mean": 0.034220793318562315,
+      "sample_sd": 0.024869876882342164
+    },
+    "accuracy": {
+      "per_seed": {
+        "20251125": -0.10102739726027399,
+        "20251126": -0.11472602739726023,
+        "20251127": -0.03767123287671237
+      },
+      "mean": -0.08447488584474887,
+      "sample_sd": 0.041107779863084074
+    },
+    "clear_reply_precision": {
+      "per_seed": {
+        "20251125": -0.2849002849002849,
+        "20251126": -0.31737635546151816,
+        "20251127": -0.10605410047230573
+      },
+      "mean": -0.23611024694470292,
+      "sample_sd": 0.11379641785316344
+    },
+    "clear_reply_recall": {
+      "per_seed": {
+        "20251125": 0.7243243243243243,
+        "20251126": 0.32432432432432434,
+        "20251127": 0.2648648648648649
+      },
+      "mean": 0.4378378378378378,
+      "sample_sd": 0.24987944500164797
+    },
+    "ambivalent_recall": {
+      "per_seed": {
+        "20251125": -0.5756676557863502,
+        "20251126": -0.3887240356083086,
+        "20251127": -0.21068249258160243
+      },
+      "mean": -0.39169139465875374,
+      "sample_sd": 0.1825106743582407
+    }
+  }
+}
