@@ -1,0 +1,11 @@
+{
+  "checkpoint_model_sha256": "c82dda7e6324658ecc23945288aa0d271f9e2931de129297fc78f11febd44290",
+  "checkpoint_files_verified_before_reload": true,
+  "precision": "FP32",
+  "padding": "fixed 512 tokens",
+  "batch_size": 1,
+  "test_predicted": 317,
+  "test_truncated": 144,
+  "prediction_csv_sha256": "28d84889c5228591f02c4c8903df42aef5e3fc7a1b3baf9c48f88200e568486a",
+  "wall_seconds": 11.268187699999544
+}

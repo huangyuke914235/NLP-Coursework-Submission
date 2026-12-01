@@ -1,4 +1,49 @@
-# QEvasion 原论文公开材料的部件复现
+# QEvasion 原论文公开材料复现
+
+## RoBERTa-base 三类清晰度分类复现
+
+按作者仓库固定提交 `ff78482fe3ee63b76ce427ea4b8ee2b690fe8896` 的 `direct_clarity` 分支复现直接三类分类。输入依次是完整采访问题、完整回答和目标子问，保留作者模板 `Question:`、`Answer:`、`Subanswer:`。基础权重和词表固定于 [RoBERTa-base 发布修订](https://huggingface.co/FacebookAI/roberta-base/tree/e2da8e2f811d1448a5b465c236feacd80ffbac7b)。[作者训练脚本](https://github.com/konstantinosftw/Question-Evasion/blob/ff78482fe3ee63b76ce427ea4b8ee2b690fe8896/scripts/encoder_train.py) · [作者推理脚本](https://github.com/konstantinosftw/Question-Evasion/blob/ff78482fe3ee63b76ce427ea4b8ee2b690fe8896/scripts/encoder_inference.py)
+
+### 数据与运行设置
+
+作者代码将 CSV 读为 DataFrame，后续却按 `dataset["train"]` 访问样本。发布版训练 CSV 的九类名也没有数字前缀。本次按原始行序读取，去掉作者映射键的编号后逐项核对。Explicit 映射为 Direct Reply，Implicit、Dodging、Deflection、Partial/half-answer、General 映射为 Indirect，Declining to answer、Claims ignorance、Clarification 映射为 Direct Non-Reply。先以 13 条有效训练样本、9 条验证样本和 12 条测试输入实测反向传播、保存及独立进程重载。
+
+正式训练沿用前 2,700 行训练、其余 748 行验证、512 词元上限、批量 1、学习率 `1e-5`、5 轮及保存末轮的设置。按完整词元数过滤后保留 1,769 条训练样本和 418 条验证样本，共 8,845 次参数更新。原始训练和验证划分分别有 2,640 和 732 个不同的规范化输入三元组，与测试集也无三元组重复。两个划分共享 1 个采访 URL。原始测试 CSV 只有文本与标注，没有采访 URL。
+
+种子固定为 `20251201`。现代 PyTorch 使用融合 AdamW，`betas=(0.9, 0.999)`、`eps=1e-6`、`weight_decay=0`。训练用 BF16 autocast、FP32 参数和优化器状态、SDPA，并将已掩蔽的填充裁至 8 的倍数。推理用 FP32、固定填充到 512 词元，超长输入从右端截断。相对于作者旧版 AdamW 和固定填充训练，以上调整用于当前 CUDA 环境。
+
+### 运行与独立评分
+
+在项目根目录按项目 README 安装环境后执行。作者 CSV 由 Git 对象读取，脚本校验作者提交文件和模型权重的 SHA-256。训练、重载推理和评分分三个进程运行。
+
+```powershell
+$py = Resolve-Path .venv/Scripts/python.exe
+$work = Join-Path ([System.IO.Path]::GetTempPath()) ("qevasion-roberta-" + [Guid]::NewGuid().ToString("N"))
+New-Item -ItemType Directory -Path $work | Out-Null
+$author = Join-Path $work "upstream"
+$model = Join-Path $work "base-model"
+$checkpoint = Join-Path $work "checkpoint"
+$run = Join-Path $work "run"
+git clone https://github.com/konstantinosftw/Question-Evasion.git $author
+& $py -c "import sys; from huggingface_hub import snapshot_download; snapshot_download('FacebookAI/roberta-base', revision='e2da8e2f811d1448a5b465c236feacd80ffbac7b', local_dir=sys.argv[1], allow_patterns=['config.json','merges.txt','model.safetensors','tokenizer_config.json','vocab.json'])" $model
+& $py paper_reproduction/reproduce_roberta.py train --repo $author --model-dir $model --checkpoint $checkpoint --output $run --seed 20251201
+& $py paper_reproduction/reproduce_roberta.py predict --repo $author --checkpoint $checkpoint --output $run
+& $py paper_reproduction/reproduce_roberta.py score --repo $author --output $run
+```
+
+推理进程先逐文件校验新模型，再重载并对 317 行全部预测。评分读取三位原始标注，将标签映射至三类后采用严格多数。12 行含映射表未定义的标签，2 行无严格多数，新模型可计分 303 行。与旧 Llama-2-7B 结果逐条对照时使用事先固定的 302 个共同 ID，其中另外剔除旧预测无法映射的 1 行。论文表 3 的 RoBERTa-base 直接分类在作者专家裁决口径下报告 Accuracy 0.640、F1 0.530。[论文表 3](https://aclanthology.org/2024.findings-emnlp.300.pdf#page=7)
+
+| 预测来源和评分范围 | 可评分行数 | Accuracy | Macro-P | Macro-R | Macro-F1 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 本次 RoBERTa-base，可确定金标的作者测试行 | 303 | 0.6601 | 0.2200 | 0.3333 | 0.2651 |
+| 本次 RoBERTa-base，固定共同子集 | 302 | 0.6589 | 0.2196 | 0.3333 | 0.2648 |
+| 作者公开 Llama-2-7B 预测，固定共同子集 | 302 | 0.4967 | 0.4565 | 0.5522 | 0.4673 |
+
+GPU 训练和保存共耗时 404.1 秒，五轮验证准确率均为 0.5072。317 条测试输入有 144 条超长并被截断。模型将全部测试输入判为 Indirect。可计分范围内，Direct Reply、Indirect、Direct Non-Reply 的真实支持数分别为 81、200、22，F1 分别为 0、0.7952、0。当前设置的模型收敛到多数类，准确率反映 Indirect 的占比，Macro-F1 低于论文报告值。
+
+训练配置、环境、各轮损失和校验值见 [训练记录](roberta_direct_clarity/roberta_training.json)，模型重载记录见 [推理记录](roberta_direct_clarity/roberta_inference.json)，逐条输出和独立计分见 [预测 CSV](roberta_direct_clarity/roberta_predictions.csv) 和 [评分 JSON](roberta_direct_clarity/roberta_metrics.json)。[实际运行日志](roberta_direct_clarity/run.log)。 [重载核验终端记录](roberta_direct_clarity/roberta_terminal.png)。
+
+## 标注评估组件
 
 主论文为 Thomas、Filandrianos、Lymperaiou、Zerva 和 Stamou 的 “I Never Said That”，发表于 Findings of EMNLP 2024，5204–5233 页。论文先拆分政治访谈的多重提问，经人工校验后分别判断完整回答有无提供各子问题所需的信息。它比较直接预测三类清晰度与预测九类回避策略再上卷两种路径，使用编码器微调、生成模型提示与 LoRA 调优。本目录重跑作者公开的反事实摘要标注检验，并审计其模型评估脚本的输入。课程项目的模型训练、问句改写实验和预测另由主流程生成。[论文原文](https://aclanthology.org/2024.findings-emnlp.300/) · [作者版本](https://github.com/konstantinosftw/Question-Evasion/tree/ff78482fe3ee63b76ce427ea4b8ee2b690fe8896)
 

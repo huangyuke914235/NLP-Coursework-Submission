@@ -16,7 +16,7 @@ uv pip install --python $py -r requirements-run.txt
 
 下载超时时，可从 `data_sources.json` 对应的发布地址获取原文件，按清单文件名放入 `data/raw/`，再运行 `& $py prepare_data.py --offline`，由脚本核对 SHA-256 并重建划分。
 
-预处理按 `configs/adapter.json` 读取两域的原始文本列和标签映射。训练使用校验后的 Parquet，由 PyArrow 读取。指定修订的 QEvasion Hub 载入与训练输入可用 `& $py evidence/check_dataset_loader.py` 逐行比较，核验记录见 `evidence/dataset_loader_check.json`。
+预处理按 `configs/adapter.json` 读取两域的原始文本列和标签映射。训练使用校验后的 Parquet，由 PyArrow 读取。指定修订的 QEvasion Hub 载入与训练输入可用 `& $py evidence/check_dataset_loader.py` 逐行比较，核验记录见 `evidence/dataset_loader_check.json`。该检查调用 `load_dataset("ailsntua/QEvasion", revision="3afc18f0b582b3cfdb927822cff57ddc6e871f9c")`。完成预处理后，运行 `& $py -m evidence.audit_text_fields` 可复算原始字段类型、空值、空串、纯空白和极端长度样本的分区去向，结果见 `evidence/qevasion_text_field_audit.json`。
 
 训练前先从课程附件 `黄宇科-2025150266-反事实核验附件.zip` 解出 `configs/counterfactual_reviewed.csv`，放到项目同名路径。随后执行训练和逐样本比较。每条比较命令会重算两边的指标，核对样本 ID 与金标，并记录硬预测变化数、Macro-F1 最大绝对差和类别概率最大绝对差。
 
@@ -75,3 +75,7 @@ uv pip install --python $py -r requirements-run.txt
 | 数据统计与文件校验 | `data/processed/` |
 
 `review_run_1` 是报告引用的主实验。`revision_run_1` 是较早一轮的本地过程记录，复现比较以 `review_run_1` 为准。各实验目录含 `metrics.json` 和 `predictions/`。预测由样本 ID 连接金标、预测标签和各类概率。论文作者的公开计分复跑见 `paper_reproduction/README.md`。
+
+## 原论文分类复现
+
+从作者公开实现复现 RoBERTa-base 三类清晰度分类，包括训练、保存、重载、逐样本预测和独立计分。运行配置和评分口径见 [复现说明](paper_reproduction/README.md#roberta-base-三类清晰度分类复现)。

@@ -1,0 +1,59 @@
+RoBERTa direct_clarity | train
+Author commit ff78482fe3ee63b76ce427ea4b8ee2b690fe8896 | RoBERTa e2da8e2f811d1448a5b465c236feacd80ffbac7b
+Author rows: train 2700, validation 748, test 317
+512-token filter: train 1769/2700, validation 418/748
+GPU NVIDIA GeForce RTX 5060 Laptop GPU | epochs 5 | batch 1 | AdamW lr 1e-5 | BF16 autocast
+Epoch 1 | step 200/1769 | loss 1.0585 | elapsed 9.7 s
+Epoch 1 | step 400/1769 | loss 0.9375 | elapsed 18.5 s
+Epoch 1 | step 600/1769 | loss 0.9900 | elapsed 27.1 s
+Epoch 1 | step 800/1769 | loss 0.9296 | elapsed 36.0 s
+Epoch 1 | step 1000/1769 | loss 0.9496 | elapsed 44.7 s
+Epoch 1 | step 1200/1769 | loss 0.9873 | elapsed 53.5 s
+Epoch 1 | step 1400/1769 | loss 0.9701 | elapsed 61.4 s
+Epoch 1 | step 1600/1769 | loss 0.9671 | elapsed 69.6 s
+Epoch 1/5 | train loss 0.9750, 76.7 s | validation loss 1.0074, accuracy 0.5072, 3.4 s
+Epoch 2 | step 200/1769 | loss 1.0076 | elapsed 7.6 s
+Epoch 2 | step 400/1769 | loss 0.9334 | elapsed 15.2 s
+Epoch 2 | step 600/1769 | loss 0.9109 | elapsed 22.7 s
+Epoch 2 | step 800/1769 | loss 1.0336 | elapsed 29.8 s
+Epoch 2 | step 1000/1769 | loss 0.9993 | elapsed 37.9 s
+Epoch 2 | step 1200/1769 | loss 0.9883 | elapsed 46.4 s
+Epoch 2 | step 1400/1769 | loss 0.9354 | elapsed 55.2 s
+Epoch 2 | step 1600/1769 | loss 0.9017 | elapsed 64.4 s
+Epoch 2/5 | train loss 0.9666, 71.8 s | validation loss 0.9949, accuracy 0.5072, 3.5 s
+Epoch 3 | step 200/1769 | loss 0.8688 | elapsed 8.5 s
+Epoch 3 | step 400/1769 | loss 0.9871 | elapsed 17.1 s
+Epoch 3 | step 600/1769 | loss 0.9538 | elapsed 25.9 s
+Epoch 3 | step 800/1769 | loss 0.9808 | elapsed 34.8 s
+Epoch 3 | step 1000/1769 | loss 0.9651 | elapsed 44.0 s
+Epoch 3 | step 1200/1769 | loss 1.0102 | elapsed 53.0 s
+Epoch 3 | step 1400/1769 | loss 1.0041 | elapsed 61.8 s
+Epoch 3 | step 1600/1769 | loss 1.0170 | elapsed 70.6 s
+Epoch 3/5 | train loss 0.9693, 77.6 s | validation loss 1.0012, accuracy 0.5072, 3.2 s
+Epoch 4 | step 200/1769 | loss 0.9733 | elapsed 8.6 s
+Epoch 4 | step 400/1769 | loss 0.9120 | elapsed 16.9 s
+Epoch 4 | step 600/1769 | loss 0.9734 | elapsed 25.0 s
+Epoch 4 | step 800/1769 | loss 0.9768 | elapsed 33.5 s
+Epoch 4 | step 1000/1769 | loss 1.0021 | elapsed 41.9 s
+Epoch 4 | step 1200/1769 | loss 0.9948 | elapsed 50.0 s
+Epoch 4 | step 1400/1769 | loss 0.9945 | elapsed 58.2 s
+Epoch 4 | step 1600/1769 | loss 0.9371 | elapsed 66.8 s
+Epoch 4/5 | train loss 0.9678, 74.1 s | validation loss 1.0026, accuracy 0.5072, 3.2 s
+Epoch 5 | step 200/1769 | loss 0.9971 | elapsed 8.6 s
+Epoch 5 | step 400/1769 | loss 0.9854 | elapsed 17.3 s
+Epoch 5 | step 600/1769 | loss 0.9607 | elapsed 26.2 s
+Epoch 5 | step 800/1769 | loss 0.8685 | elapsed 34.8 s
+Epoch 5 | step 1000/1769 | loss 0.9547 | elapsed 43.8 s
+Epoch 5 | step 1200/1769 | loss 0.9122 | elapsed 53.0 s
+Epoch 5 | step 1400/1769 | loss 1.0478 | elapsed 61.8 s
+Epoch 5 | step 1600/1769 | loss 0.9729 | elapsed 70.2 s
+Epoch 5/5 | train loss 0.9665, 76.7 s | validation loss 0.9939, accuracy 0.5072, 3.1 s
+Checkpoint saved | optimizer steps 8845 | seconds 404.1
+Checkpoint model SHA-256 c82dda7e6324658ecc23945288aa0d271f9e2931de129297fc78f11febd44290
+RoBERTa direct_clarity | predict
+Reloaded saved checkpoint SHA-256 c82dda7e6324658ecc23945288aa0d271f9e2931de129297fc78f11febd44290
+Inference complete | predictions 317 | truncated 144
+RoBERTa direct_clarity | score
+Author test predictions 317/317 | excluded for gold 14
+New model | n=303 | Accuracy 0.6601 | Macro-F1 0.2651
+Common IDs | n=302 | Accuracy 0.6589 | Macro-F1 0.2648

@@ -1,0 +1,314 @@
+{
+  "dataset": "ailsntua/QEvasion",
+  "revision": "3afc18f0b582b3cfdb927822cff57ddc6e871f9c",
+  "extreme_length_rule": "zero or more than 2000 normalized words",
+  "train": {
+    "rows": 3448,
+    "file_sha256": "eca7855ada118a526cc0361d745b0a55534ca35b8b604d2f9cec4257c5f9fcb3",
+    "fields": {
+      "title": {
+        "type": "string",
+        "null": 0,
+        "empty_string": 0,
+        "whitespace_only_nonempty": 0
+      },
+      "date": {
+        "type": "string",
+        "null": 0,
+        "empty_string": 0,
+        "whitespace_only_nonempty": 0
+      },
+      "president": {
+        "type": "string",
+        "null": 0,
+        "empty_string": 0,
+        "whitespace_only_nonempty": 0
+      },
+      "url": {
+        "type": "string",
+        "null": 0,
+        "empty_string": 0,
+        "whitespace_only_nonempty": 0
+      },
+      "question_order": {
+        "type": "int64",
+        "null": 0,
+        "empty_string": 0,
+        "whitespace_only_nonempty": 0
+      },
+      "interview_question": {
+        "type": "string",
+        "null": 0,
+        "empty_string": 0,
+        "whitespace_only_nonempty": 0
+      },
+      "interview_answer": {
+        "type": "string",
+        "null": 0,
+        "empty_string": 0,
+        "whitespace_only_nonempty": 0
+      },
+      "gpt3.5_summary": {
+        "type": "string",
+        "null": 0,
+        "empty_string": 0,
+        "whitespace_only_nonempty": 0
+      },
+      "gpt3.5_prediction": {
+        "type": "string",
+        "null": 0,
+        "empty_string": 0,
+        "whitespace_only_nonempty": 0
+      },
+      "question": {
+        "type": "string",
+        "null": 0,
+        "empty_string": 0,
+        "whitespace_only_nonempty": 0
+      },
+      "annotator_id": {
+        "type": "string",
+        "null": 0,
+        "empty_string": 0,
+        "whitespace_only_nonempty": 0
+      },
+      "annotator1": {
+        "type": "string",
+        "null": 3448,
+        "empty_string": 0,
+        "whitespace_only_nonempty": 0
+      },
+      "annotator2": {
+        "type": "string",
+        "null": 3448,
+        "empty_string": 0,
+        "whitespace_only_nonempty": 0
+      },
+      "annotator3": {
+        "type": "string",
+        "null": 3448,
+        "empty_string": 0,
+        "whitespace_only_nonempty": 0
+      },
+      "inaudible": {
+        "type": "bool",
+        "null": 0,
+        "empty_string": 0,
+        "whitespace_only_nonempty": 0
+      },
+      "multiple_questions": {
+        "type": "bool",
+        "null": 0,
+        "empty_string": 0,
+        "whitespace_only_nonempty": 0
+      },
+      "affirmative_questions": {
+        "type": "bool",
+        "null": 0,
+        "empty_string": 0,
+        "whitespace_only_nonempty": 0
+      },
+      "index": {
+        "type": "int64",
+        "null": 0,
+        "empty_string": 0,
+        "whitespace_only_nonempty": 0
+      },
+      "clarity_label": {
+        "type": "string",
+        "null": 0,
+        "empty_string": 0,
+        "whitespace_only_nonempty": 0
+      },
+      "evasion_label": {
+        "type": "string",
+        "null": 0,
+        "empty_string": 0,
+        "whitespace_only_nonempty": 0
+      }
+    },
+    "text_lengths": {
+      "question": {
+        "min_words": 1,
+        "max_words": 81,
+        "extremes": []
+      },
+      "interview_answer": {
+        "min_words": 0,
+        "max_words": 2154,
+        "extremes": [
+          {
+            "sample_id": "qevasion-train-1736",
+            "words": 2154,
+            "partitions": {
+              "official": "train",
+              "grouped": "train"
+            }
+          },
+          {
+            "sample_id": "qevasion-train-1737",
+            "words": 2154,
+            "partitions": {
+              "official": "train",
+              "grouped": "train"
+            }
+          },
+          {
+            "sample_id": "qevasion-train-1738",
+            "words": 2154,
+            "partitions": {
+              "official": "train",
+              "grouped": "train"
+            }
+          },
+          {
+            "sample_id": "qevasion-train-2142",
+            "words": 0,
+            "partitions": {
+              "official": "train",
+              "grouped": "train"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "test": {
+    "rows": 308,
+    "file_sha256": "d1de67bd7b7ea68b7f49fcd1f468fd434bc2de3d84146c9217d36713c0546298",
+    "fields": {
+      "title": {
+        "type": "string",
+        "null": 308,
+        "empty_string": 0,
+        "whitespace_only_nonempty": 0
+      },
+      "date": {
+        "type": "string",
+        "null": 308,
+        "empty_string": 0,
+        "whitespace_only_nonempty": 0
+      },
+      "president": {
+        "type": "string",
+        "null": 308,
+        "empty_string": 0,
+        "whitespace_only_nonempty": 0
+      },
+      "url": {
+        "type": "string",
+        "null": 0,
+        "empty_string": 0,
+        "whitespace_only_nonempty": 0
+      },
+      "question_order": {
+        "type": "int64",
+        "null": 0,
+        "empty_string": 0,
+        "whitespace_only_nonempty": 0
+      },
+      "interview_question": {
+        "type": "string",
+        "null": 0,
+        "empty_string": 0,
+        "whitespace_only_nonempty": 0
+      },
+      "interview_answer": {
+        "type": "string",
+        "null": 0,
+        "empty_string": 0,
+        "whitespace_only_nonempty": 0
+      },
+      "gpt3.5_summary": {
+        "type": "string",
+        "null": 308,
+        "empty_string": 0,
+        "whitespace_only_nonempty": 0
+      },
+      "gpt3.5_prediction": {
+        "type": "string",
+        "null": 308,
+        "empty_string": 0,
+        "whitespace_only_nonempty": 0
+      },
+      "question": {
+        "type": "string",
+        "null": 0,
+        "empty_string": 0,
+        "whitespace_only_nonempty": 0
+      },
+      "annotator_id": {
+        "type": "string",
+        "null": 308,
+        "empty_string": 0,
+        "whitespace_only_nonempty": 0
+      },
+      "annotator1": {
+        "type": "string",
+        "null": 0,
+        "empty_string": 0,
+        "whitespace_only_nonempty": 0
+      },
+      "annotator2": {
+        "type": "string",
+        "null": 0,
+        "empty_string": 0,
+        "whitespace_only_nonempty": 0
+      },
+      "annotator3": {
+        "type": "string",
+        "null": 0,
+        "empty_string": 0,
+        "whitespace_only_nonempty": 0
+      },
+      "inaudible": {
+        "type": "bool",
+        "null": 0,
+        "empty_string": 0,
+        "whitespace_only_nonempty": 0
+      },
+      "multiple_questions": {
+        "type": "bool",
+        "null": 0,
+        "empty_string": 0,
+        "whitespace_only_nonempty": 0
+      },
+      "affirmative_questions": {
+        "type": "bool",
+        "null": 0,
+        "empty_string": 0,
+        "whitespace_only_nonempty": 0
+      },
+      "index": {
+        "type": "int64",
+        "null": 0,
+        "empty_string": 0,
+        "whitespace_only_nonempty": 0
+      },
+      "clarity_label": {
+        "type": "string",
+        "null": 0,
+        "empty_string": 0,
+        "whitespace_only_nonempty": 0
+      },
+      "evasion_label": {
+        "type": "string",
+        "null": 0,
+        "empty_string": 308,
+        "whitespace_only_nonempty": 0
+      }
+    },
+    "text_lengths": {
+      "question": {
+        "min_words": 3,
+        "max_words": 69,
+        "extremes": []
+      },
+      "interview_answer": {
+        "min_words": 1,
+        "max_words": 1330,
+        "extremes": []
+      }
+    }
+  }
+}
