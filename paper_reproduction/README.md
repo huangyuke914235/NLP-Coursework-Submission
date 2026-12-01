@@ -41,7 +41,7 @@ git clone https://github.com/konstantinosftw/Question-Evasion.git $author
 
 GPU 训练和保存共耗时 404.1 秒，五轮验证准确率均为 0.5072。317 条测试输入有 144 条超长并被截断。模型将全部测试输入判为 Indirect。可计分范围内，Direct Reply、Indirect、Direct Non-Reply 的真实支持数分别为 81、200、22，F1 分别为 0、0.7952、0。当前设置的模型收敛到多数类，准确率反映 Indirect 的占比，Macro-F1 低于论文报告值。
 
-训练配置、环境、各轮损失和校验值见 [训练记录](roberta_direct_clarity/roberta_training.json)，模型重载记录见 [推理记录](roberta_direct_clarity/roberta_inference.json)，逐条输出和独立计分见 [预测 CSV](roberta_direct_clarity/roberta_predictions.csv) 和 [评分 JSON](roberta_direct_clarity/roberta_metrics.json)。[实际运行日志](roberta_direct_clarity/run.log)。 [重载核验终端记录](roberta_direct_clarity/roberta_terminal.png)。
+训练配置、环境、各轮损失和校验值见 [训练记录](roberta_direct_clarity/roberta_training.json)，模型重载记录见 [推理记录](roberta_direct_clarity/roberta_inference.json)，逐条输出和独立计分见 [预测 CSV](roberta_direct_clarity/roberta_predictions.csv) 和 [评分 JSON](roberta_direct_clarity/roberta_metrics.json)。[实际运行日志](roberta_direct_clarity/run.log)。 [Windows 控制台现场截图](roberta_direct_clarity/roberta_live_checkpoint_scoring.png)记录了重新加载第五轮检查点、执行推理和独立计分。五轮训练过程见运行日志。
 
 ## 标注评估组件
 
